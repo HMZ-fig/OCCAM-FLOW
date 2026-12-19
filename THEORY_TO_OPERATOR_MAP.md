@@ -1,6 +1,6 @@
 # OCCAM-FLOW Theory-to-Operator Provenance Map
 
-> **Auto-generated & AST-verified** by [`operator_registry.py`](operator_registry.py) (`python -I -B operator_registry.py --check`, `39` operators · `49` AST-verified symbols · Layer 1 imports `['dataclasses', 'fractions', 'math']`).
+> **Auto-generated & AST-verified** by [`operator_registry.py`](operator_registry.py) (`python -I -B operator_registry.py --check`, `42` operators · `52` AST-verified symbols · Layer 1 imports `['dataclasses', 'fractions', 'math']`).
 
 This map explicitly separates **exact axiom/theorem operators** from **theory-motivated adaptive probes & developmental induction fields** and **emergent/engineering organ backends**, so every code primitive in `OCCAM-FLOW` traces unambiguously to its mathematical origin.
 
@@ -45,6 +45,8 @@ Structurally immutable to Layer 3 & Meta (`mutable_online = false`, enforced by 
 | `TwoDeadlineDeferralGate` | `[Theorem-Exact]` | Exact two-deadline contingent deferral deficit $\rho = \min_a \max_z \min_b \max_{w:Z(a,w)=z} D_w(a,b)$, deadline obstruction $E_w(a)+\max_b L_w(a,b) < B_w$, & raw-pair vs ratio-collapse `(00,11)` diagnostic | `DEFERRAL.md` (`160f12cc..8abf5c3b`) · `wave44` |
 | `ExpiredCalibrationTicket` | `[Theorem-Exact]` | Premise-preserving 1-use non-renewable post-refutation calibration ticket: permits retired scalar once iff duration ratio $(1+i)(1+v)=(1+j)(1+u)$ agrees with fresh reading, then unconditionally expires | `DEFERRAL.md` (`8c985751`) · `wave44` |
 | `FactoredRefutationTicketGate` | `[Theorem-Exact]` | Exact factored-premise refutation gate enforcing $q_{\rm flip} < q_{\rm ticket}^* = \mathrm{LR}_C/(1+\mathrm{LR}_C)$ and $q_{\rm flip}^*(\beta)=\frac{k_s}{2(k_s+\beta(T-k_s))}$ before permitting 1-use partial retention | `INDUCTION_AND_PARTIAL_REFUTE.md` (Theorem B) · `DEFERRAL.md` |
+| `ClosedLoopTelescopingGuard` | `[Theorem-Exact]` | Exact $k$-step closed-loop TV telescoping bound $\sum_{t=1}^k \mathbb{E}[\mathrm{TV}(F_{1,t}, F_{2,t})]$ + off-cone permission-cliff excursion guard blocking unsafe organ substitution | `FLOW_EQUIVALENCE_AND_DECOMPOSITION.md` (Theorem 1) · `C04`/`C19` |
+| `ThreeConditionCutAuditor` | `[Theorem-Exact]` | Pure port-count 3-term factorization excess log-loss $I(U_1;Y_2\mid U_2)+I(U_2;Y_1\mid U_1)+I(Y_1;Y_2\mid U_1,U_2)$ and exact minimum cut bandwidth $B_{12}$ before horizontal world decomposition | `FLOW_EQUIVALENCE_AND_DECOMPOSITION.md` (Theorem 2) |
 
 ---
 
@@ -60,6 +62,7 @@ Safe online calibration & pure information-theoretic morphogen induction surface
 | `ResidualNicheExcluder` | `[Adaptive Realization]` | Morphogen Field 3: orthogonal residual $D_{\rm res} = Y - \hat{Y}_{\rm frozen}$ targeting + Layer 2A `solve_ripr` decoy immunity (`0.0%` vs `83.3%` without RIPr) + $\Delta R^2_{\rm orth}$ niche exclusion | `GROWTH_BY_CONTINUATION.md`, `CERTIFIED_EMPOWERMENT.md` · `w44c` |
 | `ActionGroupSwitchbackInducer` | `[Adaptive Realization]` | Morphogen Field 4: isolated action-group antipodal switchback empowerment + Layer 1 `CoFundEscrow` macro-organ bundling (`4.00/6` vs `2.17/6` certified 6-DoF `cheetah/run` actuators, `0` decoy leaks) | `CERTIFIED_EMPOWERMENT.md`, `GROWTH_BY_CONTINUATION.md` · `w44c` |
 | `PairedInteractionEscrowProber` | `[Adaptive Realization]` | Regime-aware prober enforcing Theorem A phase boundaries ($f^*(D)=\Delta_D/(1+\Delta_D)$, $\gamma_0 \gtrless 1$) and escalating to Layer 1 `CoFundEscrow` paired interaction probing on marginal 0-bit signed-XOR residuals | `INDUCTION_AND_PARTIAL_REFUTE.md` (Theorem A) · `CERTIFIED_EMPOWERMENT.md` |
+| `CausalRateDistortionSelector` | `[Adaptive Realization]` | Single-knob ($\lambda = c/w$) port-observable rate-distortion selector unifying vertical resolution refinement, horizontal world factorization ($\Delta I/(\Delta H + \Delta B_{\rm cut})$), and damped $(a,b)$ compression via exact $G$-cancellation | `SHARED_MEMORY.md`, `FLOW_EQUIVALENCE_AND_DECOMPOSITION.md` |
 | `AutoMacroStepCalibrator` & `LocalSNRNormalizer` | `[Adaptive Realization]` | Cures 1-step full-frame MSE dilution (`dmc_cartpole` `bits=0` wall) via multi-step horizon $k$ and local-variance SNR normalization | `wave40` · `wave42/p2` |
 | `OnlineMADPremiseGate` | `[Adaptive Realization]` | Adaptive median-absolute-deviation calibration curing fixed-threshold jitter collapse while preserving obstruction premise gating (`COMPOSE.md`) | `COMPOSE.md` · `h1`/`wave40` |
 | `PolarMomentumGuard` | `[Adaptive Realization]` | $O(2)$ unsigned-cosine + signed Page-CUSUM 180° flip detector + 1-tick null-hold momentum check (`h2`) | `POLARITY.md` · `h2`/`wave40` |

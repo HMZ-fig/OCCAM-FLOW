@@ -575,3 +575,132 @@ class PairedInteractionEscrowProber:
             "num_pairs": len(found),
             "cofund_triggered": bool(self.escrow.triggered),
         }
+
+
+class CausalRateDistortionSelector:
+    """Layer 2B [Adaptive Realization] Unified Vertical-Refinement / Horizontal-Split / Compression Selector.
+
+    Operationalizes the single-knob Causal Rate-Distortion law W*(lambda) with lambda = c / w
+    using ONLY port-observable empirical residual gain (world G cancels out identically via
+    H(Y|W,U) - H(Y|W',U) = I(Y; W'|W,U)), gated by Layer 2A solve_ripr & ThreeConditionCutAuditor:
+      - Efficiency score: eta = Delta_I_causal / (Delta_H + Delta_B_cut)
+      - GROW (vertical refinement OR horizontal split): eta > lambda_grow = (c + a) / w
+      - HYSTERESIS HOLD: (c - b) / w <= eta <= (c + a) / w
+      - COMPRESS / APOPTOSIS: eta < lambda_evict = (c - b) / w
+    """
+
+    def __init__(
+        self,
+        residence_c: float = 1.0,
+        a_write: float = 0.20,
+        b_evict: float = 0.50,
+    ) -> None:
+        self.residence_c = float(residence_c)
+        self.a_write = float(a_write)
+        self.b_evict = float(b_evict)
+        self.ledger = LedgerJ(
+            c=self.residence_c,
+            a=self.a_write,
+            b_act=self.b_evict,
+            b_topo=max(self.b_evict + 1.0, self.b_evict * 4.0),
+            allow_degenerate=(self.b_evict == 0.0),
+        )
+
+    @staticmethod
+    def port_observable_gain_bits(mse_before: float, mse_after: float, eps: float = 1e-9) -> float:
+        """Exact Gaussian-channel port-observable gain 0.5 * log2(var_before / var_after) (G cancels)."""
+        v0 = max(eps, float(mse_before))
+        v1 = max(eps, float(mse_after))
+        return max(0.0, 0.5 * math.log2(v0 / v1))
+
+    @staticmethod
+    def score_candidate(
+        delta_i_bits: float,
+        delta_h_bits: float,
+        delta_cut_bits: float,
+        ripr_certified: bool,
+    ) -> float:
+        if not ripr_certified:
+            return 0.0
+        denom = max(1e-9, float(delta_h_bits) + max(0.0, float(delta_cut_bits)))
+        return max(0.0, float(delta_i_bits)) / denom
+
+    def step_sweep(
+        self,
+        candidates: Sequence[dict],
+        active_ids: set[str],
+        pressure_w: float,
+    ) -> dict:
+        """Single-knob sweep at pressure w (effective bit price lambda = c / w).
+
+        Each candidate dict supplies:
+          - 'cid': str
+          - 'kind': 'horizontal_split' | 'vertical_refine'
+          - 'parent_id': str | None (required active before vertical_refine)
+          - 'delta_i_bits': float (port-observable gain)
+          - 'delta_h_bits': float (bit width cost)
+          - 'delta_cut_bits': float (cut bandwidth cost from ThreeConditionCutAuditor)
+          - 'ripr_certified': bool (from Layer 2A solve_ripr)
+        """
+        w = max(1e-9, float(pressure_w))
+        lam_grow = (self.residence_c + self.a_write) / w
+        lam_evict = max(0.0, (self.residence_c - self.b_evict) / w)
+        new_active = set(active_ids)
+        admitted: list[str] = []
+        pruned: list[str] = []
+        scores: dict[str, float] = {}
+
+        # Score all candidates with exact Layer 2A RIPr gating & cut-bandwidth pricing
+        for c in candidates:
+            eta = self.score_candidate(
+                c["delta_i_bits"], c["delta_h_bits"], c.get("delta_cut_bits", 0.0), c["ripr_certified"]
+            )
+            scores[c["cid"]] = eta
+
+        # 1. Growth pass (greedy highest efficiency per bit+cut crossing lam_grow, respecting parent deps)
+        changed = True
+        while changed:
+            changed = False
+            eligible = [
+                c for c in candidates
+                if c["cid"] not in new_active
+                and (c.get("parent_id") is None or c["parent_id"] in new_active)
+                and scores[c["cid"]] > lam_grow
+            ]
+            if eligible:
+                best = max(eligible, key=lambda c: scores[c["cid"]])
+                new_active.add(best["cid"])
+                admitted.append(best["cid"])
+                changed = True
+
+        # 2. Compression / Apoptosis pass (evict leaves whose marginal value dropped below lam_evict)
+        by_id = {c["cid"]: c for c in candidates}
+        children_of: dict[str, set[str]] = {}
+        for c in candidates:
+            pid = c.get("parent_id")
+            if pid is not None:
+                children_of.setdefault(pid, set()).add(c["cid"])
+
+        pruning = True
+        while pruning:
+            pruning = False
+            for cid in sorted(list(new_active)):
+                if cid not in by_id:
+                    continue
+                # Only prune leaf organs first (fine before coarse)
+                if any(ch in new_active for ch in children_of.get(cid, ())):
+                    continue
+                if scores[cid] < lam_evict:
+                    new_active.remove(cid)
+                    pruned.append(cid)
+                    pruning = True
+
+        return {
+            "pressure_w": w,
+            "lambda_grow": lam_grow,
+            "lambda_evict": lam_evict,
+            "active_ids": sorted(new_active),
+            "admitted": admitted,
+            "pruned": pruned,
+            "scores": scores,
+        }

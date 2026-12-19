@@ -1,0 +1,89 @@
+{
+  "wall_seconds": 0.07,
+  "exact_layer2a": {
+    "indep_excess": 0.0,
+    "bath_excess": 1.0
+  },
+  "rate_distortion_ab": {
+    "RATE_DISTORTION_ON": {
+      "mean_peak_mse": 0.002832215442838334,
+      "mean_peak_organs": 4.0,
+      "mean_relaxed_organs": 2.0,
+      "hysteresis_compression_rate": 1.0,
+      "decoy_admission_rate": 0.0,
+      "mean_churn_edits": 6.0
+    },
+    "FIXED_COARSE_FLAT": {
+      "mean_peak_mse": 0.029074447501474907,
+      "mean_peak_organs": 2.0,
+      "mean_relaxed_organs": 2.0,
+      "hysteresis_compression_rate": 1.0,
+      "decoy_admission_rate": 0.0,
+      "mean_churn_edits": 2.0
+    },
+    "UNPRICED_NO_HYSTERESIS": {
+      "mean_peak_mse": 0.002832215442838334,
+      "mean_peak_organs": 4.0,
+      "mean_relaxed_organs": 0.0,
+      "hysteresis_compression_rate": 0.0,
+      "decoy_admission_rate": 0.0,
+      "mean_churn_edits": 8.0
+    },
+    "NO_RIPR_ABLATION": {
+      "mean_peak_mse": 0.002832215442838334,
+      "mean_peak_organs": 4.916666666666667,
+      "mean_relaxed_organs": 2.0,
+      "hysteresis_compression_rate": 1.0,
+      "decoy_admission_rate": 0.9166666666666666,
+      "mean_churn_edits": 7.833333333333333
+    },
+    "wilcoxon_p_vs_FIXED_COARSE_FLAT": 0.00048828125,
+    "seed0_single_knob_sweep": [
+      {
+        "w": 0.1,
+        "active": []
+      },
+      {
+        "w": 0.55,
+        "active": [
+          "G1_coarse",
+          "G2_coarse"
+        ]
+      },
+      {
+        "w": 1.8,
+        "active": [
+          "G1_coarse",
+          "G1_fine",
+          "G2_coarse",
+          "G2_fine"
+        ]
+      },
+      {
+        "w": 5.0,
+        "active": [
+          "G1_coarse",
+          "G1_fine",
+          "G2_coarse",
+          "G2_fine"
+        ]
+      },
+      {
+        "w": 1.1,
+        "active": [
+          "G1_coarse",
+          "G1_fine",
+          "G2_coarse",
+          "G2_fine"
+        ]
+      },
+      {
+        "w": 0.35,
+        "active": [
+          "G1_coarse",
+          "G2_coarse"
+        ]
+      }
+    ]
+  }
+}

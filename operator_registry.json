@@ -11,12 +11,12 @@
     ],
     "layer_counts": {
       "L1_Axiom": 5,
-      "L2A_Theorem": 15,
-      "L2B_Adaptive": 10,
+      "L2A_Theorem": 17,
+      "L2B_Adaptive": 11,
       "L3_Emergent": 9
     },
-    "operators_total": 39,
-    "symbols_verified": 49,
+    "operators_total": 42,
+    "symbols_verified": 52,
     "theory_links_verified": 0
   },
   "author": "XiaontOVO",
@@ -346,6 +346,40 @@
       "theory_source": "`INDUCTION_AND_PARTIAL_REFUTE.md` (Theorem B) · `DEFERRAL.md`"
     },
     {
+      "display_name": "`ClosedLoopTelescopingGuard`",
+      "extra_symbols": [],
+      "law_or_role": "Exact $k$-step closed-loop TV telescoping bound $\\sum_{t=1}^k \\mathbb{E}[\\mathrm{TV}(F_{1,t}, F_{2,t})]$ + off-cone permission-cliff excursion guard blocking unsafe organ substitution",
+      "layer": "L2A_Theorem",
+      "main_path": "occam_flow/layer2a_firewall/carriage_deferral.py",
+      "mutable_online": false,
+      "op_id": "L2A.closed_loop_telescoping_guard",
+      "oss_path": "occam_v3/carriage_deferral_gates.py",
+      "status": "[Theorem-Exact]",
+      "symbol": "ClosedLoopTelescopingGuard",
+      "theory_files": [
+        "research/jepa/theory/FLOW_EQUIVALENCE_AND_DECOMPOSITION.md",
+        "research/jepa/theory/LAW_BINDING_AUTHORITY.md"
+      ],
+      "theory_source": "`FLOW_EQUIVALENCE_AND_DECOMPOSITION.md` (Theorem 1) · `C04`/`C19`"
+    },
+    {
+      "display_name": "`ThreeConditionCutAuditor`",
+      "extra_symbols": [],
+      "law_or_role": "Pure port-count 3-term factorization excess log-loss $I(U_1;Y_2\\mid U_2)+I(U_2;Y_1\\mid U_1)+I(Y_1;Y_2\\mid U_1,U_2)$ and exact minimum cut bandwidth $B_{12}$ before horizontal world decomposition",
+      "layer": "L2A_Theorem",
+      "main_path": "occam_flow/layer2a_firewall/carriage_deferral.py",
+      "mutable_online": false,
+      "op_id": "L2A.three_condition_cut_auditor",
+      "oss_path": "occam_v3/carriage_deferral_gates.py",
+      "status": "[Theorem-Exact]",
+      "symbol": "ThreeConditionCutAuditor",
+      "theory_files": [
+        "research/jepa/theory/FLOW_EQUIVALENCE_AND_DECOMPOSITION.md",
+        "research/jepa/theory/BEHAVIORAL_RESOLUTION.md"
+      ],
+      "theory_source": "`FLOW_EQUIVALENCE_AND_DECOMPOSITION.md` (Theorem 2)"
+    },
+    {
       "display_name": "`PrimalDualAccuracyPressure`",
       "extra_symbols": [],
       "law_or_role": "Dual multiplier $w_i^{(t+1)}=\\mathrm{clip}(w_i^{(t)}+\\eta_w\\cdot\\mathrm{deadband}(e_t-\\epsilon_{\\rm target},\\delta_{\\rm hyst}), w_{\\min}, w_{\\max})$ operationalizing external pressure & price sweep; strictly requires multi-step $d_H(Y)$",
@@ -444,6 +478,23 @@
         "research/jepa/theory/CERTIFIED_EMPOWERMENT.md"
       ],
       "theory_source": "`INDUCTION_AND_PARTIAL_REFUTE.md` (Theorem A) · `CERTIFIED_EMPOWERMENT.md`"
+    },
+    {
+      "display_name": "`CausalRateDistortionSelector`",
+      "extra_symbols": [],
+      "law_or_role": "Single-knob ($\\lambda = c/w$) port-observable rate-distortion selector unifying vertical resolution refinement, horizontal world factorization ($\\Delta I/(\\Delta H + \\Delta B_{\\rm cut})$), and damped $(a,b)$ compression via exact $G$-cancellation",
+      "layer": "L2B_Adaptive",
+      "main_path": "occam_flow/layer2b_induction/developmental_induction.py",
+      "mutable_online": true,
+      "op_id": "L2B.causal_rate_distortion_selector",
+      "oss_path": "occam_v3/developmental_induction.py",
+      "status": "[Adaptive Realization]",
+      "symbol": "CausalRateDistortionSelector",
+      "theory_files": [
+        "research/jepa/theory/SHARED_MEMORY.md",
+        "research/jepa/theory/FLOW_EQUIVALENCE_AND_DECOMPOSITION.md"
+      ],
+      "theory_source": "`SHARED_MEMORY.md`, `FLOW_EQUIVALENCE_AND_DECOMPOSITION.md`"
     },
     {
       "display_name": "`AutoMacroStepCalibrator` & `LocalSNRNormalizer`",

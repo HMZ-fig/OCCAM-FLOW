@@ -19,6 +19,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from fractions import Fraction
 from itertools import combinations
+import math
 from typing import Callable, Iterable, Mapping, Sequence
 
 
@@ -440,4 +441,106 @@ class FactoredRefutationTicketGate:
             "q_flip_est": qf,
             "q_ticket_star": q_star,
             "safe_for_partial": True,
+        }
+
+
+class ClosedLoopTelescopingGuard:
+    """Layer 2A [Theorem-Exact] Closed-Loop k-Step TV Telescoping & Permission-Cliff Guard.
+
+    Implements FLOW_EQUIVALENCE_AND_DECOMPOSITION.md Theorem 1:
+      TV(P^(k)_{W >< F1}, P^(k)_{W >< F2}) <= sum_{t=1}^k E[TV(F1_t, F2_t)]
+    Blocks organ replacement whenever the telescoping TV bound exceeds budget_eps OR any
+    nonzero off-cone trigger/permission-cliff mass could shift reachable histories.
+    """
+
+    @staticmethod
+    def telescoping_tv_bound(step_tvs: Sequence[int | float | Fraction]) -> Fraction:
+        total = Fraction(0)
+        for v in step_tvs:
+            fv = _to_frac(v)
+            if fv < 0:
+                raise ValueError("Per-step TV values must be non-negative")
+            total += fv
+        return min(Fraction(1), total)
+
+    @classmethod
+    def is_replacement_safe(
+        cls,
+        step_tvs: Sequence[int | float | Fraction],
+        budget_eps: int | float | Fraction,
+        off_cone_trigger_mass: int | float | Fraction = 0,
+    ) -> dict:
+        bound = cls.telescoping_tv_bound(step_tvs)
+        eps = _to_frac(budget_eps)
+        off_mass = _to_frac(off_cone_trigger_mass)
+        safe = (bound <= eps) and (off_mass == 0)
+        reason = "ok"
+        if off_mass > 0:
+            reason = "off_cone_permission_cliff_risk"
+        elif bound > eps:
+            reason = "closed_loop_tv_budget_exceeded"
+        return {
+            "safe": safe,
+            "reason": reason,
+            "telescoping_tv_bound": bound,
+            "budget_eps": eps,
+            "off_cone_trigger_mass": off_mass,
+        }
+
+
+class ThreeConditionCutAuditor:
+    """Layer 2A [Theorem-Exact] 3-Term Factorization Excess Log-Loss & Minimum Cut Bandwidth Auditor.
+
+    Implements FLOW_EQUIVALENCE_AND_DECOMPOSITION.md Theorem 2 purely from port counts over
+    (u1, u2, y1, y2) with ZERO oracle access to world G:
+      E[D_KL(W || W1_marg x W2_marg)] = I(U1;Y2|U2) + I(U2;Y1|U1) + I(Y1;Y2|U1,U2)
+    """
+
+    @staticmethod
+    def _cond_mi_bits(counts: Mapping[tuple, float | int], x_idx: int, y_idx: int, z_indices: tuple[int, ...]) -> float:
+        total = float(sum(counts.values()))
+        if total <= 0.0:
+            return 0.0
+        pz: dict[tuple, float] = {}
+        pxz: dict[tuple, float] = {}
+        pyz: dict[tuple, float] = {}
+        pxyz: dict[tuple, float] = {}
+        for key, c in counts.items():
+            fc = float(c)
+            if fc <= 0.0:
+                continue
+            z = tuple(key[i] for i in z_indices)
+            x, y = key[x_idx], key[y_idx]
+            pz[z] = pz.get(z, 0.0) + fc
+            pxz[(x, z)] = pxz.get((x, z), 0.0) + fc
+            pyz[(y, z)] = pyz.get((y, z), 0.0) + fc
+            pxyz[(x, y, z)] = pxyz.get((x, y, z), 0.0) + fc
+        mi = 0.0
+        for (x, y, z), c_xyz in pxyz.items():
+            num = c_xyz * pz[z]
+            den = pxz[(x, z)] * pyz[(y, z)]
+            if num > 0.0 and den > 0.0:
+                mi += (c_xyz / total) * math.log2(num / den)
+        return max(0.0, mi)
+
+    @classmethod
+    def factorization_excess_kl(
+        cls,
+        joint_counts: Mapping[tuple, float | int],
+        tol_bits: float = 1e-6,
+    ) -> dict:
+        """Compute exact 3-term cut decomposition from joint port counts over (u1, u2, y1, y2)."""
+        i_u1_y2_g_u2 = cls._cond_mi_bits(joint_counts, x_idx=0, y_idx=3, z_indices=(1,))
+        i_u2_y1_g_u1 = cls._cond_mi_bits(joint_counts, x_idx=1, y_idx=2, z_indices=(0,))
+        i_y1_y2_g_u12 = cls._cond_mi_bits(joint_counts, x_idx=2, y_idx=3, z_indices=(0, 1))
+        total_excess = i_u1_y2_g_u2 + i_u2_y1_g_u1 + i_y1_y2_g_u12
+        # Minimum one-way cut bandwidth B_12 >= I(Y2; (U1, Y1) | U2) = I(U1;Y2|U2) + I(Y1;Y2|U1,U2)
+        min_cut_bw = i_u1_y2_g_u2 + i_y1_y2_g_u12
+        return {
+            "i_u1_y2_given_u2": i_u1_y2_g_u2,
+            "i_u2_y1_given_u1": i_u2_y1_g_u1,
+            "i_y1_y2_given_u1_u2": i_y1_y2_g_u12,
+            "total_excess_kl_bits": total_excess,
+            "min_cut_bandwidth_bits": min_cut_bw,
+            "can_factor_losslessly": bool(total_excess <= tol_bits),
         }

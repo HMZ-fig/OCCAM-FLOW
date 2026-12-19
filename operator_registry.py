@@ -204,6 +204,22 @@ OPERATOR_REGISTRY: tuple[OperatorEntry, ...] = (
         "`INDUCTION_AND_PARTIAL_REFUTE.md` (Theorem B) · `DEFERRAL.md`",
         theory_files=("research/jepa/theory/INDUCTION_AND_PARTIAL_REFUTE.md", "research/jepa/theory/DEFERRAL.md"),
     ),
+    OperatorEntry(
+        "L2A.closed_loop_telescoping_guard", "L2A_Theorem", "[Theorem-Exact]", "ClosedLoopTelescopingGuard",
+        "`ClosedLoopTelescopingGuard`",
+        "occam_flow/layer2a_firewall/carriage_deferral.py", "occam_v3/carriage_deferral_gates.py", False,
+        r"Exact $k$-step closed-loop TV telescoping bound $\sum_{t=1}^k \mathbb{E}[\mathrm{TV}(F_{1,t}, F_{2,t})]$ + off-cone permission-cliff excursion guard blocking unsafe organ substitution",
+        "`FLOW_EQUIVALENCE_AND_DECOMPOSITION.md` (Theorem 1) · `C04`/`C19`",
+        theory_files=("research/jepa/theory/FLOW_EQUIVALENCE_AND_DECOMPOSITION.md", "research/jepa/theory/LAW_BINDING_AUTHORITY.md"),
+    ),
+    OperatorEntry(
+        "L2A.three_condition_cut_auditor", "L2A_Theorem", "[Theorem-Exact]", "ThreeConditionCutAuditor",
+        "`ThreeConditionCutAuditor`",
+        "occam_flow/layer2a_firewall/carriage_deferral.py", "occam_v3/carriage_deferral_gates.py", False,
+        r"Pure port-count 3-term factorization excess log-loss $I(U_1;Y_2\mid U_2)+I(U_2;Y_1\mid U_1)+I(Y_1;Y_2\mid U_1,U_2)$ and exact minimum cut bandwidth $B_{12}$ before horizontal world decomposition",
+        "`FLOW_EQUIVALENCE_AND_DECOMPOSITION.md` (Theorem 2)",
+        theory_files=("research/jepa/theory/FLOW_EQUIVALENCE_AND_DECOMPOSITION.md", "research/jepa/theory/BEHAVIORAL_RESOLUTION.md"),
+    ),
     # --- Layer 2B: Theory-Motivated Self-Adaptive Probes & Developmental Induction Fields ---
     OperatorEntry(
         "L2B.primal_dual_pressure", "L2B_Adaptive", "[Adaptive Realization]", "PrimalDualAccuracyPressure",
@@ -252,6 +268,14 @@ OPERATOR_REGISTRY: tuple[OperatorEntry, ...] = (
         r"Regime-aware prober enforcing Theorem A phase boundaries ($f^*(D)=\Delta_D/(1+\Delta_D)$, $\gamma_0 \gtrless 1$) and escalating to Layer 1 `CoFundEscrow` paired interaction probing on marginal 0-bit signed-XOR residuals",
         "`INDUCTION_AND_PARTIAL_REFUTE.md` (Theorem A) · `CERTIFIED_EMPOWERMENT.md`",
         theory_files=("research/jepa/theory/INDUCTION_AND_PARTIAL_REFUTE.md", "research/jepa/theory/CERTIFIED_EMPOWERMENT.md"),
+    ),
+    OperatorEntry(
+        "L2B.causal_rate_distortion_selector", "L2B_Adaptive", "[Adaptive Realization]", "CausalRateDistortionSelector",
+        "`CausalRateDistortionSelector`",
+        "occam_flow/layer2b_induction/developmental_induction.py", "occam_v3/developmental_induction.py", True,
+        r"Single-knob ($\lambda = c/w$) port-observable rate-distortion selector unifying vertical resolution refinement, horizontal world factorization ($\Delta I/(\Delta H + \Delta B_{\rm cut})$), and damped $(a,b)$ compression via exact $G$-cancellation",
+        "`SHARED_MEMORY.md`, `FLOW_EQUIVALENCE_AND_DECOMPOSITION.md`",
+        theory_files=("research/jepa/theory/SHARED_MEMORY.md", "research/jepa/theory/FLOW_EQUIVALENCE_AND_DECOMPOSITION.md"),
     ),
     OperatorEntry(
         "L2B.macro_step_snr", "L2B_Adaptive", "[Adaptive Realization]", "AutoMacroStepCalibrator",
