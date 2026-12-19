@@ -368,3 +368,76 @@ class ExpiredCalibrationTicket:
         if agrees and candidate != fresh_mode:
             return candidate, True
         return fresh_mode, False
+
+
+class FactoredRefutationTicketGate:
+    """Layer 2A [Theorem-Exact] Factored-Premise Partial Refutation Guard (INDUCTION_AND_PARTIAL_REFUTE.md Thm B).
+
+    Enforces exact rational thresholds characterizing when preserving a verified structural premise
+    (via 1-use ExpiredCalibrationTicket) strictly dominates both HardFlush and NoRefute:
+      - Unconditional / check-rate beta threshold: q_flip*(beta) = k_s / (2 * (k_s + beta*(T - k_s)))
+      - Consistency-checked ticket threshold: q_ticket* = LR_C / (1 + LR_C), where LR_C = p_agree_keep / p_agree_flip
+    """
+
+    def __init__(self) -> None:
+        self.ticket = ExpiredCalibrationTicket()
+
+    @staticmethod
+    def threshold_q_flip(
+        k_s: int | Fraction, horizon_t: int | Fraction, beta: int | float | Fraction
+    ) -> Fraction:
+        fk, ft, fb = _to_frac(k_s), _to_frac(horizon_t), _to_frac(beta)
+        if fk <= 0 or ft < fk or not (0 <= fb <= 1):
+            raise ValueError("Require k_s > 0, horizon_t >= k_s, beta in [0, 1]")
+        denom = 2 * (fk + fb * (ft - fk))
+        return fk / denom
+
+    @staticmethod
+    def ticket_threshold(
+        p_agree_keep: int | float | Fraction, p_agree_flip: int | float | Fraction
+    ) -> Fraction:
+        pk, pf = _to_frac(p_agree_keep), _to_frac(p_agree_flip)
+        if pk < 0 or pf < 0 or pk + pf == 0:
+            raise ValueError("Require non-negative agreement probabilities with positive sum")
+        if pf == 0:
+            return Fraction(1)
+        lr = pk / pf
+        return lr / (Fraction(1) + lr)
+
+    def arm_retired_scalar(self, retired_scalar: float | int | Fraction | None) -> None:
+        self.ticket.retire(retired_scalar)
+
+    def adjudicate_shift(
+        self,
+        q_flip_est: int | float | Fraction,
+        p_agree_keep: int | float | Fraction,
+        p_agree_flip: int | float | Fraction,
+        fresh_mode: tuple[int, int],
+        distances: Sequence[float | int | Fraction],
+        retired_scalar: float | int | Fraction | None = None,
+    ) -> dict:
+        """Adjudicate whether retired premise may assist the next reading or must hard-flush/route."""
+        if retired_scalar is not None:
+            self.ticket.retire(retired_scalar)
+        qf = _to_frac(q_flip_est)
+        q_star = self.ticket_threshold(p_agree_keep, p_agree_flip)
+        if qf >= q_star:
+            # Unsafe correlated sign-flip regime: expire unconditionally and reject partial retention
+            self.ticket.retire(None)
+            return {
+                "action": "hard_flush_or_fixed_share",
+                "mode": fresh_mode,
+                "used_ticket": False,
+                "q_flip_est": qf,
+                "q_ticket_star": q_star,
+                "safe_for_partial": False,
+            }
+        eff_mode, used = self.ticket.consume_if_ratio_agrees(fresh_mode, distances)
+        return {
+            "action": "partial_ticket_used" if used else "fresh_retained",
+            "mode": eff_mode,
+            "used_ticket": used,
+            "q_flip_est": qf,
+            "q_ticket_star": q_star,
+            "safe_for_partial": True,
+        }

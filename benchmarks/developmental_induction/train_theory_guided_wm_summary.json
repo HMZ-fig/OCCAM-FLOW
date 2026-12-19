@@ -1,0 +1,43 @@
+{
+  "wall_seconds": 25.22,
+  "results": {
+    "THEORY_GUIDED_ON": {
+      "xor_discovery_rate": 1.0,
+      "decoy_admission_rate": 0.0,
+      "mean_used_bits": 1404.0,
+      "mse_p1": 0.0034579675038976625,
+      "mse_p2_scale_shift": 0.011550990806383572,
+      "mse_p3_sign_flip": 0.07828862770568751,
+      "mse_overall": 0.03109919533865624
+    },
+    "MARGINAL_ONLY_NO_PAIRING": {
+      "xor_discovery_rate": 0.0,
+      "decoy_admission_rate": 0.0,
+      "mean_used_bits": 744.0,
+      "mse_p1": 0.24355136244588504,
+      "mse_p2_scale_shift": 0.550622444787565,
+      "mse_p3_sign_flip": 0.3714160065786926,
+      "mse_overall": 0.3885299379373809
+    },
+    "UNSAFE_PARTIAL_NO_TICKET": {
+      "xor_discovery_rate": 1.0,
+      "decoy_admission_rate": 0.0,
+      "mean_used_bits": 1404.0,
+      "mse_p1": 0.0034579675038976625,
+      "mse_p2_scale_shift": 0.011550990806383572,
+      "mse_p3_sign_flip": 0.8506553223459098,
+      "mse_overall": 0.2885547602187304
+    },
+    "NO_RIPR_ABLATION": {
+      "xor_discovery_rate": 1.0,
+      "decoy_admission_rate": 1.0,
+      "mean_used_bits": 1488.0,
+      "mse_p1": 0.0034492948421992976,
+      "mse_p2_scale_shift": 0.015225855699007938,
+      "mse_p3_sign_flip": 0.12681228735386266,
+      "mse_overall": 0.048495812631689963
+    },
+    "wilcoxon_p_vs_MARGINAL_ONLY_NO_PAIRING": 0.0078125,
+    "wilcoxon_p_vs_UNSAFE_PARTIAL_NO_TICKET": 0.0078125
+  }
+}

@@ -196,6 +196,14 @@ OPERATOR_REGISTRY: tuple[OperatorEntry, ...] = (
         "`DEFERRAL.md` (`8c985751`) · `wave44`",
         theory_files=("research/jepa/theory/DEFERRAL.md",),
     ),
+    OperatorEntry(
+        "L2A.factored_refutation_ticket", "L2A_Theorem", "[Theorem-Exact]", "FactoredRefutationTicketGate",
+        "`FactoredRefutationTicketGate`",
+        "occam_flow/layer2a_firewall/carriage_deferral.py", "occam_v3/carriage_deferral_gates.py", False,
+        r"Exact factored-premise refutation gate enforcing $q_{\rm flip} < q_{\rm ticket}^* = \mathrm{LR}_C/(1+\mathrm{LR}_C)$ and $q_{\rm flip}^*(\beta)=\frac{k_s}{2(k_s+\beta(T-k_s))}$ before permitting 1-use partial retention",
+        "`INDUCTION_AND_PARTIAL_REFUTE.md` (Theorem B) · `DEFERRAL.md`",
+        theory_files=("research/jepa/theory/INDUCTION_AND_PARTIAL_REFUTE.md", "research/jepa/theory/DEFERRAL.md"),
+    ),
     # --- Layer 2B: Theory-Motivated Self-Adaptive Probes & Developmental Induction Fields ---
     OperatorEntry(
         "L2B.primal_dual_pressure", "L2B_Adaptive", "[Adaptive Realization]", "PrimalDualAccuracyPressure",
@@ -236,6 +244,14 @@ OPERATOR_REGISTRY: tuple[OperatorEntry, ...] = (
         r"Morphogen Field 4: isolated action-group antipodal switchback empowerment + Layer 1 `CoFundEscrow` macro-organ bundling (`4.00/6` vs `2.17/6` certified 6-DoF `cheetah/run` actuators, `0` decoy leaks)",
         "`CERTIFIED_EMPOWERMENT.md`, `GROWTH_BY_CONTINUATION.md` · `w44c`",
         theory_files=("research/jepa/theory/CERTIFIED_EMPOWERMENT.md",),
+    ),
+    OperatorEntry(
+        "L2B.paired_interaction_prober", "L2B_Adaptive", "[Adaptive Realization]", "PairedInteractionEscrowProber",
+        "`PairedInteractionEscrowProber`",
+        "occam_flow/layer2b_induction/developmental_induction.py", "occam_v3/developmental_induction.py", True,
+        r"Regime-aware prober enforcing Theorem A phase boundaries ($f^*(D)=\Delta_D/(1+\Delta_D)$, $\gamma_0 \gtrless 1$) and escalating to Layer 1 `CoFundEscrow` paired interaction probing on marginal 0-bit signed-XOR residuals",
+        "`INDUCTION_AND_PARTIAL_REFUTE.md` (Theorem A) · `CERTIFIED_EMPOWERMENT.md`",
+        theory_files=("research/jepa/theory/INDUCTION_AND_PARTIAL_REFUTE.md", "research/jepa/theory/CERTIFIED_EMPOWERMENT.md"),
     ),
     OperatorEntry(
         "L2B.macro_step_snr", "L2B_Adaptive", "[Adaptive Realization]", "AutoMacroStepCalibrator",

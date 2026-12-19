@@ -485,3 +485,93 @@ class PersistentOrganCurriculumBank:
                 frozen=True,
             )
         return bank
+
+
+class PairedInteractionEscrowProber:
+    """Layer 2B [Adaptive Realization] Regime-Aware & Paired-Interaction Prober (INDUCTION_AND_PARTIAL_REFUTE.md Thm A).
+
+    Implements exact Theorem A phase boundaries:
+      - Exact rational RIPr blackout threshold f*(D) = Delta_D / (1 + Delta_D)
+        where Delta_D = C(D-1, floor((D-1)/2)) / 2^(D-1) (e.g. f*(6) = 5/21).
+      - Regime selection: isolated switchback (m=1) when gamma_0 > 1 or f >= f*(D);
+        simultaneous probing when gamma_0 < 1 and f < f*(D);
+        escalates to paired/subset CoFundEscrow interaction probing on marginal 0-bit residuals
+        (curing Theorem A3 signed-XOR / parity blindness while maintaining 0% decoy leakage).
+    """
+
+    def __init__(
+        self,
+        action_dim: int,
+        ripr_margin_bits: float = 0.05,
+        cofund_cap_cost: Fraction = Fraction(1, 4),
+    ) -> None:
+        self.action_dim = int(action_dim)
+        self.ripr_margin_bits = float(ripr_margin_bits)
+        self.escrow = CoFundEscrow(cofund_cap_cost)
+        self.certified_pairs: dict[tuple[int, int], dict] = {}
+
+    @staticmethod
+    def ripr_blackout_threshold(dim_d: int) -> Fraction:
+        d = int(dim_d)
+        if d < 1:
+            raise ValueError("dim_d must be >= 1")
+        delta_d = Fraction(math.comb(d - 1, (d - 1) // 2), 1 << (d - 1))
+        return delta_d / (Fraction(1) + delta_d)
+
+    @classmethod
+    def select_probe_regime(
+        cls,
+        dim_d: int,
+        snr_gamma0: float,
+        censoring_f: float | Fraction,
+        marginal_bits_found: float,
+    ) -> str:
+        if float(marginal_bits_found) <= 1e-6 and int(dim_d) >= 2:
+            return "paired_cofund_interaction"
+        f_star = float(cls.ripr_blackout_threshold(dim_d))
+        if float(censoring_f) >= f_star or float(snr_gamma0) > 1.0:
+            return "isolated_switchback"
+        return "simultaneous"
+
+    def certify_paired_interactions(
+        self,
+        actions_mat: np.ndarray,
+        obs_deltas: np.ndarray,
+        top_k: int = 3,
+    ) -> dict:
+        """Run Layer 2A solve_ripr over pairwise interaction signs u_i * u_j (i < j)."""
+        acts = np.asarray(actions_mat, dtype=np.float64)
+        deltas = np.asarray(obs_deltas, dtype=np.float64)
+        if deltas.ndim == 1:
+            deltas = deltas[:, None]
+        n_ch = deltas.shape[1]
+        found: dict[tuple[int, int], dict] = {}
+        for i in range(self.action_dim):
+            for j in range(i + 1, self.action_dim):
+                pair_signs = np.sign(acts[:, i] * acts[:, j])
+                cert_list: list[tuple[int, float, float]] = []
+                for ch in range(n_ch):
+                    ok, b_bits, snr = _certify_antipodal_channel_ripr(
+                        pair_signs, deltas[:, ch], null_margin_bits=self.ripr_margin_bits
+                    )
+                    if ok:
+                        cert_list.append((ch, b_bits, snr))
+                if cert_list:
+                    cert_list.sort(key=lambda t: (t[1], t[2]), reverse=True)
+                    sel = cert_list[:top_k]
+                    pledge_amt = Fraction(int(round(max(1.0, sel[0][1] * 100.0))), 100)
+                    cf = self.escrow.pledge(f"pair_{i}_{j}", pledge_amt)
+                    rec = {
+                        "pair": (i, j),
+                        "channels": [t[0] for t in sel],
+                        "b_bits": [t[1] for t in sel],
+                        "snrs": [t[2] for t in sel],
+                        "cofund_admitted": bool(cf.admitted),
+                    }
+                    found[(i, j)] = rec
+                    self.certified_pairs[(i, j)] = rec
+        return {
+            "certified_pairs": found,
+            "num_pairs": len(found),
+            "cofund_triggered": bool(self.escrow.triggered),
+        }

@@ -1,6 +1,6 @@
 # OCCAM-FLOW Theory-to-Operator Provenance Map
 
-> **Auto-generated & AST-verified** by [`operator_registry.py`](operator_registry.py) (`python -I -B operator_registry.py --check`, `37` operators · `47` AST-verified symbols · Layer 1 imports `['dataclasses', 'fractions', 'math']`).
+> **Auto-generated & AST-verified** by [`operator_registry.py`](operator_registry.py) (`python -I -B operator_registry.py --check`, `39` operators · `49` AST-verified symbols · Layer 1 imports `['dataclasses', 'fractions', 'math']`).
 
 This map explicitly separates **exact axiom/theorem operators** from **theory-motivated adaptive probes & developmental induction fields** and **emergent/engineering organ backends**, so every code primitive in `OCCAM-FLOW` traces unambiguously to its mathematical origin.
 
@@ -44,6 +44,7 @@ Structurally immutable to Layer 3 & Meta (`mutable_online = false`, enforced by 
 | `MemoryValueRegretGate` | `[Theorem-Exact]` | Exact non-regression memory value $V(h,b)-V(h)$ on intersected $A_h$, exact $\mathbb{Q}$-saddle minimax regret separating missing past memory from within-past future conflict (`3.36 -> 0.80`), & probe TV lower bound $L_{\rm probe} \ge \frac{ab}{a+b}(1-\operatorname{TV}(P,Q))$ | `CARRIAGE.md` (`74b27a69`) · `wave44` |
 | `TwoDeadlineDeferralGate` | `[Theorem-Exact]` | Exact two-deadline contingent deferral deficit $\rho = \min_a \max_z \min_b \max_{w:Z(a,w)=z} D_w(a,b)$, deadline obstruction $E_w(a)+\max_b L_w(a,b) < B_w$, & raw-pair vs ratio-collapse `(00,11)` diagnostic | `DEFERRAL.md` (`160f12cc..8abf5c3b`) · `wave44` |
 | `ExpiredCalibrationTicket` | `[Theorem-Exact]` | Premise-preserving 1-use non-renewable post-refutation calibration ticket: permits retired scalar once iff duration ratio $(1+i)(1+v)=(1+j)(1+u)$ agrees with fresh reading, then unconditionally expires | `DEFERRAL.md` (`8c985751`) · `wave44` |
+| `FactoredRefutationTicketGate` | `[Theorem-Exact]` | Exact factored-premise refutation gate enforcing $q_{\rm flip} < q_{\rm ticket}^* = \mathrm{LR}_C/(1+\mathrm{LR}_C)$ and $q_{\rm flip}^*(\beta)=\frac{k_s}{2(k_s+\beta(T-k_s))}$ before permitting 1-use partial retention | `INDUCTION_AND_PARTIAL_REFUTE.md` (Theorem B) · `DEFERRAL.md` |
 
 ---
 
@@ -58,6 +59,7 @@ Safe online calibration & pure information-theoretic morphogen induction surface
 | `DampingSpectrumPool` | `[Adaptive Realization]` | Morphogen Field 2: unified geometric damping spectrum $b_{\rm fast} \ll b_{\rm mid} \ll b_{\rm slow}$ eliminating hardcoded State/Parameter walls via Layer 1 `LedgerJ` 3-zone routing | `SHARED_MEMORY.md` (`3e6be94`) · `w44c` |
 | `ResidualNicheExcluder` | `[Adaptive Realization]` | Morphogen Field 3: orthogonal residual $D_{\rm res} = Y - \hat{Y}_{\rm frozen}$ targeting + Layer 2A `solve_ripr` decoy immunity (`0.0%` vs `83.3%` without RIPr) + $\Delta R^2_{\rm orth}$ niche exclusion | `GROWTH_BY_CONTINUATION.md`, `CERTIFIED_EMPOWERMENT.md` · `w44c` |
 | `ActionGroupSwitchbackInducer` | `[Adaptive Realization]` | Morphogen Field 4: isolated action-group antipodal switchback empowerment + Layer 1 `CoFundEscrow` macro-organ bundling (`4.00/6` vs `2.17/6` certified 6-DoF `cheetah/run` actuators, `0` decoy leaks) | `CERTIFIED_EMPOWERMENT.md`, `GROWTH_BY_CONTINUATION.md` · `w44c` |
+| `PairedInteractionEscrowProber` | `[Adaptive Realization]` | Regime-aware prober enforcing Theorem A phase boundaries ($f^*(D)=\Delta_D/(1+\Delta_D)$, $\gamma_0 \gtrless 1$) and escalating to Layer 1 `CoFundEscrow` paired interaction probing on marginal 0-bit signed-XOR residuals | `INDUCTION_AND_PARTIAL_REFUTE.md` (Theorem A) · `CERTIFIED_EMPOWERMENT.md` |
 | `AutoMacroStepCalibrator` & `LocalSNRNormalizer` | `[Adaptive Realization]` | Cures 1-step full-frame MSE dilution (`dmc_cartpole` `bits=0` wall) via multi-step horizon $k$ and local-variance SNR normalization | `wave40` · `wave42/p2` |
 | `OnlineMADPremiseGate` | `[Adaptive Realization]` | Adaptive median-absolute-deviation calibration curing fixed-threshold jitter collapse while preserving obstruction premise gating (`COMPOSE.md`) | `COMPOSE.md` · `h1`/`wave40` |
 | `PolarMomentumGuard` | `[Adaptive Realization]` | $O(2)$ unsigned-cosine + signed Page-CUSUM 180° flip detector + 1-tick null-hold momentum check (`h2`) | `POLARITY.md` · `h2`/`wave40` |

@@ -11,12 +11,12 @@
     ],
     "layer_counts": {
       "L1_Axiom": 5,
-      "L2A_Theorem": 14,
-      "L2B_Adaptive": 9,
+      "L2A_Theorem": 15,
+      "L2B_Adaptive": 10,
       "L3_Emergent": 9
     },
-    "operators_total": 37,
-    "symbols_verified": 47,
+    "operators_total": 39,
+    "symbols_verified": 49,
     "theory_links_verified": 0
   },
   "author": "XiaontOVO",
@@ -329,6 +329,23 @@
       "theory_source": "`DEFERRAL.md` (`8c985751`) · `wave44`"
     },
     {
+      "display_name": "`FactoredRefutationTicketGate`",
+      "extra_symbols": [],
+      "law_or_role": "Exact factored-premise refutation gate enforcing $q_{\\rm flip} < q_{\\rm ticket}^* = \\mathrm{LR}_C/(1+\\mathrm{LR}_C)$ and $q_{\\rm flip}^*(\\beta)=\\frac{k_s}{2(k_s+\\beta(T-k_s))}$ before permitting 1-use partial retention",
+      "layer": "L2A_Theorem",
+      "main_path": "occam_flow/layer2a_firewall/carriage_deferral.py",
+      "mutable_online": false,
+      "op_id": "L2A.factored_refutation_ticket",
+      "oss_path": "occam_v3/carriage_deferral_gates.py",
+      "status": "[Theorem-Exact]",
+      "symbol": "FactoredRefutationTicketGate",
+      "theory_files": [
+        "research/jepa/theory/INDUCTION_AND_PARTIAL_REFUTE.md",
+        "research/jepa/theory/DEFERRAL.md"
+      ],
+      "theory_source": "`INDUCTION_AND_PARTIAL_REFUTE.md` (Theorem B) · `DEFERRAL.md`"
+    },
+    {
       "display_name": "`PrimalDualAccuracyPressure`",
       "extra_symbols": [],
       "law_or_role": "Dual multiplier $w_i^{(t+1)}=\\mathrm{clip}(w_i^{(t)}+\\eta_w\\cdot\\mathrm{deadband}(e_t-\\epsilon_{\\rm target},\\delta_{\\rm hyst}), w_{\\min}, w_{\\max})$ operationalizing external pressure & price sweep; strictly requires multi-step $d_H(Y)$",
@@ -410,6 +427,23 @@
         "research/jepa/theory/CERTIFIED_EMPOWERMENT.md"
       ],
       "theory_source": "`CERTIFIED_EMPOWERMENT.md`, `GROWTH_BY_CONTINUATION.md` · `w44c`"
+    },
+    {
+      "display_name": "`PairedInteractionEscrowProber`",
+      "extra_symbols": [],
+      "law_or_role": "Regime-aware prober enforcing Theorem A phase boundaries ($f^*(D)=\\Delta_D/(1+\\Delta_D)$, $\\gamma_0 \\gtrless 1$) and escalating to Layer 1 `CoFundEscrow` paired interaction probing on marginal 0-bit signed-XOR residuals",
+      "layer": "L2B_Adaptive",
+      "main_path": "occam_flow/layer2b_induction/developmental_induction.py",
+      "mutable_online": true,
+      "op_id": "L2B.paired_interaction_prober",
+      "oss_path": "occam_v3/developmental_induction.py",
+      "status": "[Adaptive Realization]",
+      "symbol": "PairedInteractionEscrowProber",
+      "theory_files": [
+        "research/jepa/theory/INDUCTION_AND_PARTIAL_REFUTE.md",
+        "research/jepa/theory/CERTIFIED_EMPOWERMENT.md"
+      ],
+      "theory_source": "`INDUCTION_AND_PARTIAL_REFUTE.md` (Theorem A) · `CERTIFIED_EMPOWERMENT.md`"
     },
     {
       "display_name": "`AutoMacroStepCalibrator` & `LocalSNRNormalizer`",
