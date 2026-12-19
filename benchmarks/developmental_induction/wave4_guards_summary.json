@@ -1,0 +1,32 @@
+{
+  "wall_seconds": 0.012,
+  "results": {
+    "l2a_stdlib_imports": [
+      "__future__",
+      "dataclasses",
+      "fractions",
+      "math",
+      "typing"
+    ],
+    "C37_coupled_k_star": [
+      null,
+      1
+    ],
+    "C38_dev_climb": [
+      0,
+      1,
+      2,
+      3,
+      null
+    ],
+    "C39_rg_hysteresis": [
+      1,
+      2
+    ],
+    "C40_tool_H_star": "16",
+    "C41_drift_thresholds": [
+      "7/57",
+      "33/35"
+    ]
+  }
+}

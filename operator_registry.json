@@ -11,12 +11,12 @@
     ],
     "layer_counts": {
       "L1_Axiom": 5,
-      "L2A_Theorem": 32,
-      "L2B_Adaptive": 19,
-      "L3_Emergent": 12
+      "L2A_Theorem": 37,
+      "L2B_Adaptive": 20,
+      "L3_Emergent": 13
     },
-    "operators_total": 68,
-    "symbols_verified": 78,
+    "operators_total": 75,
+    "symbols_verified": 87,
     "theory_links_verified": 0
   },
   "author": "XiaontOVO",
@@ -625,6 +625,86 @@
       "theory_source": "`DELAYED_CREDIT_AND_EVENT_PORT.md` (`C36`)"
     },
     {
+      "display_name": "`GlobalCouplingLyapunovMonitor`",
+      "extra_symbols": [],
+      "law_or_role": "Serialized shared-`FlatBitPool` Lyapunov edit admission (eliminating synchronous cap thrashing), exact discrete cross-module curl-damping cycle impossibility audit, and coupled `C36`$\\leftrightarrow$`C25`$\\leftrightarrow$`C34` port-horizon-security conservation budget",
+      "layer": "L2A_Theorem",
+      "main_path": "occam_flow/layer2a_firewall/wave4_constraint_guards.py",
+      "mutable_online": false,
+      "op_id": "L2A.global_coupling_lyapunov_monitor",
+      "oss_path": "occam_v3/wave4_constraint_guards.py",
+      "status": "[Theorem-Exact]",
+      "symbol": "GlobalCouplingLyapunovMonitor",
+      "theory_files": [
+        "research/jepa/theory/MULTI_MODULE_STABILITY_CONSTRAINTS.md"
+      ],
+      "theory_source": "`MULTI_MODULE_STABILITY_CONSTRAINTS.md` (`C37`)"
+    },
+    {
+      "display_name": "`FiniteSampleMarginAndInterferenceGuard`",
+      "extra_symbols": [],
+      "law_or_role": "Non-asymptotic RIPr margin $\\Delta_{\\rm RIPr}$ & under-sampled refusal $N_{\\rm refuse}$, finite-sample safe Dobrushin horizon $k^*_{\\rm safe}$, quadratic forgetting ceiling $\\alpha_{\\max}(\\delta)$ triggering `OrganBank` freeze + `D_res`, and action-contrast non-collapse variance/rank floor",
+      "layer": "L2A_Theorem",
+      "main_path": "occam_flow/layer2a_firewall/wave4_constraint_guards.py",
+      "mutable_online": false,
+      "op_id": "L2A.finite_sample_margin_interference_guard",
+      "oss_path": "occam_v3/wave4_constraint_guards.py",
+      "status": "[Theorem-Exact]",
+      "symbol": "FiniteSampleMarginAndInterferenceGuard",
+      "theory_files": [
+        "research/jepa/theory/HIGH_DIM_ESTIMATION_CONSTRAINTS.md"
+      ],
+      "theory_source": "`HIGH_DIM_ESTIMATION_CONSTRAINTS.md` (`C38`)"
+    },
+    {
+      "display_name": "`SlotVsFieldRenormalizationGate`",
+      "extra_symbols": [],
+      "law_or_role": "Dyadic RG marginal-density cutoff $\\ell^*(\\lambda)$ with damped scale hysteresis and 3-way `Pure Slots` / `Pure RG Field` / `Hybrid` representation phase gate",
+      "layer": "L2A_Theorem",
+      "main_path": "occam_flow/layer2a_firewall/wave4_constraint_guards.py",
+      "mutable_online": false,
+      "op_id": "L2A.slot_vs_field_renormalization_gate",
+      "oss_path": "occam_v3/wave4_constraint_guards.py",
+      "status": "[Theorem-Exact]",
+      "symbol": "SlotVsFieldRenormalizationGate",
+      "theory_files": [
+        "research/jepa/theory/FIELD_RENORMALIZATION_CONSTRAINTS.md"
+      ],
+      "theory_source": "`FIELD_RENORMALIZATION_CONSTRAINTS.md` (`C39`)"
+    },
+    {
+      "display_name": "`ExternalMemoryAndToolViabilityGate`",
+      "extra_symbols": [],
+      "law_or_role": "Exact $T$-tick BSC external decay $q_T(p_{\\rm ext})$, Rep-3 / Hamming `[7,4,3]` ECC & Fano ceiling, super-capacity pointer & `GF(16)` MAC anti-tamper authenticator, and exact tool amortization $H_{\\rm tool}^*$ + durability $p_{\\rm brk}^*$",
+      "layer": "L2A_Theorem",
+      "main_path": "occam_flow/layer2a_firewall/wave4_constraint_guards.py",
+      "mutable_online": false,
+      "op_id": "L2A.external_memory_and_tool_gate",
+      "oss_path": "occam_v3/wave4_constraint_guards.py",
+      "status": "[Theorem-Exact]",
+      "symbol": "ExternalMemoryAndToolViabilityGate",
+      "theory_files": [
+        "research/jepa/theory/EXTERNAL_MEMORY_AND_TOOLS.md"
+      ],
+      "theory_source": "`EXTERNAL_MEMORY_AND_TOOLS.md` (`C40`)"
+    },
+    {
+      "display_name": "`EcologicalCascadeAndInheritanceGuard`",
+      "extra_symbols": [],
+      "law_or_role": "$N\\ge 3$ exploratory free-rider reciprocity audit, attested vs unattested peer cascade grounding gate, individual-vs-coalition convention stability router, and refutable intergenerational `OrganBank` inheritance gate defeating the cultural dogma trap",
+      "layer": "L2A_Theorem",
+      "main_path": "occam_flow/layer2a_firewall/wave4_constraint_guards.py",
+      "mutable_online": false,
+      "op_id": "L2A.ecological_cascade_and_inheritance_guard",
+      "oss_path": "occam_v3/wave4_constraint_guards.py",
+      "status": "[Theorem-Exact]",
+      "symbol": "EcologicalCascadeAndInheritanceGuard",
+      "theory_files": [
+        "research/jepa/theory/MULTIAGENT_ECOLOGY_AND_INHERITANCE.md"
+      ],
+      "theory_source": "`MULTIAGENT_ECOLOGY_AND_INHERITANCE.md` (`C41`)"
+    },
+    {
       "display_name": "`PrimalDualAccuracyPressure`",
       "extra_symbols": [],
       "law_or_role": "Dual multiplier $w_i^{(t+1)}=\\mathrm{clip}(w_i^{(t)}+\\eta_w\\cdot\\mathrm{deadband}(e_t-\\epsilon_{\\rm target},\\delta_{\\rm hyst}), w_{\\min}, w_{\\max})$ operationalizing external pressure & price sweep; strictly requires multi-step $d_H(Y)$",
@@ -940,6 +1020,22 @@
       "theory_source": "`AVERTED.md` · `wave40`"
     },
     {
+      "display_name": "`PatchRIPrFirewall` (`64x64` Pixel-Patch Empowerment Gate)",
+      "extra_symbols": [],
+      "law_or_role": "Layer 2B visual-patch adaptation of Layer 2A `solve_ripr` certifying active 6-DoF controllable pixel patches while rejecting Noisy-TV & switching-mirror decoys (`100%` decoy rejection, `0` leaked across 4 DMC tasks & `F1` 0-bit noise refusal)",
+      "layer": "L2B_Adaptive",
+      "main_path": "benchmarks/official_dmc_mujoco/latent_wm_6dof/occam_latent_wm.py",
+      "mutable_online": true,
+      "op_id": "L2B.patch_ripr_firewall",
+      "oss_path": "benchmarks/latent_wm_6dof/occam_latent_wm.py",
+      "status": "[Adaptive Realization]",
+      "symbol": "PatchRIPrFirewall",
+      "theory_files": [
+        "research/jepa/theory/CERTIFIED_EMPOWERMENT.md"
+      ],
+      "theory_source": "`CERTIFIED_EMPOWERMENT.md` (`C05`) · `wave44/w44b`"
+    },
+    {
       "display_name": "`Int4QuantizedDynamics` & `EmergentWorldOrgan`",
       "extra_symbols": [
         "Int4QuantizedDynamics"
@@ -1117,6 +1213,27 @@
         "research/jepa/theory/IMAGINATION_AND_GOAL_DUALITY.md"
       ],
       "theory_source": "`IMAGINATION_AND_GOAL_DUALITY.md` (`C25`)"
+    },
+    {
+      "display_name": "`GrowingLatentWorldModel` (`LatentRSSMStageNet` + `ResidualShiftOrgan`)",
+      "extra_symbols": [
+        "LatentRSSMStageNet",
+        "ResidualShiftOrgan"
+      ],
+      "law_or_role": "0-neuron-start growing recurrent latent imagination world model billed strictly in `int4` inside Layer 1 `FlatBitPool` (`B_core` up to `4,000,000` bits, `Stage 0 -> 6`, `1,402` neurons) with pixel-only `MPPI` planning & `RestartSupermartingaleR` shift refutation",
+      "layer": "L3_Emergent",
+      "main_path": "benchmarks/official_dmc_mujoco/latent_wm_6dof/occam_latent_wm.py",
+      "mutable_online": true,
+      "op_id": "L3.growing_latent_world_model",
+      "oss_path": "benchmarks/latent_wm_6dof/occam_latent_wm.py",
+      "status": "[Emergent Backend]",
+      "symbol": "GrowingLatentWorldModel",
+      "theory_files": [
+        "research/jepa/theory/SHARED_MEMORY.md",
+        "research/jepa/theory/CERTIFIED_EMPOWERMENT.md",
+        "research/jepa/theory/IMAGINATION_AND_GOAL_DUALITY.md"
+      ],
+      "theory_source": "`SHARED_MEMORY.md` (`C14`), `CERTIFIED_EMPOWERMENT.md` (`C05`), `IMAGINATION_AND_GOAL_DUALITY.md` (`C25`) · `wave44/w44b`"
     },
     {
       "display_name": "`BilledEpisodicMemory`",

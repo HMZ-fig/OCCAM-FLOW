@@ -340,6 +340,46 @@ OPERATOR_REGISTRY: tuple[OperatorEntry, ...] = (
         "`DELAYED_CREDIT_AND_EVENT_PORT.md` (`C36`)",
         theory_files=("research/jepa/theory/DELAYED_CREDIT_AND_EVENT_PORT.md",),
     ),
+    OperatorEntry(
+        "L2A.global_coupling_lyapunov_monitor", "L2A_Theorem", "[Theorem-Exact]", "GlobalCouplingLyapunovMonitor",
+        "`GlobalCouplingLyapunovMonitor`",
+        "occam_flow/layer2a_firewall/wave4_constraint_guards.py", "occam_v3/wave4_constraint_guards.py", False,
+        r"Serialized shared-`FlatBitPool` Lyapunov edit admission (eliminating synchronous cap thrashing), exact discrete cross-module curl-damping cycle impossibility audit, and coupled `C36`$\leftrightarrow$`C25`$\leftrightarrow$`C34` port-horizon-security conservation budget",
+        "`MULTI_MODULE_STABILITY_CONSTRAINTS.md` (`C37`)",
+        theory_files=("research/jepa/theory/MULTI_MODULE_STABILITY_CONSTRAINTS.md",),
+    ),
+    OperatorEntry(
+        "L2A.finite_sample_margin_interference_guard", "L2A_Theorem", "[Theorem-Exact]", "FiniteSampleMarginAndInterferenceGuard",
+        "`FiniteSampleMarginAndInterferenceGuard`",
+        "occam_flow/layer2a_firewall/wave4_constraint_guards.py", "occam_v3/wave4_constraint_guards.py", False,
+        r"Non-asymptotic RIPr margin $\Delta_{\rm RIPr}$ & under-sampled refusal $N_{\rm refuse}$, finite-sample safe Dobrushin horizon $k^*_{\rm safe}$, quadratic forgetting ceiling $\alpha_{\max}(\delta)$ triggering `OrganBank` freeze + `D_res`, and action-contrast non-collapse variance/rank floor",
+        "`HIGH_DIM_ESTIMATION_CONSTRAINTS.md` (`C38`)",
+        theory_files=("research/jepa/theory/HIGH_DIM_ESTIMATION_CONSTRAINTS.md",),
+    ),
+    OperatorEntry(
+        "L2A.slot_vs_field_renormalization_gate", "L2A_Theorem", "[Theorem-Exact]", "SlotVsFieldRenormalizationGate",
+        "`SlotVsFieldRenormalizationGate`",
+        "occam_flow/layer2a_firewall/wave4_constraint_guards.py", "occam_v3/wave4_constraint_guards.py", False,
+        r"Dyadic RG marginal-density cutoff $\ell^*(\lambda)$ with damped scale hysteresis and 3-way `Pure Slots` / `Pure RG Field` / `Hybrid` representation phase gate",
+        "`FIELD_RENORMALIZATION_CONSTRAINTS.md` (`C39`)",
+        theory_files=("research/jepa/theory/FIELD_RENORMALIZATION_CONSTRAINTS.md",),
+    ),
+    OperatorEntry(
+        "L2A.external_memory_and_tool_gate", "L2A_Theorem", "[Theorem-Exact]", "ExternalMemoryAndToolViabilityGate",
+        "`ExternalMemoryAndToolViabilityGate`",
+        "occam_flow/layer2a_firewall/wave4_constraint_guards.py", "occam_v3/wave4_constraint_guards.py", False,
+        r"Exact $T$-tick BSC external decay $q_T(p_{\rm ext})$, Rep-3 / Hamming `[7,4,3]` ECC & Fano ceiling, super-capacity pointer & `GF(16)` MAC anti-tamper authenticator, and exact tool amortization $H_{\rm tool}^*$ + durability $p_{\rm brk}^*$",
+        "`EXTERNAL_MEMORY_AND_TOOLS.md` (`C40`)",
+        theory_files=("research/jepa/theory/EXTERNAL_MEMORY_AND_TOOLS.md",),
+    ),
+    OperatorEntry(
+        "L2A.ecological_cascade_and_inheritance_guard", "L2A_Theorem", "[Theorem-Exact]", "EcologicalCascadeAndInheritanceGuard",
+        "`EcologicalCascadeAndInheritanceGuard`",
+        "occam_flow/layer2a_firewall/wave4_constraint_guards.py", "occam_v3/wave4_constraint_guards.py", False,
+        r"$N\ge 3$ exploratory free-rider reciprocity audit, attested vs unattested peer cascade grounding gate, individual-vs-coalition convention stability router, and refutable intergenerational `OrganBank` inheritance gate defeating the cultural dogma trap",
+        "`MULTIAGENT_ECOLOGY_AND_INHERITANCE.md` (`C41`)",
+        theory_files=("research/jepa/theory/MULTIAGENT_ECOLOGY_AND_INHERITANCE.md",),
+    ),
     # --- Layer 2B: Theory-Motivated Self-Adaptive Probes & Developmental Induction Fields ---
     OperatorEntry(
         "L2B.primal_dual_pressure", "L2B_Adaptive", "[Adaptive Realization]", "PrimalDualAccuracyPressure",
@@ -493,6 +533,14 @@ OPERATOR_REGISTRY: tuple[OperatorEntry, ...] = (
         "`AVERTED.md` · `wave40`",
         theory_files=("research/jepa/theory/AVERTED.md",),
     ),
+    OperatorEntry(
+        "L2B.patch_ripr_firewall", "L2B_Adaptive", "[Adaptive Realization]", "PatchRIPrFirewall",
+        "`PatchRIPrFirewall` (`64x64` Pixel-Patch Empowerment Gate)",
+        "benchmarks/official_dmc_mujoco/latent_wm_6dof/occam_latent_wm.py", "benchmarks/latent_wm_6dof/occam_latent_wm.py", True,
+        r"Layer 2B visual-patch adaptation of Layer 2A `solve_ripr` certifying active 6-DoF controllable pixel patches while rejecting Noisy-TV & switching-mirror decoys (`100%` decoy rejection, `0` leaked across 4 DMC tasks & `F1` 0-bit noise refusal)",
+        "`CERTIFIED_EMPOWERMENT.md` (`C05`) · `wave44/w44b`",
+        theory_files=("research/jepa/theory/CERTIFIED_EMPOWERMENT.md",),
+    ),
     # --- Layer 3: Purely Emergent Organs & Empirical Backends ---
     OperatorEntry(
         "L3.emergent_world_organ", "L3_Emergent", "[Emergent Backend]", "EmergentWorldOrgan",
@@ -579,6 +627,15 @@ OPERATOR_REGISTRY: tuple[OperatorEntry, ...] = (
         r"`FlatBitPool`-billed expectile-weighted backward TD($\lambda$) terminal value head bootstrapped at the `ImaginationHorizonGuard` frontier $k^*$ (cures `H=6` short-MPPI blindness on 30-step sparse goal: `87.5%` vs `0.0%` success)",
         "`IMAGINATION_AND_GOAL_DUALITY.md` (`C25`)",
         theory_files=("research/jepa/theory/IMAGINATION_AND_GOAL_DUALITY.md",),
+    ),
+    OperatorEntry(
+        "L3.growing_latent_world_model", "L3_Emergent", "[Emergent Backend]", "GrowingLatentWorldModel",
+        "`GrowingLatentWorldModel` (`LatentRSSMStageNet` + `ResidualShiftOrgan`)",
+        "benchmarks/official_dmc_mujoco/latent_wm_6dof/occam_latent_wm.py", "benchmarks/latent_wm_6dof/occam_latent_wm.py", True,
+        r"0-neuron-start growing recurrent latent imagination world model billed strictly in `int4` inside Layer 1 `FlatBitPool` (`B_core` up to `4,000,000` bits, `Stage 0 -> 6`, `1,402` neurons) with pixel-only `MPPI` planning & `RestartSupermartingaleR` shift refutation",
+        "`SHARED_MEMORY.md` (`C14`), `CERTIFIED_EMPOWERMENT.md` (`C05`), `IMAGINATION_AND_GOAL_DUALITY.md` (`C25`) · `wave44/w44b`",
+        theory_files=("research/jepa/theory/SHARED_MEMORY.md", "research/jepa/theory/CERTIFIED_EMPOWERMENT.md", "research/jepa/theory/IMAGINATION_AND_GOAL_DUALITY.md"),
+        extra_symbols=("LatentRSSMStageNet", "ResidualShiftOrgan"),
     ),
     OperatorEntry(
         "L3.billed_episodic_memory", "L3_Emergent", "[Emergent Backend]", "BilledEpisodicMemory",
