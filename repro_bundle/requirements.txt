@@ -1,0 +1,6 @@
+# Minimal requirements for OCCAM-FLOW v3 repro_bundle
+# Note: occam_v3/axiom_core.py, occam_v3/referee_probe.py, and meta_tower.py
+# require ONLY the Python 3.10+ standard library (zero third-party packages).
+numpy>=1.24,<3.0
+# Required only for --full 2D planar physics benchmarks (pusht_g1, pusht_g2, scrambled_e1):
+pymunk>=7.0,<8.0

@@ -1,0 +1,300 @@
+\documentclass[10pt,letterpaper]{article}
+
+\ifdefined\pdfsuppresswarningpagegroup
+  \pdfsuppresswarningpagegroup=1
+\fi
+\ifdefined\pdfinfoomitdate
+  \pdfinfoomitdate=1
+\fi
+\ifdefined\pdftrailerid
+  \pdftrailerid{}
+\fi
+
+\usepackage[margin=0.82in,top=0.80in,bottom=0.82in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{titlesec}
+\usepackage{hyperref}
+
+\definecolor{occamnavy}{HTML}{1B365D}
+\definecolor{occamteal}{HTML}{0E7C7B}
+\definecolor{occamcoral}{HTML}{991B1B}
+\definecolor{occamslate}{HTML}{475569}
+\definecolor{occambg}{HTML}{F8FAFC}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=occamnavy,
+  citecolor=occamteal,
+  urlcolor=occamnavy,
+  pdftitle={OCCAM-FLOW v3: A Strictly Layered, Self-Refuting World Model Architecture from Zero Neurons and Zero Priors},
+  pdfauthor={XiaontOVO},
+  pdfsubject={World Models, Active Refutation, Finite Bit Budgets, Emergent Topology, Push-T}
+}
+
+\captionsetup{
+  font=small,
+  labelfont={bf,color=occamnavy},
+  skip=6pt
+}
+
+\titleformat{\section}
+  {\large\bfseries\color{occamnavy}}
+  {\thesection.}{0.5em}{}
+\titleformat{\subsection}
+  {\normalsize\bfseries\color{occamnavy}}
+  {\thesubsection}{0.5em}{}
+\titlespacing*{\section}{0pt}{10pt plus 2pt minus 2pt}{4pt}
+\titlespacing*{\subsection}{0pt}{7pt plus 1pt minus 1pt}{3pt}
+
+\setlist[itemize]{leftmargin=1.35em,itemsep=2pt,topsep=3pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=1.45em,itemsep=2pt,topsep=3pt,parsep=0pt}
+
+\newtheoremstyle{occamthm}{5pt}{5pt}{\itshape}{}{\bfseries\color{occamnavy}}{.}{0.5em}{}
+\theoremstyle{occamthm}
+\newtheorem{axiom}{Axiom}
+\newtheorem{proposition}{Proposition}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\setlength{\parskip}{3.5pt}
+\setlength{\parindent}{0pt}
+\emergencystretch=1.8em
+\renewcommand{\topfraction}{0.88}
+\renewcommand{\bottomfraction}{0.80}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.78}
+
+\begin{document}
+
+\begin{center}
+  {\color{occamnavy}\rule{\textwidth}{1.6pt}}\\[7pt]
+  {\Large\bfseries\color{occamnavy} OCCAM-FLOW v3: A Strictly Layered, Self-Refuting World Model\\Architecture from Zero Neurons and Zero Priors\par}\vspace{6pt}
+  {\normalsize\bfseries XiaontOVO\footnote{Zenodo Restricted-Access Preprint v1 (\texttt{1.0.0-restricted}). Code repository: \url{https://github.com/HMZ-fig/OCCAM-FLOW}.}}\\[5pt]
+  {\color{occamteal}\rule{\textwidth}{0.9pt}}
+\end{center}
+
+\vspace{2pt}
+\noindent\fcolorbox{occamnavy!30}{occambg}{\begin{minipage}{\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax}
+\vspace{3pt}
+{\small\bfseries\color{occamnavy} Abstract.}
+{\small Contemporary world models and visuomotor policies typically start from millions of pretrained weights, fixed spatial grids, dense reward or demonstration supervision, and mutable training objectives that cannot certify whether learned representations capture genuine causal controllability or stochastic decoys. We present \textbf{OCCAM-FLOW v3}, a strictly three-layer modular architecture that grows sensory topology, frozen execution reflexes, quantized neural dynamics, and closed-loop control skills online from \textbf{0 neurons}, \textbf{0 payload bits}, and a single scalar root $W^{(0)}$, observing only raw port bytes, its own actions $u_t$, and delayed binary outcomes $h_t$.
+
+The architecture enforces an AST-verified, one-way dependency and immutability hierarchy: \textbf{Layer~1} (\texttt{axiom\_core.py}, permanently frozen, pure Python stdlib only) instantiates a zero-prior causal port, a single untyped finite bit pool $\mathrm{FlatBitPool}(B_{\mathrm{core}}, D_{\mathrm{out}})$ with hierarchical finite damping $0 < b_{\mathrm{act}} \ll b_{\mathrm{topo}} < \infty$, and a unified evolution ledger $J(C;D)$ with four atomic edits; \textbf{Layer~2} (\texttt{referee\_probe.py}) enforces a write-locked firewall between \textbf{Layer~2A} (immutable axiom red-lines: convex-hull RIPr, exact-integer Ville-safe active refutation $R$, outward-rounded integer dyadic switchback \texttt{PaidReferee}, 31--32\,B 8-price tracking, separate memory-edit vs.\ policy evaluation, and a non-i.i.d.\ \texttt{EarlyHandbackExposureCap} $\leq 49/1024$) and \textbf{Layer~2B} (the sole self-adaptive iteration surface); and \textbf{Layer~3} (\texttt{emergent\_organs.py}) grows all topologies, 8-bit reflexes, on-demand \texttt{int4} dynamics preserving discontinuous residuals $D_{\mathrm{res}}$, and closed-loop Meta-Tower skills strictly from Layers~1--2.
+
+Across cold-verified benchmarks with zero pretraining and zero ground-truth state leakage (AST-audited $32/32$ and $28/28$), OCCAM-FLOW v3 achieves: (i)~\textbf{59/60 (98.33\%)} on full-arena RGB Push-T (\texttt{pymunk 7.2.0}) at strict $\mathrm{IoU} \geq 0.85$ (median $0.9078$), beating a fixed nominal oracle-pose bound ($54/60 = 90.0\%$) while surviving $+115^\circ$ inverted-RGB gauge shifts ($85.0\%$), slow-decay ghosts ($90.0\%$, $0/20$ hijacks vs.\ $18/20$), and mid-episode $2.5\times$ physics shifts ($95.0\%$, $0$ $L_0$ teardowns); (ii)~\textbf{58/60 (96.7\%)} on fresh 4-regime adversarial Push-T ($0/15$ ghost hijacks, paired $p = 5.72\times 10^{-6}$; upgrading earlier adversarial baseline $77.5\% \to 95.0\%$); (iii)~a standalone 318-line stdlib \texttt{meta\_tower.py} kernel winning \textbf{12/12} paired comparator tests ($p \leq 1.13\times 10^{-16}$, $0/6{,}622$ prefix violations); (iv)~\textbf{100.0\%} scrambled-camera recovery from scalar $W^{(0)}$ ($R^2 = 0.9130$, $0/7{,}680$ decoy bytes); and (v)~\textbf{6.51$\times$} open-loop $H=8$ MSE reduction ($24/24$ wins, $80$\,b, $0\%$ decoys) curing 1-step full-frame MSE dormancy on thin-pole scenes. We preserve an Honest Failure \& Impossibility Atlas documenting every proven mathematical and physical wall and candidly scope our 2D planar findings relative to LeWM, DreamerV3, and Diffusion Policy.}
+\vspace{3pt}
+\end{minipage}}
+
+\section{Introduction: Structural Immutability for General World Models}
+
+An autonomous world model operating inside an open, non-stationary environment confronts three coupled failure modes that parameter scaling alone does not eliminate:
+\begin{enumerate}
+  \item \textbf{Decoy Capture (Noisy-TV and Switching-Mirror Traps):} Mutual-information, prediction-error, and variance-driven exploration assign high utility to uncontrollable stochastic distractors and switching mirrors that carry $+0.50$ to $+0.90$\,bits of raw mutual information yet zero causal controllability.
+  \item \textbf{Self-Deception under Mutable Objectives:} Allowing meta-learning or online optimization to jointly adjust representational proposals and certification thresholds triggers runaway gaming. In our controlled meta-tower ablation (\texttt{g3/F1}), removing referee immutability collapses decoy admission to \textbf{97.64\%} within $0.98$ rounds (\textbf{52.37\%} even when only thresholds are mutable).
+  \item \textbf{Bit-Budget Saturation vs.\ Sub-Pixel Dormancy:} Infinite topological persistence saturates tight memory budgets under distribution shift (\texttt{e1/F3}: $5\%$ vs.\ $100\%$; \texttt{g3}: $2{,}086$ overflows), whereas naive 1-step full-frame MSE remains completely dormant ($0$\,bits grown) when small foreground bodies move less than one pixel per step (exposed on live Colab L4 \texttt{dmc\_cartpole}, where $0$-bit persistence achieved $0.00032$ MSE).
+\end{enumerate}
+
+\textbf{Core Architectural Move.} Rather than patching pretrained neural networks with heuristic regularizers, \textbf{OCCAM-FLOW v3} resolves all three failures through a strict, AST-enforced separation of powers: \emph{Layer~1} freezes the causal port, finite bit pool, and evolution ledger in pure stdlib; \emph{Layer~2} erects an immutable write-lock between mathematical refutation red-lines (\emph{Layer~2A}) and self-adaptive probes (\emph{Layer~2B}); and \emph{Layer~3} grows every sensory topology, frozen reflex, quantized neural module, and closed-loop planner strictly from zero neurons and scalar root $W^{(0)}$.
+
+\textbf{Historical Lineage.} OCCAM-FLOW v3 consolidates an iterative research progression---from \texttt{PB-GCFA} and the 198-line \texttt{OCCAM-DUEL} active-refutation kernel, through \texttt{OCCAM-FLOW v1} (274-line unified ledger and dynamic DPI) and \texttt{OCCAM-FLOW v2} (Paley~II silent binding, integer \texttt{PaidReferee}, 8-bit execution freezing, and swept-safe Push-T)---into a single frozen modular stack aligned with the 5-level Theory Tower (\texttt{META\_THEORY.md}: Level~0 Boundary through Level~4 Transfer) and its exact rational companion derivations.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig1_three_layer_arch.pdf}
+  \caption{\textbf{OCCAM-FLOW v3 strict three-layer architecture.} Dependency flow is AST-verified one-way ($\text{Layer~1} \to \text{Layer~2} \to \text{Layer~3}$). Layer~1 (\texttt{axiom\_core.py}) imports strictly Python stdlib (\texttt{dataclasses}, \texttt{fractions}, \texttt{math}). Layer~2 splits locked mathematical red-lines (2A) from self-adaptive probes (2B) via a runtime \texttt{NO WRITE LOCK} firewall. Layer~3 grows all organs from $0$ neurons, $0$ bits, and scalar root $W^{(0)}$.}
+  \label{fig:arch}
+\end{figure}
+
+\section{The Strict Three-Layer Modular Architecture}
+
+Figure~\ref{fig:arch} summarizes the module boundaries, immutability locks, and closed-loop causal port of \texttt{occam\_v3/}.
+
+\subsection{Layer 1: Permanently Frozen Axiom Kernel (\texttt{axiom\_core.py})}
+
+AST verification (\texttt{wave40} Test~A) confirms that \texttt{occam\_v3/\allowbreak axiom\_core.py} imports strictly \texttt{dataclasses}, \texttt{fractions}, and \texttt{math}---zero \texttt{numpy}, \texttt{torch}, \texttt{pymunk}, or Layer~2/3 references---and remained byte-for-byte unchanged across subsequent Layer~2 protocol upgrades. It codifies three axioms:
+
+\begin{axiom}[Zero-Prior Causal Port and Scalar Root $W^{(0)}$]
+The learner observes exclusively raw port bytes, its own actions $u_t$, and delayed binary returns $h_t$. Ground-truth poses, shaped rewards, regime identifiers, and hardcoded 2D spatial grids are prohibited; every organ initializes from a single scalar root $W^{(0)}$ with $0$ neurons and $0$ payload bits.
+\end{axiom}
+
+\begin{axiom}[Untyped Flat Bit Pool, Synchronous Outlet, and Hierarchical Finite Damping]
+All sensory nodes, quantized weights, reflexes, and meta-policies share one untyped pool $\mathrm{FlatBitPool}(B_{\mathrm{core}}, D_{\mathrm{out}})$ enforcing $\mathrm{used\_bits} \leq B_{\mathrm{core}}$ at every tick with zero deferred deletion, exact symmetric \texttt{int4} packing (\texttt{int4\_\allowbreak packed\_\allowbreak bits}, preventing float32 capacity smuggling), synchronous retirement through outlet $D_{\mathrm{out}}$, and hierarchical finite damping:
+\begin{equation}
+  0 \;<\; b_{\mathrm{act}} \;\ll\; b_{\mathrm{topo}} \;<\; \infty.
+\end{equation}
+\end{axiom}
+
+Cheap reversible activation gating ($b_{\mathrm{act}}$) enables fast switching across recurring regimes, whereas high-damping yet strictly finite topological retirement ($b_{\mathrm{topo}}$) prevents both premature thrashing ($b_{\mathrm{topo}}=0$) and tight-pool gridlock ($b_{\mathrm{topo}}=\infty$).
+
+\begin{axiom}[Unified Evolution Ledger $J(C;D)$ and Four Atomic Edits]
+Structural transitions optimize the exact-rational continuation ledger
+\begin{equation}
+  J(C; D) \;=\; c\,H(C) \;+\; \sum_{i} w_i\,H(Y_i \mid C) \;+\; a\,H(C \mid D) \;+\; b\,H(D \mid C),
+\end{equation}
+partitioning marginal utility $u$ into \textbf{Growth} ($u > c+a$), \textbf{Hysteresis} ($c-b \leq u \leq c+a$), and \textbf{Apoptosis} ($u < c-b$). The same ledger unifies $k$-bundle \texttt{CoGrow}, exact \texttt{Fraction} Lindahl co-funded multi-flow acquisition (verified at exact trigger $N^*=5$, $\sum \mathrm{shares}=120$, $0/64$ deficits), execution-tier \texttt{FreezeOrRetire}, and atomic partial \texttt{TakeoverSwap}. All four edits enforce state handoff, direct-to-root endpoint auditing (defeating chained $0.75\varepsilon \to 1.50\varepsilon$ drift non-transitivity; $64/64$ drifted-leaf promotions blocked in \texttt{g3}), and Data Processing Inequality (DPI) monotonicity.
+\end{axiom}
+
+\subsection{Layer 2A: Immutable Axiom Red-Lines (\texttt{referee\_probe.py}, Locked)}
+
+Layer~2 (\texttt{referee\_probe.py}) imports strictly stdlib (\texttt{bisect}, \texttt{collections}, \texttt{dataclasses}, \texttt{fractions}, \texttt{math}, \texttt{statistics}, \texttt{types}) plus \texttt{axiom\_core}. Section~2A is write-locked at runtime via \texttt{MappingProxyType} (writing to \texttt{AXIOM\_\allowbreak REDLINE\_\allowbreak SPEC} raises \texttt{TypeError}) and \texttt{\_\_setattr\_\_} guards (\texttt{AttributeError} on mutation); online learners and Layer~2B hold zero write paths to Layer~2A.
+\begin{itemize}
+  \item \textbf{Convex-Hull RIPr (\texttt{solve\_ripr}):} Waterfill--Newton solver certifying causal empowerment against the worst-case convex hull of decoy channels with duality gap $< 10^{-9}$\,bits. Yields exact $0.0$\,bits on Noisy-TV and $0.7$ switching-mirror decoys (\texttt{t8}: $98.44\% \to 0.00\%$ FP; \texttt{e1}: $0/7{,}680$ decoy bytes refined; \texttt{e2}: $0.0$\,b $\Delta B$ despite $+0.50$--$0.90$\,b raw MI) while certifying $0.531004$\,bits ($\text{gap}=0.0$) on causal channels (\texttt{wave40} Test~A).
+  \item \textbf{Exact-Integer Active Refutation (\texttt{RestartSupermartingaleR}):} Fixed-point supermartingale ($\mathrm{UNIT}=2^{64}$) satisfying Ville's inequality with zero float64 ULP drift (\texttt{m5}: $8/16 > 1$ ULP violations reduced to $0/16$); refutes shifted laws in $O(\log k)$ ($3$ steps in Test~A).
+  \item \textbf{Outward-Rounded Integer \texttt{DyadicSwitchbackPaidReferee}:} Single-path, zero-counterfactual net-gain certifier built on exact integer roots $2^{1/4096}$ (12 \texttt{isqrt} passes), dyadic switchback blocks $L \in \{1,2,4,8,16\}$, Kraft-summable error budgets ($\sum \delta_k = 31/3840 < 1/120$), and accountable risk $\max(Y^{\mathrm{steady}}, Y^{\mathrm{full}})$. Eliminates carryover-wear false positives (\texttt{v2/F3} $64/64 \to 0/64$ in \texttt{h3}), records $0/317{,}440$ prefix violations in \texttt{h3} ($0/16{,}384$ in \texttt{v2}; $0/6{,}622$ in \texttt{g3}), and reaches $99.9055\%$ complementary-share exactness vs.\ $3.49\%$ for tangent approximations.
+  \item \textbf{\texttt{EightPriceWidthTracker} \& \texttt{MemoryEditVsPolicyEvaluator}:} Packs 8 simultaneous local price widths into $31$--$32$\,bytes (\texttt{LOCAL\_PRICE.md}), bit-exact with an uncompressed 8-meter bank, retaining $93.64\%$--$100.00\%$ (mean \textbf{95.70\%}) of exact held-out bounds across 4 shifting carriers vs.\ $0.00\%$--$58.47\%$ (mean $25.90\%$) for fixed price $q=2$. Separately (\texttt{QUIET\_GRID.md}), an overfit 1-bit history split exhibiting $7.34\times$ lower policy error ($19.529$ vs.\ $143.271$) yet inflated conditional variance ($86{,}887.6 \to 98{,}999.3$) scores $-11{,}828.406$ one-path edit savings ($z = -50.03$) and is rejected.
+  \item \textbf{\texttt{EarlyHandbackExposureCap} (\texttt{FIRST\_LOSS.md}):} One-sided early handback at the $k$-th late miss under $p_{\mathrm{ref}}=7/32$ ($k=3$). Exact enumeration over all $32^2 = 1{,}024$ worst-case 5-bit ticket pairs bounds null FP at $49/1024 = 4.7852\% < 5\%$. Across $32{,}768$ adaptive history-dependent non-i.i.d.\ null campaigns, empirical FP is \textbf{4.541\% $\leq 49/1024$} (max exposure $21 \leq 72$), hard exposure caps $24/48/72$ cut uncapped $192$-slot exposure by $8.00\times/4.00\times/2.67\times$, and $512$ true-save campaigns achieve \textbf{88.48\%} certification.
+  \item \textbf{Paley~II Silent Binding \& Priced Retirement Handover:} Resolves silent peer-tag starvation ($17/128$; \texttt{v1}: $32\text{--}0$, $+172.81$ hits) and achieves $6{,}400/6{,}400$ ($100\%$) prefix satisfaction across pool swaps (\texttt{RETIRED.md}; $3{,}200/3{,}200$ in \texttt{g3}) vs.\ $284$ naive-reset failures.
+\end{itemize}
+
+\subsection{Layer 2B: Safe Self-Adaptive Probes and Iteration Surface}
+
+All online adaptation and domain calibration live inside \texttt{Layer2AdaptiveConfig} and six Layer~2B probes. After exercising every probe, \texttt{assert\_redlines\_intact} verifies bit-identical Layer~2A state:
+\begin{itemize}
+  \item \textbf{\texttt{AutoMacroStepCalibrator} + \texttt{LocalSNRNormalizer} + $d_H(Y)$ (\texttt{wave40}):} Selects $k \in \{1,2,4,8\}$ to clear sub-pixel quantization floors and evaluates active-leaf local SNR plus $H=8$ rollout action divergence $d_H(Y)$, resolving the 1-step full-frame MSE dormancy seen on \texttt{dmc\_cartpole}.
+  \item \textbf{\texttt{OnlineMADPremiseGate} + Micro-Compliance + 8-Pass Re-Entry (\texttt{h1}, \texttt{wave40}):} Pairs rolling median/MAD homogeneity gating (curing \texttt{h1/F3}'s jitter collapse) with the Stage-2 $\alpha$-invariant zero-sum micro-pulse $M(\varepsilon)=(-(X-2\varepsilon),\allowbreak +\varepsilon,\allowbreak -\varepsilon,\allowbreak -2\varepsilon,\allowbreak +X)$ ($K_{\mathrm{cert}}=2$) and 8-pass outage reopening (\texttt{reentry.py}), yielding $\mathrm{PColl}=0$ ($100\%$ elimination vs.\ $314$ for \texttt{AlwaysBuy\_Strict}) and top \texttt{COMPOSE} payoff $1{,}970.86$.
+  \item \textbf{$O(2)$ \texttt{PolarMomentumGuard} (\texttt{h2}):} Combines a 16-bit unsigned cosine residual with a 1-bit signed projection Page-CUSUM ($S_t \geq 2$), lifting persistent $180^\circ$ flip recall $0.9\% \to 90.4\%$ ($24/24$ wins, $0/48$ GlitchFP), while \texttt{Active\_1Tick\_NullHold} rejects $100\%$ ($24/24$) of hidden momentum states at $|v|\geq 15$\,w/s ($0\%$ stat-FP), cutting worst divergence $22.8\times$ ($24.84 \to 1.09$\,w).
+  \item \textbf{\texttt{NoiseFloorUCB} (\texttt{f3}, \texttt{wave40}):} $F(0)=0$ Clopper--Pearson binomial UCB ($100\%$ empirical coverage across $\eta \in \{0.01,0.05,0.10\}$) paired with \texttt{dual\_parity\_eprocess} / \texttt{rep\_sprt\_denoise}, curing rank-gap inflation (\texttt{t10}: $76\%$--$100\% \to 0.0\%$--$0.2\%$).
+  \item \textbf{\texttt{PowerOptimalFlagSelector} (\texttt{AVERTED.md}, \texttt{wave40}):} Optimizes exact hypergeometric statistical power rather than raw separation count: at $N=80, \alpha=1/80$, dropping a noisy 13th separation to reduce common positives $3 \to 1$ picks \texttt{12/1} (\textbf{47.5122\%} at $m=31$) over naive \texttt{13/3} ($41.3785\%$ at $m=30$, \textbf{+6.1337\,pp}), while preserving stratified context ($10+13=23$ stratified $> 22$ pooled at $\mathrm{bin\_width}=1$).
+  \item \textbf{Byproduct Distillation (\texttt{h3}):} Distilling frozen $8$\,b/$4$\,b scales from mandatory ordinary service collapses \texttt{RENEWAL} break-even from $M^*=37 \to M^*=1\text{--}2$ (stacked $12$\,b reaches $M^*=1$ for all $c \leq 40$).
+\end{itemize}
+
+\subsection{Layer 3: Purely Emergent Organs (\texttt{emergent\_organs.py})}
+
+Starting from $0$ neurons, $0$ bits, and scalar root $W^{(0)}$, Layer~3 grows four verified organs strictly under Layers~1--2: (1)~\emph{Emergent Sensory Topology} (\texttt{e1}) via action-induced contrast splitting gated by \texttt{solve\_ripr}; (2)~\emph{Frozen 8-Bit Execution Kernels \& Saccade Reflexes} (\texttt{v3}, \texttt{e2}, \texttt{g3}) via \texttt{FreezeOrRetire} ($623\,\mathrm{b} \to 8\,\mathrm{b}$, $77.88\times$ compression freeing $98.73\%$ payload for $2.97\times$ task concurrency and $4.93\times$ steady discovery speedup); (3)~\emph{On-Demand \texttt{int4} Neural Grafting + Residual $D_{\mathrm{res}}$} (\texttt{t9}, \texttt{f4}, \texttt{wave35}, \texttt{wave40}) installed via \texttt{TakeoverSwap} only after crossing $K^*$, using zero-EIV symmetric Verlet multi-step shooting plus \texttt{int4} coordinate polish ($72\,\mathrm{b} + 8\,\mathrm{b} = 80\,\mathrm{b}$) while preserving discontinuous/chiral exceptions intact in $D_{\mathrm{res}}$ ($10/10$ on \texttt{f4}, $24/24$ on \texttt{wave40}); and (4)~\emph{Closed-Loop Meta-Maintained Theory Tower} ($L_0 \to L_3$, \texttt{g1}--\texttt{g3}) coordinating visual causal binding, SE(2) limit-surface contact physics, $b_{\mathrm{topo}}$ object-slot topology, and precision CEM alignment inside one shared bit pool.
+
+\section{Cold-Verified Empirical Results}
+
+Every experiment below runs with zero offline pretraining, zero ground-truth pose or reward leakage, and exact zero displacement on disconnected blocks ($\mathrm{max\_disp}=0.0$ asserted across all \texttt{pymunk 7.2.0} substeps).
+
+\subsection{Zero-Pretraining Closed-Loop RGB Push-T (\texttt{g1} and \texttt{g2})}
+
+Figure~\ref{fig:pusht} and Table~\ref{tab:pusht} summarize our standard 60-seed (\texttt{g1}, $450$ total episodes, AST zero-GT audit $32/32$) and adversarial 4-regime (\texttt{g2}, $180$ total episodes, AST zero-leakage and zero-regime-branching audit $28/28$) RGB Push-T suites.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig2_pusht_meta_tower_results.pdf}
+  \caption{\textbf{Zero-pretraining, zero-GT RGB Push-T results (\texttt{g1} and \texttt{g2}).} (a)~On standard 60-seed Push-T at strict $\mathrm{IoU} \geq 0.85$, \texttt{P3\_occam\_v3} reaches $59/60$ ($98.33\%$, median IoU $0.9078$), outperforming fixed nominal \texttt{P4\_oracle\_pose} ($54/60 = 90.0\%$) at $3.24\times$ fewer bit-ticks than flat pooling, and retains $85\%$--$95\%$ under stress regimes \texttt{S1}--\texttt{S3} ($0/20$ ghost hijacks vs.\ $18/20$ for \texttt{P0}). (b)~On fresh 4-regime adversarial Push-T (\texttt{g2}), \texttt{P2\_occam\_v3} hits $58/60$ ($96.7\%$) at $\mathrm{IoU} \geq 0.70/0.80$ ($55/60 = 91.7\%$ at $\geq 0.85$, paired McNemar $p=5.72\times 10^{-6}$, $0/15$ hijacks).}
+  \label{fig:pusht}
+\end{figure}
+
+\begin{table}[t]
+  \centering
+  \caption{Zero-pretraining RGB Push-T scorecard across standard 60-seed (\texttt{g1}), stress (\texttt{S1}--\texttt{S3}), and adversarial 4-regime (\texttt{g2}) benchmarks (\texttt{pymunk 7.2.0}; all disconnected-block displacements exact $0.0$).}
+  \label{tab:pusht}
+  \footnotesize
+  \setlength{\tabcolsep}{4.5pt}
+  \begin{tabularx}{\textwidth}{L{3.95cm} r r r r Y}
+    \toprule
+    \textbf{Benchmark \& Arm} & \textbf{Eps} & \textbf{IoU $\geq 0.85$} & \textbf{IoU $\geq 0.80$} & \textbf{Mean / Med} & \textbf{Key Mechanism / Ablation Note} \\
+    \midrule
+    \texttt{g1} \texttt{P0\_v04\_baseline} & 60 & 0/60 (0.0\%) & 0/60 (0.0\%) & 0.0185 / 0.0000 & No SE(2) limit-surface or $L_3$ tower \\
+    \texttt{g1} \texttt{P1\_no\_limit\_surface} & 60 & 0/60 (0.0\%) & 0/60 (0.0\%) & 0.0428 / 0.0000 & Ablating online $P_{\mathrm{LS}}$ breaks alignment \\
+    \texttt{g1} \texttt{P2\_no\_meta\_tower\_flat} & 60 & 0/60 (0.0\%) & 0/60 (0.0\%) & 0.0953 / 0.0826 & $355.1\mathrm{K}$ bit-ticks ($3.24\times$ higher than P3) \\
+    \texttt{g1} \texttt{P4\_oracle\_pose} (upper) & 60 & 54/60 (90.0\%) & 54/60 (90.0\%) & 0.8505 / 0.8929 & Ground-truth pose, fixed nominal physics \\
+    \textbf{\texttt{g1} \texttt{P3\_occam\_v3} (ours)} & \textbf{60} & \textbf{59/60 (98.3\%)} & \textbf{59/60 (98.3\%)} & \textbf{0.9009 / 0.9078} & $60.0\%$ @ $\geq 0.90$; $0.45$\,px, $1.23^\circ$; $109.5\mathrm{K}$ bt; 0 $L_0$ td \\
+    \midrule
+    \texttt{g1} \texttt{S1} ($+115^\circ$ + inv RGB) & 20 & \textbf{17/20 (85.0\%)} & 18/20 (90.0\%) & --- / 0.902 & \texttt{P0\_v04}: $0/20$; $0$ $L_0$ teardowns \\
+    \texttt{g1} \texttt{S2} (slow ghost, 68t) & 20 & \textbf{18/20 (90.0\%)} & --- & --- & \textbf{0/20 hijacks} ($17$ via \texttt{a3}) vs.\ \texttt{P0} $18/20$ \\
+    \texttt{g1} \texttt{S3} ($2.5\times$ shift @ t=320) & 20 & \textbf{19/20 (95.0\%)} & --- & --- / 0.907 & $R$ CUSUM lifts $L_1$ thaws $1.80 \to 2.55$/ep; 0 $L_0$ td \\
+    \midrule
+    \texttt{g2} \texttt{P1\_t4} (adversarial) & 60 & 13/60 (21.7\%) & 25/60 (41.7\%) & 0.5958 / 0.7832 & $37/60$ ($61.7\%$) @ $\geq 0.70$; \texttt{R3} $2/15$ ($13.3\%$) \\
+    \textbf{\texttt{g2} \texttt{P2\_occam\_v3} (ours)} & \textbf{60} & \textbf{55/60 (91.7\%)} & \textbf{58/60 (96.7\%)} & \textbf{0.8618 / 0.8809} & \textbf{58/60 (96.7\%)} @ $\geq 0.70$; 0/15 hijacks; $p=5.72\times 10^{-6}$ \\
+    \texttt{g2} Orig.\ \texttt{t4} seeds (2800--09) & 40 & 34/40 (85.0\%) & 37/40 (92.5\%) & 0.8416 / 0.8783 & \textbf{38/40 (95.0\%)} @ $\geq 0.70$ (vs.\ prior $31/40 = 77.5\%$) \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+On \texttt{g1}, online Ridge-RLS SE(2) limit-surface adaptation allows zero-GT \texttt{P3\_occam\_v3} to surpass fixed-physics oracle pose (\texttt{P4}: $98.33\%$ vs.\ $90.0\%$), solving $12/12$ upside-down ($>150^\circ$) and $4/4$ near-wall ($<18$\,w.u.) starts at $3.24\times$ lower bit-ticks than flat pooling ($109.5\mathrm{K}$ vs.\ $355.1\mathrm{K}$). On \texttt{g2}, one unified zero-regime-branching pipeline attains \texttt{R1} $14/15$, \texttt{R2} $15/15$ ($100\%$), \texttt{R3} $14/15$ ($+80.0$\,pp over \texttt{P1\_t4}'s $2/15$, eliminating corridor blocker jams $10 \to 0$ via $b_{\mathrm{topo}}$ pre-contact slot splitting), and \texttt{R4} $15/15$ ($100\%$, $0/15$ hijacks; false static probes cut $11 \to 0$ via \texttt{h2} 2-frame persistence + curtain halo), plus $5/5$ ($100\%$) @ $\mathrm{IoU} \geq 0.85$ under heavy noise $\sigma=12.0$ ($2.4\times$ nominal). Exact paired McNemar tests yield $22\text{--}1$ ($p=5.72\times 10^{-6}$) at $\geq 0.70$, $33\text{--}0$ ($p=2.33\times 10^{-10}$) at $\geq 0.80$, and $42\text{--}0$ ($p=4.55\times 10^{-13}$) at $\geq 0.85$.
+
+\subsection{Standalone 318-Line Meta-Maintained Theory Tower Kernel (\texttt{g3})}
+
+To decouple bit-pooled meta-maintenance from visual physics, \texttt{g3} places all five Meta-Maintenance Policies inside the same $\mathrm{FlatBitPool}(128, 48)$ as object laws in a standalone 318-line pure-stdlib kernel (\texttt{meta\_tower.py}), tested across $64$ seeds $\times$ $6$ continual non-stationary phases ($264$ ticks/seed; Table~\ref{tab:g3}). \texttt{OCCAM\_v3\_Meta\_Maintained\_Tower} strictly dominates all four comparators on all three metrics (\textbf{12/12} exact paired sign tests, $p \leq 1.13\times 10^{-16}$), self-freezes its own meta-policy from $48\,\mathrm{b} \to 8\,\mathrm{b} + 16\,\mathrm{b}\,R$ ($64/64$, $0/64$ null FP), and maintains $0/6{,}622$ \texttt{PaidReferee} prefix violations ($511/511$ exact \texttt{Fraction} martingale), $3{,}200/3{,}200$ \texttt{v1} handovers, $64/64$ drifted-leaf promotion blocks, and $0$ dropped ticks across $256/256$ atomic peel-backs.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Standalone 318-line \texttt{meta\_tower.py} kernel (\texttt{g3}): 64 seeds $\times$ 6 continual phases inside shared $\mathrm{FlatBitPool}(128, 48)$.}
+  \label{tab:g3}
+  \footnotesize
+  \setlength{\tabcolsep}{4.8pt}
+  \begin{tabular}{l r r r r r}
+    \toprule
+    \textbf{Architecture (64 seeds $\times$ 6 phases)} & \textbf{Net Payoff ($\pm 95\%$ CI)} & \textbf{Service Acc} & \textbf{Sensing Eff.} & \textbf{Overflows} & \textbf{Decoys} \\
+    \midrule
+    \texttt{Flat\_SingleLevel} & $226.28 \pm 5.01$ & $70.89\%$ & $0.1148$ & $0$ & $0$ \\
+    \texttt{Static\_Handcoded} & $136.57 \pm 2.68$ & $80.98\%$ & $0.0870$ & $0$ & $0$ \\
+    \texttt{ZeroDamping} ($b_{\mathrm{topo}}=0$) & $378.97 \pm 4.17$ & $85.64\%$ & $0.2178$ & $0$ & $0$ \\
+    \texttt{InfiniteDamping} ($b_{\mathrm{topo}}=\infty$) & $342.48 \pm 6.15$ & $83.46\%$ & $0.1899$ & $2{,}086$ & $0$ \\
+    \textbf{\texttt{OCCAM\_v3\_Meta\_Maintained}} & \textbf{392.10 $\pm$ 4.16} & \textbf{87.52\%} & \textbf{0.2311} & \textbf{0} & \textbf{0} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{Layer-2 Guards, Small-Scene Awakening, Topology Emergence \& GPU Snapshot}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.92\textwidth]{figures/fig3_layer2_guards_and_topology.pdf}
+  \caption{\textbf{Layer-2 guard validations and emergent topology (\texttt{wave40} Tests~B, C, D, F and \texttt{e1}).} (a)~AutoMacro ($k=4$) + LocalSNR cuts thin-pole $H=8$ MSE by $6.51\times$ ($7.27\times$ active-leaf) at $80$\,b with $0\%$ decoys and $0/24$ uncontrollable false growth. (b)~Scalar root $W^{(0)}$ recovers $100\%$ cross-scale accuracy and 2D $R^2=0.9130$ from scrambled pixels with $0/7{,}680$ decoy bytes. (c)~\texttt{OnlineMADPremiseGate} eliminates fixed-$\tau$ jitter collapse. (d)~Exact verifications of 31\,B 8-price tracking, non-i.i.d.\ early-handback cap ($\leq 49/1024$), power-optimal flag selection ($+6.1$\,pp), and the exact $s^*=14$ oracle wall.}
+  \label{fig:guards}
+\end{figure}
+
+Figure~\ref{fig:guards} presents four orthogonal validations spanning \texttt{wave40} and \texttt{e1}/\texttt{e2}:
+\begin{itemize}
+  \item \textbf{Small-Scene Awakening (\texttt{wave40} Test~B, 24 seeds):} On a continuous $64\times 64$ thin-pole cart-pole ($\sim 1.3\%$ foreground area, sub-pixel 1-step motion) with simultaneous Noisy-TV and $0.7$ switching-mirror decoys, naive 1-step full-frame MSE remains completely dormant ($0/24$ growth, $0$\,b, $H=8$ scene MSE $211.12$, active-leaf MSE $812.71$), while \texttt{NaiveVar\_NoRIPr} suffers $100\%$ ($24/24$) decoy capture. OCCAM-FLOW v3 selects $k=4$ on $24/24$ seeds, grows $80.0$\,bits ($8$\,b frozen saccade + $72$\,b signed \texttt{int4} dynamics via zero-EIV symmetric Verlet shooting, overcoming the $-3\sigma_\epsilon^2$ finite-difference EIV bias), and cuts $H=8$ full-scene MSE \textbf{6.51$\times$} ($211.12 \to 32.42$, $24/24$ wins, min $2.71\times$) and active-leaf MSE \textbf{7.27$\times$} ($812.71 \to 111.76$) with $0.0\%$ decoy admission and $100\%$ $D_{\mathrm{res}}$ intact. On the disconnected-action negative control (\texttt{F3}, 24 fresh seeds), Layer~2A blocks $100\%$ ($0/24$ false growth, $0$\,bits).
+  \item \textbf{Scrambled-Camera Topology Emergence (\texttt{e1}, 20 seeds; \texttt{e2} 336/336 DP):} Under randomly permuted pixel addresses, hardcoded 2D quadtrees drop to $59.7\%$ (clean) / $50.8\%$ (decoy) cross-scale sign accuracy and scalar root $W^{(0)}$ sits at $52.3\%$. Action-induced contrast splitting gated by RIPr recovers \textbf{100.0\%} accuracy at $W^{(1)}$--$W^{(3)}$, refines $0/7{,}680$ decoy bytes, and recovers post-hoc 2D geometry at \textbf{$R^2 = 0.9130$} ($r=0.9555$, Spearman $0.960/0.963$; with decoys $R^2=0.9124$). Under tight $B_{\mathrm{core}}=56$ (\texttt{e1/F3}), finite damping sustains $100\%$ recovery across camera swaps vs.\ $5\%$ for infinite damping; \texttt{e2} verifies the exact $336/336$ \texttt{Fraction} irreversibility phase diagram (\texttt{Two\_Speed} finite damping dominates $154/336$ steady / $208/336$ at $T=24$).
+  \item \textbf{Layer-2 Guards (\texttt{wave40} Tests~C, D, F):} \texttt{OnlineMADPremiseGate} sustains $94.01\%$--$100.00\%$ throughput and $99.65\%$--$100.00\%$ grazing recall across floor jitter $0.00$--$0.16$\,w.u.\ (vs.\ $2.08\%$ and $0.00\%$ collapse for fixed $\tau=300$). \texttt{EightPriceWidthTracker} ($31$--$32$\,B) retains $100.00\% / 93.64\% / 94.12\% / 95.02\%$ (mean $95.70\%$) across 4 shifting carriers vs.\ $25.90\%$ for fixed $q=2$. \texttt{EarlyHandbackExposureCap} achieves $4.541\% \leq 49/1024$ non-i.i.d.\ null FP across $32{,}768$ campaigns (cap $\leq 72$, $88.48\%$ true-save cert), and \texttt{PowerOptimalFlagSelector} lifts power from $41.38\%$ (\texttt{13/3}) to $47.51\%$ (\texttt{12/1}, $+6.13$\,pp) while preserving $23 > 22$ stratified starts.
+  \item \textbf{Live GPU Neural Grafting Snapshot (\texttt{wave35}, Colab L4 PyTorch):} On \texttt{dmc\_reacher}, on-demand \texttt{int4} \texttt{SharedConvFlow} achieves $3\times$--$8\times$ lower rollout MSE than RND, ICM, Plan2Explore, and JEPA baselines at $11\times$--$14\times$ fewer bits ($34\mathrm{K}$--$41\mathrm{K}$\,b vs.\ $441\mathrm{K}$--$493\mathrm{K}$\,b, decoy discrimination $1.00$), and uses $6.6\mathrm{K}$--$18.8\mathrm{K}$\,b on \texttt{pusht\_pymunk} vs.\ $441\mathrm{K}$\,b for dense JEPA.
+\end{itemize}
+
+\section{Honest Failure and Impossibility Atlas}
+
+Every residual failure, stress cliff, and mathematical impossibility wall discovered across our campaign is preserved in Table~\ref{tab:failures} so future Layer~2 iterations respect proven information-theoretic and physical limits.
+
+\begin{table}[!ht]
+  \centering
+  \caption{Honest Failure \& Impossibility Atlas: verified residuals, breaking points, and formal mathematical walls.}
+  \label{tab:failures}
+  \footnotesize
+  \setlength{\tabcolsep}{4.0pt}
+  \renewcommand{\arraystretch}{0.96}
+  \begin{tabularx}{\textwidth}{L{2.25cm} L{2.70cm} L{4.10cm} Y}
+    \toprule
+    \textbf{ID / Source} & \textbf{Failure Regime} & \textbf{Quantified Breaking Behavior} & \textbf{Exact Mechanism \& Boundary} \\
+    \midrule
+    \texttt{g1} Res.\ \& \texttt{F1}--\texttt{F3} & Standard Push-T edge cases (30 eps) & \texttt{seed 3926} wall bounce ($\mathrm{max\_iou}=0.8554$); \texttt{F1} $300$\,t ($0/10$); \texttt{F2} ice $\mu=0.015$ ($0/10$); \texttt{F3} $44\times 44$ opaque curtain ($0/10$) & Causal \texttt{BIND}+\texttt{a3} idle ($\sim 170$--$230$\,t) exhausts $300$\,t; undamped glide mimics ghost decay; opaque occlusion needs tactile/curtain memory. \\
+    \texttt{g2} Res.\ \& \texttt{S2b, S3} & Adversarial Push-T cliffs (10 eps) & \texttt{R1 3924} flush-crossbar stall; \texttt{R3 3931} orient.\ timeout; \texttt{S2b} $\sigma=24.0$ ($0/5$); \texttt{S3} $80$-u doorway ($0/5$) & Extreme noise breaks \texttt{BIND} SNR; $80$-u doorway ($<120$-u crossbar) requires coupled SE(2) keyhole threading beyond 2D BFS. \\
+    \texttt{g3/F1}--\texttt{F3} & Meta-Tower formal walls (64 seeds) & \texttt{F1} unlocked Referee: $97.64\%$ decoys in $0.98$ rounds ($52.37\%$ threshold-only); \texttt{F2} $T^*=56$\,t; \texttt{F3} flicker $P^*=36$\,t ($-61.70$ at $P=10$) & Proves Layer~2A MUST remain write-locked; short stationary horizons favor static oracle; flicker faster than $R$ triggers anti-phase dip. \\
+    \texttt{wave40/F1} & Macro-step Nyquist aliasing & $k=4$ wins at $\phi=0.15$ ($0.139\times$ MSE) but degrades $17.59\times / 17.33\times / 69.05\times$ at $\phi=0.85/1.00/1.15$ & Sampling $\omega \geq \pi/(k\Delta t)$ aliases fast oscillators; multi-rate bank needed for wide-band dynamics. \\
+    \texttt{wave40/F2} & \texttt{OnlineMAD} gradual-drift blindness & Drift rates $2.0$ \& $5.0$\,L1/step ($<r_{\mathrm{crit}}=7.5$) go $100\%$ undetected over $250$ steps (thresh $741.6/1{,}591.5$) & Slow monotonic drift contaminates rolling MAD ($W=32$); pair with anchored long-window baseline (\texttt{h1} catches at $120/160$). \\
+    \texttt{wave40/F3} & Uncontrollable control (24 seeds) & $1/24$ passes Layer~2B macro-probe; Layer~2A blocks $100\% \implies 0/24$ growth ($0$\,bits) & Negative control confirming immutable Layer~2A vetoes Layer~2B fluctuations without manual threshold retuning. \\
+    \texttt{wave40/F4} & Finite-population oracle power wall & At $N=80, \alpha=1/80$, oracle $s=13$ ($\mathrm{common}=0$) caps at $73.22\% < 80\%$; exact floor $s^*=14$ ($80.48\%$) & Combinatorial hypergeometric ceiling; no flag selector can cross $80\%$ power with fewer than $14$ informative starts. \\
+    \texttt{wave35}, \texttt{h1}--\texttt{h3}, \texttt{e1} & Earlier physical \& statistical walls & \texttt{dmc\_cartpole} 1-step MSE $0.00032 \to 0$\,b (cured \texttt{wave40}); \texttt{h1/F1} exterior obstacles $48/48$; \texttt{h2/F1}--\texttt{F3} $0\%$ lag-0 flip \& latched spring $8/8$; \texttt{h3/F1} $\tau_{\mathrm{mix}}=\infty$ breaks all finite $L$ $32/32$; \texttt{e1/F2} $32.76\%$ unexcited px & Fundamental observability, irreversibility, and excitation ceilings rather than implementation bugs. \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\section{Candid Scope and Comparison with Frontier World Models}
+
+To maintain strict scientific candor, we situate OCCAM-FLOW v3 alongside three prominent paradigms---\textbf{LeWM / JEPA-family latent world models}, \textbf{DreamerV3}, and \textbf{Diffusion Policy}---without overstating parity across incomparable settings:
+\begin{itemize}
+  \item \textbf{Prior, Supervision, and Certification Regime:} Diffusion Policy achieves strong real-robot and 2D Push-T performance given hundreds of expert demonstrations and pretrained visual encoders. DreamerV3 and JEPA/LeWM learn high-capacity dense latent dynamics ($10^6$--$10^8$ parameters; $441\mathrm{K}$--$493\mathrm{K}$\,bits in our matched \texttt{wave35} encoder baselines) from large replay buffers or offline video pretraining. By contrast, \textbf{OCCAM-FLOW v3 operates under zero offline pretraining, zero demonstrations, and zero ground-truth state or reward access}, starting from $0$ neurons and scalar $W^{(0)}$ under strict explicit bit caps ($80$\,b thin-pole, $128$\,b Meta-Tower, $6.6\mathrm{K}$--$41\mathrm{K}$\,b GPU ConvFlow) with provably write-locked zero-decoy certification.
+  \item \textbf{Explicit v1 Scope Boundaries (Queued for v2):} Our headline \textbf{98.33\%} (\texttt{g1}) and \textbf{96.7\%} (\texttt{g2}) Push-T numbers are evaluated strictly in \textbf{2D planar \texttt{pymunk 7.2.0} RGB physics}, not yet in 3D multi-joint robotic manipulation, deformable/tactile contact, or physical robot sim-to-real transfer. Likewise, while \texttt{wave35} verifies $3\times$--$8\times$ MSE reductions at $11\times$--$14\times$ fewer bits on live Colab L4 \texttt{dmc\_reacher}, full multi-seed GPU scaling-law sweeps over 3D continuous-control suites and Nyquist-safe multi-rate macro-step banks are explicitly queued for Release~v2.
+\end{itemize}
+
+\section{Reproducibility Bundle, Lineage Credit, and Disclosures}
+
+\textbf{Code Availability \& Standalone Reproducibility Bundle.} The companion code repository is hosted at \url{https://github.com/HMZ-fig/OCCAM-FLOW}. The accompanying \texttt{repro\_bundle/} directory ships the complete three-layer \texttt{occam\_v3/} package (\texttt{axiom\_core.py}, \texttt{referee\_probe.py}, \texttt{emergent\_\allowbreak organs.py}), the test suite \texttt{test\_\allowbreak modular\_\allowbreak and\_\allowbreak small\_\allowbreak scene.py}, the standalone 318-line stdlib \texttt{meta\_tower.py} kernel with \texttt{check\_\allowbreak meta\_\allowbreak tower.py}, and portable zero-local-path scripts for \texttt{pusht\_g1/}, \texttt{pusht\_g2/}, and \texttt{scrambled\_e1/}. Running \texttt{python -B repro\_\allowbreak bundle/\allowbreak verify\_\allowbreak all.py} executes a fast cold verification (AST layer-isolation audit, all \texttt{occam\_v3} Tests~A--F, full \texttt{meta\_tower.py} 64-seed benchmark, and portability checks on all Push-T and scrambled-camera scripts) in under 40\,s; passing \texttt{--full} runs the 60-seed \texttt{pymunk} suites.
+
+\textbf{Theoretical Lineage Credit.} The exact rational ledger equations, switchback certification bounds, local-price trackers, and finite-population selection theorems embedded in Layers~1--2 build directly upon the 5-level \texttt{META\_THEORY.md} Theory Tower and its companion formal derivations (\texttt{GROWTH\_BY\_CONTINUATION}, \texttt{CERTIFIED\_\allowbreak EMPOWERMENT}, \texttt{RESERVING\_\allowbreak CAPACITY}, \texttt{SHARED\_MEMORY}, \texttt{BINDING\_TEST}, \texttt{RETIRED}, \texttt{PAID}, \texttt{RENEWAL}, \texttt{SWEPT}, \texttt{COMPOSE}, \texttt{QUIET\_GRID}, \texttt{LOCAL\_PRICE}, \texttt{AVERTED}, and \texttt{FIRST\_LOSS}).
+
+\textbf{AI-Assistance Disclosure.} \texttt{GPT-6.3 (via Codex)} assisted in companion formal theoretical derivations, finite mathematical proofs, and \texttt{META\_THEORY.md} / \texttt{pb\_gcfa} verification checks; \texttt{Gemini 4 Neon (via Antigravity)} assisted in architectural implementation, experimental prototyping, automated code verification, figure generation, and manuscript drafting. Human author (\texttt{XiaontOVO}) retains full attribution, verification ownership, and scientific responsibility.
+
+\end{document}

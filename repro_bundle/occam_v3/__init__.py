@@ -1,0 +1,83 @@
+"""OCCAM-FLOW v3: Clean 3-Layer Modular Architecture.
+
+Layer 1 (`axiom_core`): Frozen Axiom Kernel (pure Python stdlib ONLY).
+Layer 2 (`referee_probe`): Immutable Axiom Red-Lines (2A) + Safe Self-Adaptive Calibration (2B).
+Layer 3 (`emergent_organs`): Purely Emergent Organs Grown from Layer 1 + Layer 2.
+"""
+from .axiom_core import (
+    AtomicEdits,
+    CoFundEscrow,
+    CoFundResult,
+    EditResult,
+    FlatBitPool,
+    FlowRecord,
+    LedgerJ,
+    bits_to_wealth,
+    check_coarse_mean,
+    int4_packed_bits,
+    wealth_to_bits,
+)
+from .referee_probe import (
+    AXIOM_REDLINE_SPEC,
+    AutoMacroStepCalibrator,
+    BlockSwitchbackPaidReferee,
+    DyadicSwitchbackPaidReferee,
+    EarlyHandbackExposureCap,
+    EightPriceWidthTracker,
+    Layer2AdaptiveConfig,
+    LocalSNRNormalizer,
+    MemoryEditVsPolicyEvaluator,
+    NoiseFloorUCB,
+    OnlineMADPremiseGate,
+    PolarMomentumGuard,
+    PowerOptimalFlagSelector,
+    RIPrResult,
+    RestartSupermartingaleR,
+    SinglePriceMeter,
+    assert_redlines_intact,
+    snapshot_redlines,
+    solve_ripr,
+)
+from .emergent_organs import (
+    EmergentWorldOrgan,
+    Int4QuantizedDynamics,
+    extract_band_moments,
+    transport_active_frame,
+)
+
+__all__ = [
+    "AtomicEdits",
+    "CoFundEscrow",
+    "CoFundResult",
+    "EditResult",
+    "FlatBitPool",
+    "FlowRecord",
+    "LedgerJ",
+    "bits_to_wealth",
+    "check_coarse_mean",
+    "int4_packed_bits",
+    "wealth_to_bits",
+    "AXIOM_REDLINE_SPEC",
+    "AutoMacroStepCalibrator",
+    "BlockSwitchbackPaidReferee",
+    "DyadicSwitchbackPaidReferee",
+    "EarlyHandbackExposureCap",
+    "EightPriceWidthTracker",
+    "Layer2AdaptiveConfig",
+    "LocalSNRNormalizer",
+    "MemoryEditVsPolicyEvaluator",
+    "NoiseFloorUCB",
+    "OnlineMADPremiseGate",
+    "PolarMomentumGuard",
+    "PowerOptimalFlagSelector",
+    "RIPrResult",
+    "RestartSupermartingaleR",
+    "SinglePriceMeter",
+    "assert_redlines_intact",
+    "snapshot_redlines",
+    "solve_ripr",
+    "EmergentWorldOrgan",
+    "Int4QuantizedDynamics",
+    "extract_band_moments",
+    "transport_active_frame",
+]
