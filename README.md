@@ -39,6 +39,7 @@
 | **Meta-Maintained Theory Tower (`g3`)** | 64-seed × 6-phase payoff / acc | **`392.10` / `87.52%`** (`318` lines stdlib) | Beats all 4 comparators **`12/12`** ($p \le 1.13\times 10^{-16}$) | `0/6,622` `PaidReferee` viol; `0` overflows; `0%` decoys |
 | **Scrambled-Camera Topology (`e1`)** | Cross-scale sign acc / 2D $R^2$ | **`100.0%` / `0.9130`** | Unlearned scrambled `50.8%–59.7%` | `0/7,680` decoy bytes refined; `3.11M` substeps `max_disp == 0.0` |
 | **Modular 3-Layer & Small-Scene (`wave40`)** | `H=8` rollout MSE / Null FP | **`6.51×` cut (`24/24`)** / **`4.54% <= 49/1024`** | 1-step MSE dormancy (`0%` growth); max-sep flag `41.38%` vs `47.51%` | AST Layer-1 stdlib-only; `0%` decoys; `0/24` uncontrollable false growth |
+| **v3.1 Organ SDK + `BURST.md` Gates (`organ_sdk/`)** | Frozen reuse (`EnvB`/`EnvE2`) & Decoy FP | **`95.8%` / `87.5%`** reuse (**`14.2×` / `8.1×`** bit-tick cut), **`0/24`** decoy | Naive transfer `12.6×`–`39.2×` worse MSE; `NaiveMI` `24/24` decoy | `0.0` core weight delta; `0` forgetting on `EnvC` `D_res`; `0/9,600` `BURST` disc; `N(126)=4,096` |
 
 ---
 
@@ -56,6 +57,9 @@ pip install -r repro_bundle/requirements.txt
 # Fast cold verification (~25s): AST Layer-1 check + occam_v3 Tests A-F + 318-line meta_tower 64-seed suite
 python -B repro_bundle/verify_all.py
 
+# v3.1 Organ SDK benchmark (~49s): WorldPort, 5-layer OrganCapsule, OrganBank bind-before-grow & BURST.md gates
+python -B run_v31_sdk_benchmark.py
+
 # Full continuous pymunk 7.2.0 reproduction (60-seed g1 + 60-seed g2 + scrambled-camera e1)
 python -B repro_bundle/verify_all.py --full
 ```
@@ -67,7 +71,9 @@ python -B repro_bundle/verify_all.py --full
 ```text
 OCCAM-FLOW/
 ├── occam_v3/                        # Canonical 3-layer package (axiom_core, referee_probe, emergent_organs)
+├── organ_sdk/                       # v3.1 Organ SDK: WorldPort, OrganCapsule, OrganBank, BURST.md gates
 ├── test_modular_and_small_scene.py  # Layer-isolation, small-scene awakening & Codex guard suite (Tests A-F)
+├── run_v31_sdk_benchmark.py         # Cold-verified v3.1 Organ SDK + BURST.md 5-benchmark & 3-failure suite
 ├── repro_bundle/                    # Standalone cold-verification harness (g1, g2, g3, e1, verify_all.py)
 ├── paper/                           # Preprint PDF, Markdown, and 3-engine LaTeX source + 300-DPI figures
 ├── LICENSE                          # MIT License
