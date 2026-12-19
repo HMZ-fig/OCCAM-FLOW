@@ -13,10 +13,10 @@
       "L1_Axiom": 5,
       "L2A_Theorem": 26,
       "L2B_Adaptive": 19,
-      "L3_Emergent": 9
+      "L3_Emergent": 12
     },
-    "operators_total": 59,
-    "symbols_verified": 69,
+    "operators_total": 62,
+    "symbols_verified": 72,
     "theory_links_verified": 0
   },
   "author": "XiaontOVO",
@@ -987,6 +987,57 @@
         "research/jepa/theory/REVISION.md"
       ],
       "theory_source": "`BURST.md`, `REVISION.md` · `wave44/w44a`"
+    },
+    {
+      "display_name": "`OccamWorldModelV5` (Unified Closed-Loop Prototype)",
+      "extra_symbols": [],
+      "law_or_role": "Unified closed-loop world model welding live `occam_flow/` (`FlatBitPool`, `LedgerJ`, `ImaginationHorizonGuard`, `IrreversibilityBarrierGate`, `MixtureBitGainMeter`, `ActiveCarrierBinder`) + `TDLambdaValueCritic` + `BilledEpisodicMemory` (`0` overflows across all 4 multi-seed ablations)",
+      "layer": "L3_Emergent",
+      "main_path": "benchmarks/wm_v5_integrated/occam_wm_v5_integrated.py",
+      "mutable_online": true,
+      "op_id": "L3.occam_world_model_v5",
+      "oss_path": "benchmarks/wm_v5_integrated/occam_wm_v5_integrated.py",
+      "status": "[Emergent Backend]",
+      "symbol": "OccamWorldModelV5",
+      "theory_files": [
+        "research/jepa/theory/IMAGINATION_AND_GOAL_DUALITY.md",
+        "research/jepa/theory/CONTINUOUS_IRREVERSIBLE_BRIDGE.md",
+        "research/jepa/theory/SPARSE_HIGHER_ORDER_AND_BINDING.md"
+      ],
+      "theory_source": "`IMAGINATION_AND_GOAL_DUALITY.md` (`C25`), `CONTINUOUS_IRREVERSIBLE_BRIDGE.md` (`C26`), `SPARSE_HIGHER_ORDER_AND_BINDING.md` (`C28`)"
+    },
+    {
+      "display_name": "`TDLambdaValueCritic`",
+      "extra_symbols": [],
+      "law_or_role": "`FlatBitPool`-billed expectile-weighted backward TD($\\lambda$) terminal value head bootstrapped at the `ImaginationHorizonGuard` frontier $k^*$ (cures `H=6` short-MPPI blindness on 30-step sparse goal: `87.5%` vs `0.0%` success)",
+      "layer": "L3_Emergent",
+      "main_path": "benchmarks/wm_v5_integrated/occam_wm_v5_integrated.py",
+      "mutable_online": true,
+      "op_id": "L3.td_lambda_value_critic",
+      "oss_path": "benchmarks/wm_v5_integrated/occam_wm_v5_integrated.py",
+      "status": "[Emergent Backend]",
+      "symbol": "TDLambdaValueCritic",
+      "theory_files": [
+        "research/jepa/theory/IMAGINATION_AND_GOAL_DUALITY.md"
+      ],
+      "theory_source": "`IMAGINATION_AND_GOAL_DUALITY.md` (`C25`)"
+    },
+    {
+      "display_name": "`BilledEpisodicMemory`",
+      "extra_symbols": [],
+      "law_or_role": "`FlatBitPool`-billed salience-biased key-value attention episodic memory with synchronous Layer 1 `LedgerJ` 3-zone Growth/Hysteresis/Apoptosis eviction (`100.0%` `144/144` vs `52.8%` chance on 40-step delayed-cue POMDP)",
+      "layer": "L3_Emergent",
+      "main_path": "benchmarks/wm_v5_integrated/occam_wm_v5_integrated.py",
+      "mutable_online": true,
+      "op_id": "L3.billed_episodic_memory",
+      "oss_path": "benchmarks/wm_v5_integrated/occam_wm_v5_integrated.py",
+      "status": "[Emergent Backend]",
+      "symbol": "BilledEpisodicMemory",
+      "theory_files": [
+        "research/jepa/theory/SHARED_MEMORY.md",
+        "research/jepa/theory/OBJECT_SLOT_EMERGENCE.md"
+      ],
+      "theory_source": "`SHARED_MEMORY.md` (`C14`), `OBJECT_SLOT_EMERGENCE.md` (`C31`)"
     }
   ],
   "schema_version": "2.0"

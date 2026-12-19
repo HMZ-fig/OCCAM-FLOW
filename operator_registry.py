@@ -516,6 +516,30 @@ OPERATOR_REGISTRY: tuple[OperatorEntry, ...] = (
         theory_files=("research/jepa/theory/BURST.md", "research/jepa/theory/REVISION.md"),
         extra_symbols=("LatentBeliefGRU", "OccamW44Agent"),
     ),
+    OperatorEntry(
+        "L3.occam_world_model_v5", "L3_Emergent", "[Emergent Backend]", "OccamWorldModelV5",
+        "`OccamWorldModelV5` (Unified Closed-Loop Prototype)",
+        "benchmarks/wm_v5_integrated/occam_wm_v5_integrated.py", "benchmarks/wm_v5_integrated/occam_wm_v5_integrated.py", True,
+        r"Unified closed-loop world model welding live `occam_flow/` (`FlatBitPool`, `LedgerJ`, `ImaginationHorizonGuard`, `IrreversibilityBarrierGate`, `MixtureBitGainMeter`, `ActiveCarrierBinder`) + `TDLambdaValueCritic` + `BilledEpisodicMemory` (`0` overflows across all 4 multi-seed ablations)",
+        "`IMAGINATION_AND_GOAL_DUALITY.md` (`C25`), `CONTINUOUS_IRREVERSIBLE_BRIDGE.md` (`C26`), `SPARSE_HIGHER_ORDER_AND_BINDING.md` (`C28`)",
+        theory_files=("research/jepa/theory/IMAGINATION_AND_GOAL_DUALITY.md", "research/jepa/theory/CONTINUOUS_IRREVERSIBLE_BRIDGE.md", "research/jepa/theory/SPARSE_HIGHER_ORDER_AND_BINDING.md"),
+    ),
+    OperatorEntry(
+        "L3.td_lambda_value_critic", "L3_Emergent", "[Emergent Backend]", "TDLambdaValueCritic",
+        "`TDLambdaValueCritic`",
+        "benchmarks/wm_v5_integrated/occam_wm_v5_integrated.py", "benchmarks/wm_v5_integrated/occam_wm_v5_integrated.py", True,
+        r"`FlatBitPool`-billed expectile-weighted backward TD($\lambda$) terminal value head bootstrapped at the `ImaginationHorizonGuard` frontier $k^*$ (cures `H=6` short-MPPI blindness on 30-step sparse goal: `87.5%` vs `0.0%` success)",
+        "`IMAGINATION_AND_GOAL_DUALITY.md` (`C25`)",
+        theory_files=("research/jepa/theory/IMAGINATION_AND_GOAL_DUALITY.md",),
+    ),
+    OperatorEntry(
+        "L3.billed_episodic_memory", "L3_Emergent", "[Emergent Backend]", "BilledEpisodicMemory",
+        "`BilledEpisodicMemory`",
+        "benchmarks/wm_v5_integrated/occam_wm_v5_integrated.py", "benchmarks/wm_v5_integrated/occam_wm_v5_integrated.py", True,
+        r"`FlatBitPool`-billed salience-biased key-value attention episodic memory with synchronous Layer 1 `LedgerJ` 3-zone Growth/Hysteresis/Apoptosis eviction (`100.0%` `144/144` vs `52.8%` chance on 40-step delayed-cue POMDP)",
+        "`SHARED_MEMORY.md` (`C14`), `OBJECT_SLOT_EMERGENCE.md` (`C31`)",
+        theory_files=("research/jepa/theory/SHARED_MEMORY.md", "research/jepa/theory/OBJECT_SLOT_EMERGENCE.md"),
+    ),
 )
 
 

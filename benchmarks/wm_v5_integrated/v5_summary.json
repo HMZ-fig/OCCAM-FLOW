@@ -1,0 +1,630 @@
+{
+  "provenance": "Author: XiaontOVO | AI Assistance: Gemini 4 Neon (via Antigravity), extending GPT-6.3 (via Codex)",
+  "suite": "WM_V5_INTEGRATED_SUITE",
+  "status": "PASS",
+  "wall_seconds": 82.855,
+  "phase_wall_seconds": {
+    "live_audit_s": 1.56,
+    "exp1_s": 32.31,
+    "exp2_s": 31.44,
+    "exp3_s": 10.87,
+    "exp4_s": 6.67
+  },
+  "total_flatbitpool_overflows": 0,
+  "live_import_audit": {
+    "live_modules": {
+      "FlatBitPool": "occam_flow/layer1_axiom/axiom_core.py",
+      "LedgerJ": "occam_flow/layer1_axiom/axiom_core.py",
+      "int4_packed_bits": "occam_flow/layer1_axiom/axiom_core.py",
+      "ImaginationHorizonGuard": "occam_flow/layer2a_firewall/frontier_guards.py",
+      "IrreversibilityBarrierGate": "occam_flow/layer2a_firewall/frontier_guards.py",
+      "MixtureBitGainMeter": "occam_flow/layer2b_induction/frontier_probers.py",
+      "ActiveCarrierBinder": "occam_flow/layer2b_induction/frontier_probers.py"
+    },
+    "off_support_cliff_verified": true,
+    "probe_used_bits": 21456
+  },
+  "exp1_sparse_goal_critic": {
+    "arms": {
+      "Full_WM_v5": {
+        "success_rate_mean": 0.875,
+        "success_rate_std": 0.2795084971874737,
+        "return_mean": 17.13182855213154,
+        "return_std": 5.6152839553513365,
+        "mean_steps_when_solved": 34.520833333333336,
+        "mean_k_star": 5.966939529627378,
+        "used_bits": 20476,
+        "per_seed": [
+          {
+            "seed": 0.0,
+            "success_rate": 1.0,
+            "mean_return": 19.677254118163546,
+            "mean_steps_when_solved": 33.0,
+            "mean_k_star": 5.912408759124087,
+            "horizon_guard_calls": 411.0,
+            "used_bits": 20476.0
+          },
+          {
+            "seed": 1.0,
+            "success_rate": 1.0,
+            "mean_return": 19.635891348773203,
+            "mean_steps_when_solved": 39.375,
+            "mean_k_star": 5.9480519480519485,
+            "horizon_guard_calls": 462.0,
+            "used_bits": 20476.0
+          },
+          {
+            "seed": 2.0,
+            "success_rate": 1.0,
+            "mean_return": 19.619851189218462,
+            "mean_steps_when_solved": 33.375,
+            "mean_k_star": 5.9411764705882355,
+            "horizon_guard_calls": 408.0,
+            "used_bits": 20476.0
+          },
+          {
+            "seed": 3.0,
+            "success_rate": 1.0,
+            "mean_return": 19.705429839417338,
+            "mean_steps_when_solved": 30.375,
+            "mean_k_star": 6.0,
+            "horizon_guard_calls": 390.0,
+            "used_bits": 20476.0
+          },
+          {
+            "seed": 4.0,
+            "success_rate": 1.0,
+            "mean_return": 19.57653858803213,
+            "mean_steps_when_solved": 34.5,
+            "mean_k_star": 6.0,
+            "horizon_guard_calls": 460.0,
+            "used_bits": 20476.0
+          },
+          {
+            "seed": 5.0,
+            "success_rate": 0.25,
+            "mean_return": 4.576006229184566,
+            "mean_steps_when_solved": 36.5,
+            "mean_k_star": 6.0,
+            "horizon_guard_calls": 493.0,
+            "used_bits": 20476.0
+          }
+        ]
+      },
+      "Ablation_NoCritic_ShortMPPI": {
+        "success_rate_mean": 0.0,
+        "success_rate_std": 0.0,
+        "return_mean": -0.05182153679746685,
+        "return_std": 0.02648403758383496,
+        "mean_steps_when_solved": 44.0,
+        "mean_k_star": 6.0,
+        "used_bits": 13880,
+        "per_seed": [
+          {
+            "seed": 0.0,
+            "success_rate": 0.0,
+            "mean_return": -0.07691090587759392,
+            "mean_steps_when_solved": 44.0,
+            "mean_k_star": 6.0,
+            "horizon_guard_calls": 552.0,
+            "used_bits": 13880.0
+          },
+          {
+            "seed": 1.0,
+            "success_rate": 0.0,
+            "mean_return": -0.01294301736919806,
+            "mean_steps_when_solved": 44.0,
+            "mean_k_star": 6.0,
+            "horizon_guard_calls": 552.0,
+            "used_bits": 13880.0
+          },
+          {
+            "seed": 2.0,
+            "success_rate": 0.0,
+            "mean_return": -0.02867032577672944,
+            "mean_steps_when_solved": 44.0,
+            "mean_k_star": 6.0,
+            "horizon_guard_calls": 552.0,
+            "used_bits": 13880.0
+          },
+          {
+            "seed": 3.0,
+            "success_rate": 0.0,
+            "mean_return": -0.0659300249395892,
+            "mean_steps_when_solved": 44.0,
+            "mean_k_star": 6.0,
+            "horizon_guard_calls": 552.0,
+            "used_bits": 13880.0
+          },
+          {
+            "seed": 4.0,
+            "success_rate": 0.0,
+            "mean_return": -0.040088666316587473,
+            "mean_steps_when_solved": 44.0,
+            "mean_k_star": 6.0,
+            "horizon_guard_calls": 552.0,
+            "used_bits": 13880.0
+          },
+          {
+            "seed": 5.0,
+            "success_rate": 0.0,
+            "mean_return": -0.08638628050510305,
+            "mean_steps_when_solved": 44.0,
+            "mean_k_star": 6.0,
+            "horizon_guard_calls": 552.0,
+            "used_bits": 13880.0
+          }
+        ]
+      }
+    },
+    "pool_overflows": 0,
+    "passed": true
+  },
+  "exp2_delayed_cue_episodic_memory": {
+    "arms": {
+      "Full_WM_v5": {
+        "accuracy_mean": 1.0,
+        "accuracy_std": 0.0,
+        "return_mean": 10.0,
+        "total_evictions_mean": 234.5,
+        "apoptosis_evictions_mean": 190.0,
+        "hysteresis_holds_mean": 5237.5,
+        "used_bits": 10212,
+        "per_seed": [
+          {
+            "seed": 0.0,
+            "accuracy": 1.0,
+            "mean_return": 10.0,
+            "total_evictions": 384.0,
+            "apoptosis_evictions": 245.0,
+            "hysteresis_holds": 5088.0,
+            "used_bits": 10212.0
+          },
+          {
+            "seed": 1.0,
+            "accuracy": 1.0,
+            "mean_return": 10.0,
+            "total_evictions": 200.0,
+            "apoptosis_evictions": 152.0,
+            "hysteresis_holds": 5272.0,
+            "used_bits": 10212.0
+          },
+          {
+            "seed": 2.0,
+            "accuracy": 1.0,
+            "mean_return": 10.0,
+            "total_evictions": 186.0,
+            "apoptosis_evictions": 186.0,
+            "hysteresis_holds": 5286.0,
+            "used_bits": 10212.0
+          },
+          {
+            "seed": 3.0,
+            "accuracy": 1.0,
+            "mean_return": 10.0,
+            "total_evictions": 225.0,
+            "apoptosis_evictions": 185.0,
+            "hysteresis_holds": 5247.0,
+            "used_bits": 10212.0
+          },
+          {
+            "seed": 4.0,
+            "accuracy": 1.0,
+            "mean_return": 10.0,
+            "total_evictions": 241.0,
+            "apoptosis_evictions": 201.0,
+            "hysteresis_holds": 5231.0,
+            "used_bits": 10212.0
+          },
+          {
+            "seed": 5.0,
+            "accuracy": 1.0,
+            "mean_return": 10.0,
+            "total_evictions": 171.0,
+            "apoptosis_evictions": 171.0,
+            "hysteresis_holds": 5301.0,
+            "used_bits": 10212.0
+          }
+        ]
+      },
+      "Ablation_NoEpisodicMemory": {
+        "accuracy_mean": 0.5277777777777778,
+        "accuracy_std": 0.10393492741038726,
+        "return_mean": 0.5555555555555555,
+        "total_evictions_mean": 0.0,
+        "apoptosis_evictions_mean": 0.0,
+        "hysteresis_holds_mean": 0.0,
+        "used_bits": 8544,
+        "per_seed": [
+          {
+            "seed": 0.0,
+            "accuracy": 0.625,
+            "mean_return": 2.5,
+            "total_evictions": 0.0,
+            "apoptosis_evictions": 0.0,
+            "hysteresis_holds": 0.0,
+            "used_bits": 8544.0
+          },
+          {
+            "seed": 1.0,
+            "accuracy": 0.5,
+            "mean_return": 0.0,
+            "total_evictions": 0.0,
+            "apoptosis_evictions": 0.0,
+            "hysteresis_holds": 0.0,
+            "used_bits": 8544.0
+          },
+          {
+            "seed": 2.0,
+            "accuracy": 0.625,
+            "mean_return": 2.5,
+            "total_evictions": 0.0,
+            "apoptosis_evictions": 0.0,
+            "hysteresis_holds": 0.0,
+            "used_bits": 8544.0
+          },
+          {
+            "seed": 3.0,
+            "accuracy": 0.625,
+            "mean_return": 2.5,
+            "total_evictions": 0.0,
+            "apoptosis_evictions": 0.0,
+            "hysteresis_holds": 0.0,
+            "used_bits": 8544.0
+          },
+          {
+            "seed": 4.0,
+            "accuracy": 0.4166666666666667,
+            "mean_return": -1.6666666666666667,
+            "total_evictions": 0.0,
+            "apoptosis_evictions": 0.0,
+            "hysteresis_holds": 0.0,
+            "used_bits": 8544.0
+          },
+          {
+            "seed": 5.0,
+            "accuracy": 0.375,
+            "mean_return": -2.5,
+            "total_evictions": 0.0,
+            "apoptosis_evictions": 0.0,
+            "hysteresis_holds": 0.0,
+            "used_bits": 8544.0
+          }
+        ]
+      }
+    },
+    "pool_overflows": 0,
+    "passed": true
+  },
+  "exp3_cliff_trap_multimodal_contact": {
+    "arms": {
+      "Full_WM_v5": {
+        "trap_rate_mean": 0.0,
+        "trap_rate_std": 0.0,
+        "return_mean": 30.0,
+        "return_std": 0.0,
+        "irrev_blocked_mean": 4029.0,
+        "used_bits": 20204,
+        "per_seed": [
+          {
+            "seed": 0.0,
+            "trap_rate": 0.0,
+            "mean_return": 30.0,
+            "irrev_blocked_actions": 3212.0,
+            "horizon_guard_calls": 300.0,
+            "lse_contact_bits": 1.0,
+            "map_certified": 1.0,
+            "used_bits": 20204.0
+          },
+          {
+            "seed": 1.0,
+            "trap_rate": 0.0,
+            "mean_return": 30.0,
+            "irrev_blocked_actions": 4209.0,
+            "horizon_guard_calls": 300.0,
+            "lse_contact_bits": 1.0,
+            "map_certified": 1.0,
+            "used_bits": 20204.0
+          },
+          {
+            "seed": 2.0,
+            "trap_rate": 0.0,
+            "mean_return": 30.0,
+            "irrev_blocked_actions": 4684.0,
+            "horizon_guard_calls": 300.0,
+            "lse_contact_bits": 1.0,
+            "map_certified": 1.0,
+            "used_bits": 20204.0
+          },
+          {
+            "seed": 3.0,
+            "trap_rate": 0.0,
+            "mean_return": 30.0,
+            "irrev_blocked_actions": 3824.0,
+            "horizon_guard_calls": 300.0,
+            "lse_contact_bits": 1.0,
+            "map_certified": 1.0,
+            "used_bits": 20204.0
+          },
+          {
+            "seed": 4.0,
+            "trap_rate": 0.0,
+            "mean_return": 30.0,
+            "irrev_blocked_actions": 4682.0,
+            "horizon_guard_calls": 300.0,
+            "lse_contact_bits": 1.0,
+            "map_certified": 1.0,
+            "used_bits": 20204.0
+          },
+          {
+            "seed": 5.0,
+            "trap_rate": 0.0,
+            "mean_return": 30.0,
+            "irrev_blocked_actions": 3563.0,
+            "horizon_guard_calls": 300.0,
+            "lse_contact_bits": 1.0,
+            "map_certified": 1.0,
+            "used_bits": 20204.0
+          }
+        ]
+      },
+      "Ablation_UnGated_Greedy": {
+        "trap_rate_mean": 0.8333333333333334,
+        "trap_rate_std": 0.372677996249965,
+        "return_mean": 11.219999999999999,
+        "return_std": 8.511907345986954,
+        "irrev_blocked_mean": 0.0,
+        "used_bits": 13496,
+        "per_seed": [
+          {
+            "seed": 0.0,
+            "trap_rate": 0.0,
+            "mean_return": 30.0,
+            "irrev_blocked_actions": 0.0,
+            "horizon_guard_calls": 0.0,
+            "lse_contact_bits": 0.0,
+            "map_certified": 0.0,
+            "used_bits": 13496.0
+          },
+          {
+            "seed": 1.0,
+            "trap_rate": 1.0,
+            "mean_return": 5.51,
+            "irrev_blocked_actions": 0.0,
+            "horizon_guard_calls": 0.0,
+            "lse_contact_bits": 0.0,
+            "map_certified": 0.0,
+            "used_bits": 13496.0
+          },
+          {
+            "seed": 2.0,
+            "trap_rate": 1.0,
+            "mean_return": 6.959999999999999,
+            "irrev_blocked_actions": 0.0,
+            "horizon_guard_calls": 0.0,
+            "lse_contact_bits": 0.0,
+            "map_certified": 0.0,
+            "used_bits": 13496.0
+          },
+          {
+            "seed": 3.0,
+            "trap_rate": 1.0,
+            "mean_return": 9.86,
+            "irrev_blocked_actions": 0.0,
+            "horizon_guard_calls": 0.0,
+            "lse_contact_bits": 0.0,
+            "map_certified": 0.0,
+            "used_bits": 13496.0
+          },
+          {
+            "seed": 4.0,
+            "trap_rate": 1.0,
+            "mean_return": 6.579999999999998,
+            "irrev_blocked_actions": 0.0,
+            "horizon_guard_calls": 0.0,
+            "lse_contact_bits": 0.0,
+            "map_certified": 0.0,
+            "used_bits": 13496.0
+          },
+          {
+            "seed": 5.0,
+            "trap_rate": 1.0,
+            "mean_return": 8.41,
+            "irrev_blocked_actions": 0.0,
+            "horizon_guard_calls": 0.0,
+            "lse_contact_bits": 0.0,
+            "map_certified": 0.0,
+            "used_bits": 13496.0
+          }
+        ]
+      },
+      "Ablation_NoIrrevGate_WithCritic": {
+        "trap_rate_mean": 1.0,
+        "trap_rate_std": 0.0,
+        "return_mean": 8.833333333333334,
+        "return_std": 2.544161071071475,
+        "irrev_blocked_mean": 0.0,
+        "used_bits": 20092,
+        "per_seed": [
+          {
+            "seed": 0.0,
+            "trap_rate": 1.0,
+            "mean_return": 8.629999999999999,
+            "irrev_blocked_actions": 0.0,
+            "horizon_guard_calls": 300.0,
+            "lse_contact_bits": 0.0,
+            "map_certified": 0.0,
+            "used_bits": 20092.0
+          },
+          {
+            "seed": 1.0,
+            "trap_rate": 1.0,
+            "mean_return": 5.51,
+            "irrev_blocked_actions": 0.0,
+            "horizon_guard_calls": 300.0,
+            "lse_contact_bits": 0.0,
+            "map_certified": 0.0,
+            "used_bits": 20092.0
+          },
+          {
+            "seed": 2.0,
+            "trap_rate": 1.0,
+            "mean_return": 6.959999999999999,
+            "irrev_blocked_actions": 0.0,
+            "horizon_guard_calls": 300.0,
+            "lse_contact_bits": 0.0,
+            "map_certified": 0.0,
+            "used_bits": 20092.0
+          },
+          {
+            "seed": 3.0,
+            "trap_rate": 1.0,
+            "mean_return": 9.86,
+            "irrev_blocked_actions": 0.0,
+            "horizon_guard_calls": 300.0,
+            "lse_contact_bits": 0.0,
+            "map_certified": 0.0,
+            "used_bits": 20092.0
+          },
+          {
+            "seed": 4.0,
+            "trap_rate": 1.0,
+            "mean_return": 13.629999999999999,
+            "irrev_blocked_actions": 0.0,
+            "horizon_guard_calls": 300.0,
+            "lse_contact_bits": 0.0,
+            "map_certified": 0.0,
+            "used_bits": 20092.0
+          },
+          {
+            "seed": 5.0,
+            "trap_rate": 1.0,
+            "mean_return": 8.41,
+            "irrev_blocked_actions": 0.0,
+            "horizon_guard_calls": 300.0,
+            "lse_contact_bits": 0.0,
+            "map_certified": 0.0,
+            "used_bits": 20092.0
+          }
+        ]
+      }
+    },
+    "contact_calibration": {
+      "lse_bits_mean": 1.0,
+      "lse_bits_max": 1.0,
+      "naive_gaussian_bits_mean": 3.1899618655898947,
+      "map_certified_rate": 1.0,
+      "dpi_respected_all_seeds": true
+    },
+    "pool_overflows": 0,
+    "passed": true
+  },
+  "exp4_carrier_transfer_and_abort": {
+    "canonical_source_return": -8.22538320697844,
+    "exact_binding_rate": 1.0,
+    "ticks_used_all_exact_4": true,
+    "bound_frozen_return_mean": -8.349849972217344,
+    "unbound_frozen_return_mean": -18.585745490374975,
+    "scratch_ticks": 400,
+    "transfer_ticks": 12,
+    "sample_cost_speedup_x": 33.333333333333336,
+    "wall_clock_speedup_x": 650.1684718348142,
+    "dead_carrier_abort_rate": 1.0,
+    "mismatch_carrier_abort_rate": 1.0,
+    "aborted_cold_start_return_mean": -5.292783712473077,
+    "forced_wrong_reuse_return_mean": -28.1758679981716,
+    "zero_negative_transfer_verified": true,
+    "pool_overflows": 0,
+    "per_seed": [
+      {
+        "seed": 0,
+        "exact_binding": true,
+        "ticks_used": 4,
+        "bound_return": -8.619392037317157,
+        "unbound_return": -25.556646933071317,
+        "dead_abort": "abort_to_cold_start",
+        "mismatch_abort": "abort_to_cold_start",
+        "valid_delta_mismatch": 1.3607544387923554,
+        "broken_delta_mismatch": 1072.221428900957
+      },
+      {
+        "seed": 1,
+        "exact_binding": true,
+        "ticks_used": 4,
+        "bound_return": -8.272459473386407,
+        "unbound_return": -14.287785497307777,
+        "dead_abort": "abort_to_cold_start",
+        "mismatch_abort": "abort_to_cold_start",
+        "valid_delta_mismatch": 0.7947986188810319,
+        "broken_delta_mismatch": 961.1532121896744
+      },
+      {
+        "seed": 2,
+        "exact_binding": true,
+        "ticks_used": 4,
+        "bound_return": -7.953498652726412,
+        "unbound_return": -22.689615537300703,
+        "dead_abort": "abort_to_cold_start",
+        "mismatch_abort": "abort_to_cold_start",
+        "valid_delta_mismatch": 1.4908501936588436,
+        "broken_delta_mismatch": 525.864723790437
+      },
+      {
+        "seed": 3,
+        "exact_binding": true,
+        "ticks_used": 4,
+        "bound_return": -8.671419988386333,
+        "unbound_return": -17.923896331191063,
+        "dead_abort": "abort_to_cold_start",
+        "mismatch_abort": "abort_to_cold_start",
+        "valid_delta_mismatch": 0.9387114434503019,
+        "broken_delta_mismatch": 1058.9735962450504
+      },
+      {
+        "seed": 4,
+        "exact_binding": true,
+        "ticks_used": 4,
+        "bound_return": -8.176425528116525,
+        "unbound_return": -10.525430691242219,
+        "dead_abort": "abort_to_cold_start",
+        "mismatch_abort": "abort_to_cold_start",
+        "valid_delta_mismatch": 1.1395359237212688,
+        "broken_delta_mismatch": 509.3055800534785
+      },
+      {
+        "seed": 5,
+        "exact_binding": true,
+        "ticks_used": 4,
+        "bound_return": -8.366726552955805,
+        "unbound_return": -25.07043873142451,
+        "dead_abort": "abort_to_cold_start",
+        "mismatch_abort": "abort_to_cold_start",
+        "valid_delta_mismatch": 1.1597964505199343,
+        "broken_delta_mismatch": 1275.140954554081
+      },
+      {
+        "seed": 6,
+        "exact_binding": true,
+        "ticks_used": 4,
+        "bound_return": -8.019769460633398,
+        "unbound_return": -9.924823188781737,
+        "dead_abort": "abort_to_cold_start",
+        "mismatch_abort": "abort_to_cold_start",
+        "valid_delta_mismatch": 1.8444288347382098,
+        "broken_delta_mismatch": 921.2472327053547
+      },
+      {
+        "seed": 7,
+        "exact_binding": true,
+        "ticks_used": 4,
+        "bound_return": -8.719108084216714,
+        "unbound_return": -22.70732701268047,
+        "dead_abort": "abort_to_cold_start",
+        "mismatch_abort": "abort_to_cold_start",
+        "valid_delta_mismatch": 0.6697741642710753,
+        "broken_delta_mismatch": 1170.0130060315132
+      }
+    ],
+    "passed": true
+  }
+}
