@@ -1,6 +1,6 @@
 # OCCAM-FLOW Theory-to-Operator Provenance Map
 
-> **Auto-generated & AST-verified** by [`operator_registry.py`](operator_registry.py) (`python -I -B operator_registry.py --check`, `62` operators · `72` AST-verified symbols · Layer 1 imports `['dataclasses', 'fractions', 'math']`).
+> **Auto-generated & AST-verified** by [`operator_registry.py`](operator_registry.py) (`python -I -B operator_registry.py --check`, `68` operators · `78` AST-verified symbols · Layer 1 imports `['dataclasses', 'fractions', 'math']`).
 
 This map explicitly separates **exact axiom/theorem operators** from **theory-motivated adaptive probes & developmental induction fields** and **emergent/engineering organ backends**, so every code primitive in `OCCAM-FLOW` traces unambiguously to its mathematical origin.
 
@@ -56,6 +56,12 @@ Structurally immutable to Layer 3 & Meta (`mutable_online = false`, enforced by 
 | `LawPersistenceAndResidualFloorGuard` | `[Theorem-Exact]` | 1-transient-bit law-persistence vs new-law Ville supermartingale ($P_{\rm old}=\frac{1-1/K}{2}$, drift-safe $\beta$) & challenger-free self-exposed remaining-error floor $s_*$ ($\ge (s_*-u)/2$ recoverable error) | `LAW_PERSISTENCE.md` (Codex 61/61 Audit Top-6) |
 | `SharedTrajectoryPartitionPricer` | `[Theorem-Exact]` | Simultaneous $K$-policy single-trajectory partition-cell estimator $\hat d_{ij}=\frac{y_S}{q_S}(\mathbf{1}_{i\in S}-\mathbf{1}_{j\in S})$ with exact Rao-Blackwell pooled-ticket variance saving $K^2\sum(m_S-1)y_S^2$ & $\sqrt{m(K-m)}$ minimax split | `SHARED_TRAJECTORY.md` (Codex 61/61 Audit Top-6) |
 | `CutMemoryAndChannelMergeGate` | `[Theorem-Exact]` | Cross-cut memory impossibility bound ($\sup_\pi v_\pi\le\min(1,3/2-r)$, $I(H;V\mid C,X)\ge 1-h_2(1/2+\Delta)$) before growing `RecurrentLatentOrgan` + exact channel-merge empowerment loss $I(B;H\mid Y,M)$ catching opposite-channel `1 -> 0`b collapse | `PROBE.md` (Codex 61/61 Audit Top-6) |
+| `TemporalOptionChunkingGate` | `[Theorem-Exact]` | Exact `Fraction` macro-option emergence/eviction thresholds ($f_{\rm opt}^*, f_{\rm evict}^*$), strictly convex optimal chunk length $L^*$ (`28.71x` vs primitive), semi-Markov macro horizon $L\cdot k_{\rm macro}^*$, and Layer 2A `beta_interrupt` hazard gate | `TEMPORAL_OPTIONS_EMERGENCE.md` (`C32`) |
+| `SafeExcursionReturnGate` | `[Theorem-Exact]` | Exact `Fraction` travel-costed VOI surplus $\Delta J_{\rm exc}(m;H)$, hard irreversibility ceiling $p_{\rm crit}(m)$, optimal excursion batch $m^*$ clamped by clean-bath safe return $M_{\rm safe}$, and dynamic turnaround invariant $b_t\ge d_{\rm back}(s_t)$ | `MULTISTEP_ACTIVE_EXPERIMENTS.md` (`C33`) |
+| `CrossModalGroundingArbiter` | `[Theorem-Exact]` | Physical-port causal symbol grounding gate $\Delta B_{\rm ctrl}(L_{\rm sym}\mid M)>0$ (rejecting passive chatter) + $O(1)$-memory Ville-safe `RestartSupermartingale` conflict arbiter catching intermittent liars in `1`-`2` ticks | `CROSSMODAL_SYMBOL_GROUNDING.md` (`C34`) |
+| `EpisodicSemanticConsolidator` | `[Theorem-Exact]` | Exact `Fraction` episodic-to-semantic consolidation thresholds $N_{\rm consolidate}^* > N_{\rm decons}^*$ (exact temporal dual of `C31`), `D_res` high-stakes exception retention criterion, and exact finite-bucket uniform-hash retrieval interference floor | `EPISODIC_SEMANTIC_CONSOLIDATION.md` (`C35`) |
+| `DelayedCreditSwitchbackAuditor` | `[Theorem-Exact]` | Periodic lag-aliasing firewall (blocking period-$P<D_{\max}$ probes), antipodal LFSR m-sequence zero-crosstalk zero-DC FIR lag decoder identifying unknown lag $D^*$, and post-ID `FlatBitPool` bit release (`16x` on sparse ports) | `DELAYED_CREDIT_AND_EVENT_PORT.md` (`C36`) |
+| `EventTriggeredPortScheduler` | `[Theorem-Exact]` | Exact `Fraction` renewal trigger rate $p_{\rm eff}(p_{\rm ev},T_{\max})$, `C03` clean-bath longevity extension $N_b^{\rm ev}=N_b/p_{\rm eff}$, dominance threshold $p_{\rm eff}^*$, and hybrid watchdog heartbeat strictly capping sub-threshold drift $\le(T_{\max}-1)\theta_{\rm ev}$ | `DELAYED_CREDIT_AND_EVENT_PORT.md` (`C36`) |
 
 ---
 

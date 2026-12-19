@@ -11,12 +11,12 @@
     ],
     "layer_counts": {
       "L1_Axiom": 5,
-      "L2A_Theorem": 26,
+      "L2A_Theorem": 32,
       "L2B_Adaptive": 19,
       "L3_Emergent": 12
     },
-    "operators_total": 62,
-    "symbols_verified": 72,
+    "operators_total": 68,
+    "symbols_verified": 78,
     "theory_links_verified": 0
   },
   "author": "XiaontOVO",
@@ -527,6 +527,102 @@
         "research/jepa/theory/PROBE.md"
       ],
       "theory_source": "`PROBE.md` (Codex 61/61 Audit Top-6)"
+    },
+    {
+      "display_name": "`TemporalOptionChunkingGate`",
+      "extra_symbols": [],
+      "law_or_role": "Exact `Fraction` macro-option emergence/eviction thresholds ($f_{\\rm opt}^*, f_{\\rm evict}^*$), strictly convex optimal chunk length $L^*$ (`28.71x` vs primitive), semi-Markov macro horizon $L\\cdot k_{\\rm macro}^*$, and Layer 2A `beta_interrupt` hazard gate",
+      "layer": "L2A_Theorem",
+      "main_path": "occam_flow/layer2a_firewall/wave3_temporal_modal_guards.py",
+      "mutable_online": false,
+      "op_id": "L2A.temporal_option_chunking_gate",
+      "oss_path": "occam_v3/wave3_temporal_modal_guards.py",
+      "status": "[Theorem-Exact]",
+      "symbol": "TemporalOptionChunkingGate",
+      "theory_files": [
+        "research/jepa/theory/TEMPORAL_OPTIONS_EMERGENCE.md"
+      ],
+      "theory_source": "`TEMPORAL_OPTIONS_EMERGENCE.md` (`C32`)"
+    },
+    {
+      "display_name": "`SafeExcursionReturnGate`",
+      "extra_symbols": [],
+      "law_or_role": "Exact `Fraction` travel-costed VOI surplus $\\Delta J_{\\rm exc}(m;H)$, hard irreversibility ceiling $p_{\\rm crit}(m)$, optimal excursion batch $m^*$ clamped by clean-bath safe return $M_{\\rm safe}$, and dynamic turnaround invariant $b_t\\ge d_{\\rm back}(s_t)$",
+      "layer": "L2A_Theorem",
+      "main_path": "occam_flow/layer2a_firewall/wave3_temporal_modal_guards.py",
+      "mutable_online": false,
+      "op_id": "L2A.safe_excursion_return_gate",
+      "oss_path": "occam_v3/wave3_temporal_modal_guards.py",
+      "status": "[Theorem-Exact]",
+      "symbol": "SafeExcursionReturnGate",
+      "theory_files": [
+        "research/jepa/theory/MULTISTEP_ACTIVE_EXPERIMENTS.md"
+      ],
+      "theory_source": "`MULTISTEP_ACTIVE_EXPERIMENTS.md` (`C33`)"
+    },
+    {
+      "display_name": "`CrossModalGroundingArbiter`",
+      "extra_symbols": [],
+      "law_or_role": "Physical-port causal symbol grounding gate $\\Delta B_{\\rm ctrl}(L_{\\rm sym}\\mid M)>0$ (rejecting passive chatter) + $O(1)$-memory Ville-safe `RestartSupermartingale` conflict arbiter catching intermittent liars in `1`-`2` ticks",
+      "layer": "L2A_Theorem",
+      "main_path": "occam_flow/layer2a_firewall/wave3_temporal_modal_guards.py",
+      "mutable_online": false,
+      "op_id": "L2A.crossmodal_grounding_arbiter",
+      "oss_path": "occam_v3/wave3_temporal_modal_guards.py",
+      "status": "[Theorem-Exact]",
+      "symbol": "CrossModalGroundingArbiter",
+      "theory_files": [
+        "research/jepa/theory/CROSSMODAL_SYMBOL_GROUNDING.md"
+      ],
+      "theory_source": "`CROSSMODAL_SYMBOL_GROUNDING.md` (`C34`)"
+    },
+    {
+      "display_name": "`EpisodicSemanticConsolidator`",
+      "extra_symbols": [],
+      "law_or_role": "Exact `Fraction` episodic-to-semantic consolidation thresholds $N_{\\rm consolidate}^* > N_{\\rm decons}^*$ (exact temporal dual of `C31`), `D_res` high-stakes exception retention criterion, and exact finite-bucket uniform-hash retrieval interference floor",
+      "layer": "L2A_Theorem",
+      "main_path": "occam_flow/layer2a_firewall/wave3_temporal_modal_guards.py",
+      "mutable_online": false,
+      "op_id": "L2A.episodic_semantic_consolidator",
+      "oss_path": "occam_v3/wave3_temporal_modal_guards.py",
+      "status": "[Theorem-Exact]",
+      "symbol": "EpisodicSemanticConsolidator",
+      "theory_files": [
+        "research/jepa/theory/EPISODIC_SEMANTIC_CONSOLIDATION.md"
+      ],
+      "theory_source": "`EPISODIC_SEMANTIC_CONSOLIDATION.md` (`C35`)"
+    },
+    {
+      "display_name": "`DelayedCreditSwitchbackAuditor`",
+      "extra_symbols": [],
+      "law_or_role": "Periodic lag-aliasing firewall (blocking period-$P<D_{\\max}$ probes), antipodal LFSR m-sequence zero-crosstalk zero-DC FIR lag decoder identifying unknown lag $D^*$, and post-ID `FlatBitPool` bit release (`16x` on sparse ports)",
+      "layer": "L2A_Theorem",
+      "main_path": "occam_flow/layer2a_firewall/wave3_temporal_modal_guards.py",
+      "mutable_online": false,
+      "op_id": "L2A.delayed_credit_switchback_auditor",
+      "oss_path": "occam_v3/wave3_temporal_modal_guards.py",
+      "status": "[Theorem-Exact]",
+      "symbol": "DelayedCreditSwitchbackAuditor",
+      "theory_files": [
+        "research/jepa/theory/DELAYED_CREDIT_AND_EVENT_PORT.md"
+      ],
+      "theory_source": "`DELAYED_CREDIT_AND_EVENT_PORT.md` (`C36`)"
+    },
+    {
+      "display_name": "`EventTriggeredPortScheduler`",
+      "extra_symbols": [],
+      "law_or_role": "Exact `Fraction` renewal trigger rate $p_{\\rm eff}(p_{\\rm ev},T_{\\max})$, `C03` clean-bath longevity extension $N_b^{\\rm ev}=N_b/p_{\\rm eff}$, dominance threshold $p_{\\rm eff}^*$, and hybrid watchdog heartbeat strictly capping sub-threshold drift $\\le(T_{\\max}-1)\\theta_{\\rm ev}$",
+      "layer": "L2A_Theorem",
+      "main_path": "occam_flow/layer2a_firewall/wave3_temporal_modal_guards.py",
+      "mutable_online": false,
+      "op_id": "L2A.event_triggered_port_scheduler",
+      "oss_path": "occam_v3/wave3_temporal_modal_guards.py",
+      "status": "[Theorem-Exact]",
+      "symbol": "EventTriggeredPortScheduler",
+      "theory_files": [
+        "research/jepa/theory/DELAYED_CREDIT_AND_EVENT_PORT.md"
+      ],
+      "theory_source": "`DELAYED_CREDIT_AND_EVENT_PORT.md` (`C36`)"
     },
     {
       "display_name": "`PrimalDualAccuracyPressure`",
