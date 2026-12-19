@@ -1,0 +1,29 @@
+{
+  "wall_seconds": 0.03,
+  "results": {
+    "l2a_codex_gems_imports": [
+      "__future__",
+      "dataclasses",
+      "fractions",
+      "math",
+      "typing"
+    ],
+    "intervention_6sym_add_err": 0.0,
+    "intervention_cycle_net_lb": 0.0,
+    "law_persistence_excess_floor_high_vs_zero": [
+      0.2,
+      0.0
+    ],
+    "shared_traj_rb_pooling_saving": 144.0,
+    "probe_opposite_merge_loss_bits": 1.0,
+    "probe_memory_mi_lower_bits": 0.531,
+    "joint_rank_sig_vs_null": [
+      1,
+      0
+    ],
+    "synthesis_unsat_vs_sat_leakage": [
+      0.0,
+      0.7071
+    ]
+  }
+}
