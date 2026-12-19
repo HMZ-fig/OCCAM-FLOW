@@ -151,6 +151,27 @@ OPERATOR_REGISTRY: tuple[OperatorEntry, ...] = (
         "`REVISION.md` (`639d9885`) · `wave43`",
         extra_symbols=("ThreeTermTransferLossAuditor",),
     ),
+    OperatorEntry(
+        "L2A.memory_value_regret", "L2A_Theorem", "[Theorem-Exact]", "MemoryValueRegretGate",
+        "`MemoryValueRegretGate`",
+        "occam_v3/carriage_deferral_gates.py", "wave44-true-latent-world-model/carriage_deferral_gates.py", False,
+        r"Exact non-regression memory value $V(h,b)-V(h)$ on intersected $A_h$, exact $\mathbb{Q}$-saddle minimax regret separating missing past memory from within-past future conflict (`3.36 -> 0.80`), & probe TV lower bound $L_{\rm probe} \ge \frac{ab}{a+b}(1-\operatorname{TV}(P,Q))$",
+        "`CARRIAGE.md` (`74b27a69`) · `wave44`",
+    ),
+    OperatorEntry(
+        "L2A.two_deadline_deferral", "L2A_Theorem", "[Theorem-Exact]", "TwoDeadlineDeferralGate",
+        "`TwoDeadlineDeferralGate`",
+        "occam_v3/carriage_deferral_gates.py", "wave44-true-latent-world-model/carriage_deferral_gates.py", False,
+        r"Exact two-deadline contingent deferral deficit $\rho = \min_a \max_z \min_b \max_{w:Z(a,w)=z} D_w(a,b)$, deadline obstruction $E_w(a)+\max_b L_w(a,b) < B_w$, & raw-pair vs ratio-collapse `(00,11)` diagnostic",
+        "`DEFERRAL.md` (`160f12cc..2ad6572b`) · `wave44`",
+    ),
+    OperatorEntry(
+        "L2A.expired_calibration_ticket", "L2A_Theorem", "[Theorem-Exact]", "ExpiredCalibrationTicket",
+        "`ExpiredCalibrationTicket`",
+        "occam_v3/carriage_deferral_gates.py", "wave44-true-latent-world-model/carriage_deferral_gates.py", False,
+        r"Premise-preserving 1-use non-renewable post-refutation calibration ticket: permits retired scalar once iff duration ratio $(1+i)(1+v)=(1+j)(1+u)$ agrees with fresh reading, then unconditionally expires",
+        "`DEFERRAL.md` (`8c985751`) · `wave44`",
+    ),
     # --- Layer 2B: Theory-Motivated Self-Adaptive Probes ---
     OperatorEntry(
         "L2B.primal_dual_pressure", "L2B_Adaptive", "[Adaptive Realization]", "PrimalDualAccuracyPressure",
@@ -339,7 +360,7 @@ def render_markdown(audit: dict) -> str:
         "so every code primitive in `OCCAM-FLOW` traces unambiguously to its mathematical origin (with zero conflation between formal theorems and heuristic implementations).",
         "",
         "- **Author:** `XiaontOVO`",
-        "- **AI-Assistance Provenance:** `GPT-6.3 (via Codex)` assisted in companion formal theoretical derivations (`META_THEORY.md`, `GROWTH_BY_CONTINUATION.md`, `CERTIFIED_EMPOWERMENT.md`, `RESERVING_CAPACITY.md`, `SHARED_MEMORY.md`, `PAID.md`, `RETIRED.md`, `LOCAL_PRICE.md`, `QUIET_GRID.md`, `AVERTED.md`, `FIRST_LOSS.md`, `BURST.md`, `ORDERED.md`, `REVISION.md`, `PERMISSION.md`); `Gemini 4 Neon (via Antigravity)` assisted in architectural synthesis, Layer 1–3 implementation, cold-verified benchmarks, and manuscript preparation.",
+        "- **AI-Assistance Provenance:** `GPT-6.3 (via Codex)` assisted in companion formal theoretical derivations (`META_THEORY.md`, `GROWTH_BY_CONTINUATION.md`, `CERTIFIED_EMPOWERMENT.md`, `RESERVING_CAPACITY.md`, `SHARED_MEMORY.md`, `PAID.md`, `RETIRED.md`, `LOCAL_PRICE.md`, `QUIET_GRID.md`, `AVERTED.md`, `FIRST_LOSS.md`, `BURST.md`, `ORDERED.md`, `REVISION.md`, `PERMISSION.md`, `CARRIAGE.md`, `DEFERRAL.md`); `Gemini 4 Neon (via Antigravity)` assisted in architectural synthesis, Layer 1–3 implementation, cold-verified benchmarks, and manuscript preparation.",
         "- **Machine-Readable Catalog:** [`operator_registry.json`](operator_registry.json)",
         "",
         "---",

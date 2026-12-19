@@ -1,11 +1,11 @@
 # OCCAM-FLOW Theory-to-Operator Provenance Map
 
-> **Auto-generated & AST-verified** by [`operator_registry.py`](operator_registry.py) (`python -I -B operator_registry.py --check`, `27` operators · `35` AST-verified symbols · Layer 1 imports `['dataclasses', 'fractions', 'math']`).
+> **Auto-generated & AST-verified** by [`operator_registry.py`](operator_registry.py) (`python -I -B operator_registry.py --check`, `30` operators · `38` AST-verified symbols · Layer 1 imports `['dataclasses', 'fractions', 'math']`).
 
 This map explicitly separates **exact axiom/theorem operators** from **theory-motivated adaptive probes** and **emergent/engineering organ backends**, so every code primitive in `OCCAM-FLOW` traces unambiguously to its mathematical origin (with zero conflation between formal theorems and heuristic implementations).
 
 - **Author:** `XiaontOVO`
-- **AI-Assistance Provenance:** `GPT-6.3 (via Codex)` assisted in companion formal theoretical derivations (`META_THEORY.md`, `GROWTH_BY_CONTINUATION.md`, `CERTIFIED_EMPOWERMENT.md`, `RESERVING_CAPACITY.md`, `SHARED_MEMORY.md`, `PAID.md`, `RETIRED.md`, `LOCAL_PRICE.md`, `QUIET_GRID.md`, `AVERTED.md`, `FIRST_LOSS.md`, `BURST.md`, `ORDERED.md`, `REVISION.md`, `PERMISSION.md`); `Gemini 4 Neon (via Antigravity)` assisted in architectural synthesis, Layer 1–3 implementation, cold-verified benchmarks, and manuscript preparation.
+- **AI-Assistance Provenance:** `GPT-6.3 (via Codex)` assisted in companion formal theoretical derivations (`META_THEORY.md`, `GROWTH_BY_CONTINUATION.md`, `CERTIFIED_EMPOWERMENT.md`, `RESERVING_CAPACITY.md`, `SHARED_MEMORY.md`, `PAID.md`, `RETIRED.md`, `LOCAL_PRICE.md`, `QUIET_GRID.md`, `AVERTED.md`, `FIRST_LOSS.md`, `BURST.md`, `ORDERED.md`, `REVISION.md`, `PERMISSION.md`, `CARRIAGE.md`, `DEFERRAL.md`); `Gemini 4 Neon (via Antigravity)` assisted in architectural synthesis, Layer 1–3 implementation, cold-verified benchmarks, and manuscript preparation.
 - **Machine-Readable Catalog:** [`operator_registry.json`](operator_registry.json)
 
 ---
@@ -41,6 +41,9 @@ Structurally immutable to Layer 3 & Meta (`mutable_online = false`, enforced by 
 | `DyadicPhaseRefiner` | `[Theorem-Exact]` | Strict dyadic occupancy-bin refinement ($B \in \{1,2,4,8,16,32,64\}$) ensuring monotone evidence vs non-dyadic boundary regression (`5->6`) | `BURST.md` (`f546c757`) · `wave41` |
 | `FixedShareOrganRouter` | `[Theorem-Exact]` | Positive-integer finite-share mixture ($D=J(N-1)$, `22`b for $J=3,N=748$), deterministic switching regret $\le \log_2 J + s\log_2 D + (n-1-s)\log_2\frac{D}{D-J}$ | `ORDERED.md` (`ccd7a972`) · `wave43` |
 | `IntervalAbstentionGuard` & `ThreeTermTransferLossAuditor` | `[Theorem-Exact]` | Minimal retraction $E=(O^+\cap\downarrow N)\uplus(O^-\cap\uparrow P)$, unseen free-interval abstention $[f_-(z), f_+(z)]$, exact 3-term loss $(D-D_L)+(D_L-D_{L,O})+(D_{L,O}-\Delta)$, Myhill–Nerode live bits | `REVISION.md` (`639d9885`) · `wave43` |
+| `MemoryValueRegretGate` | `[Theorem-Exact]` | Exact non-regression memory value $V(h,b)-V(h)$ on intersected $A_h$, exact $\mathbb{Q}$-saddle minimax regret separating missing past memory from within-past future conflict (`3.36 -> 0.80`), & probe TV lower bound $L_{\rm probe} \ge \frac{ab}{a+b}(1-\operatorname{TV}(P,Q))$ | `CARRIAGE.md` (`74b27a69`) · `wave44` |
+| `TwoDeadlineDeferralGate` | `[Theorem-Exact]` | Exact two-deadline contingent deferral deficit $\rho = \min_a \max_z \min_b \max_{w:Z(a,w)=z} D_w(a,b)$, deadline obstruction $E_w(a)+\max_b L_w(a,b) < B_w$, & raw-pair vs ratio-collapse `(00,11)` diagnostic | `DEFERRAL.md` (`160f12cc..2ad6572b`) · `wave44` |
+| `ExpiredCalibrationTicket` | `[Theorem-Exact]` | Premise-preserving 1-use non-renewable post-refutation calibration ticket: permits retired scalar once iff duration ratio $(1+i)(1+v)=(1+j)(1+u)$ agrees with fresh reading, then unconditionally expires | `DEFERRAL.md` (`8c985751`) · `wave44` |
 
 ---
 

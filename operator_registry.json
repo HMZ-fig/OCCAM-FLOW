@@ -11,12 +11,12 @@
     ],
     "layer_counts": {
       "L1_Axiom": 5,
-      "L2A_Theorem": 11,
+      "L2A_Theorem": 14,
       "L2B_Adaptive": 5,
       "L3_Emergent": 6
     },
-    "operators_total": 27,
-    "symbols_verified": 35
+    "operators_total": 30,
+    "symbols_verified": 38
   },
   "author": "XiaontOVO",
   "operators": [
@@ -229,6 +229,45 @@
       "status": "[Theorem-Exact]",
       "symbol": "IntervalAbstentionGuard",
       "theory_source": "`REVISION.md` (`639d9885`) · `wave43`"
+    },
+    {
+      "display_name": "`MemoryValueRegretGate`",
+      "extra_symbols": [],
+      "law_or_role": "Exact non-regression memory value $V(h,b)-V(h)$ on intersected $A_h$, exact $\\mathbb{Q}$-saddle minimax regret separating missing past memory from within-past future conflict (`3.36 -> 0.80`), & probe TV lower bound $L_{\\rm probe} \\ge \\frac{ab}{a+b}(1-\\operatorname{TV}(P,Q))$",
+      "layer": "L2A_Theorem",
+      "local_path": "wave44-true-latent-world-model/carriage_deferral_gates.py",
+      "mutable_online": false,
+      "op_id": "L2A.memory_value_regret",
+      "oss_path": "occam_v3/carriage_deferral_gates.py",
+      "status": "[Theorem-Exact]",
+      "symbol": "MemoryValueRegretGate",
+      "theory_source": "`CARRIAGE.md` (`74b27a69`) · `wave44`"
+    },
+    {
+      "display_name": "`TwoDeadlineDeferralGate`",
+      "extra_symbols": [],
+      "law_or_role": "Exact two-deadline contingent deferral deficit $\\rho = \\min_a \\max_z \\min_b \\max_{w:Z(a,w)=z} D_w(a,b)$, deadline obstruction $E_w(a)+\\max_b L_w(a,b) < B_w$, & raw-pair vs ratio-collapse `(00,11)` diagnostic",
+      "layer": "L2A_Theorem",
+      "local_path": "wave44-true-latent-world-model/carriage_deferral_gates.py",
+      "mutable_online": false,
+      "op_id": "L2A.two_deadline_deferral",
+      "oss_path": "occam_v3/carriage_deferral_gates.py",
+      "status": "[Theorem-Exact]",
+      "symbol": "TwoDeadlineDeferralGate",
+      "theory_source": "`DEFERRAL.md` (`160f12cc..2ad6572b`) · `wave44`"
+    },
+    {
+      "display_name": "`ExpiredCalibrationTicket`",
+      "extra_symbols": [],
+      "law_or_role": "Premise-preserving 1-use non-renewable post-refutation calibration ticket: permits retired scalar once iff duration ratio $(1+i)(1+v)=(1+j)(1+u)$ agrees with fresh reading, then unconditionally expires",
+      "layer": "L2A_Theorem",
+      "local_path": "wave44-true-latent-world-model/carriage_deferral_gates.py",
+      "mutable_online": false,
+      "op_id": "L2A.expired_calibration_ticket",
+      "oss_path": "occam_v3/carriage_deferral_gates.py",
+      "status": "[Theorem-Exact]",
+      "symbol": "ExpiredCalibrationTicket",
+      "theory_source": "`DEFERRAL.md` (`8c985751`) · `wave44`"
     },
     {
       "display_name": "`PrimalDualAccuracyPressure`",
