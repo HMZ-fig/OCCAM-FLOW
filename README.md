@@ -3,7 +3,8 @@
 **A Strictly Layered, Self-Refuting World Model Architecture from Zero Neurons and Zero Priors**
 
 **Author:** `XiaontOVO`  
-**Preprint:** [`paper/OCCAM_FLOW_v3_Preprint.pdf`](paper/OCCAM_FLOW_v3_Preprint.pdf) · [`paper/OCCAM_FLOW_v3_Preprint.md`](paper/OCCAM_FLOW_v3_Preprint.md) · 3-Engine LaTeX (`paper/tex-source/`)  
+**Zenodo Preprint (v1.0.0-restricted):** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25403994.svg)](https://doi.org/10.5281/zenodo.25403994) · https://zenodo.org/records/25403994  
+**Preprint Files:** [`paper/OCCAM_FLOW_v3_Preprint.pdf`](paper/OCCAM_FLOW_v3_Preprint.pdf) · [`paper/OCCAM_FLOW_v3_Preprint.md`](paper/OCCAM_FLOW_v3_Preprint.md) · 3-Engine LaTeX (`paper/tex-source/`)  
 **License:** MIT ([`LICENSE`](LICENSE))
 
 ---
