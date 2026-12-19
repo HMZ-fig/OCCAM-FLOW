@@ -11,12 +11,12 @@
     ],
     "layer_counts": {
       "L1_Axiom": 5,
-      "L2A_Theorem": 17,
-      "L2B_Adaptive": 14,
+      "L2A_Theorem": 22,
+      "L2B_Adaptive": 17,
       "L3_Emergent": 9
     },
-    "operators_total": 45,
-    "symbols_verified": 55,
+    "operators_total": 53,
+    "symbols_verified": 63,
     "theory_links_verified": 0
   },
   "author": "XiaontOVO",
@@ -380,6 +380,91 @@
       "theory_source": "`FLOW_EQUIVALENCE_AND_DECOMPOSITION.md` (Theorem 2)"
     },
     {
+      "display_name": "`ImaginationHorizonGuard`",
+      "extra_symbols": [],
+      "law_or_role": "Exact Dobrushin contraction tube $\\varepsilon\\Phi_\\eta(k)$, support-gated stopping horizon $k^*(\\varepsilon,\\eta,\\tilde\\Delta)$ (`0` immediately off-support), and Empowerment-vs-Goal Lagrangian $\\mathcal{F}(s;\\mu_G)$ with damped collapse/recovery hysteresis",
+      "layer": "L2A_Theorem",
+      "main_path": "occam_flow/layer2a_firewall/frontier_guards.py",
+      "mutable_online": false,
+      "op_id": "L2A.imagination_horizon_guard",
+      "oss_path": "occam_v3/frontier_guards.py",
+      "status": "[Theorem-Exact]",
+      "symbol": "ImaginationHorizonGuard",
+      "theory_files": [
+        "research/jepa/theory/IMAGINATION_AND_GOAL_DUALITY.md",
+        "research/jepa/theory/FLOW_EQUIVALENCE_AND_DECOMPOSITION.md"
+      ],
+      "theory_source": "`IMAGINATION_AND_GOAL_DUALITY.md` (`C25`)"
+    },
+    {
+      "display_name": "`IrreversibilityBarrierGate`",
+      "extra_symbols": [],
+      "law_or_role": "Exact `Fraction` Irreversibility Risk Fee $\\Phi_{\\rm irrev}$ / bath-exhaustion option value gate blocking greedy trap entry ($\\Delta g_1 < \\Phi_{\\rm irrev}$) + `C08` EarlyHandback trap-risk bound $P_{\\rm trap}^{\\rm cap}(N_{\\rm cap})$",
+      "layer": "L2A_Theorem",
+      "main_path": "occam_flow/layer2a_firewall/frontier_guards.py",
+      "mutable_online": false,
+      "op_id": "L2A.irreversibility_barrier_gate",
+      "oss_path": "occam_v3/frontier_guards.py",
+      "status": "[Theorem-Exact]",
+      "symbol": "IrreversibilityBarrierGate",
+      "theory_files": [
+        "research/jepa/theory/CONTINUOUS_IRREVERSIBLE_BRIDGE.md",
+        "research/jepa/theory/FIRST_LOSS.md",
+        "research/jepa/theory/CARRIAGE.md"
+      ],
+      "theory_source": "`CONTINUOUS_IRREVERSIBLE_BRIDGE.md` (`C26`) · `FIRST_LOSS.md` · `CARRIAGE.md`"
+    },
+    {
+      "display_name": "`ComputeAwarePriceLedger`",
+      "extra_symbols": [],
+      "law_or_role": "Exact `Fraction` unified time-space `LedgerJ` consolidation/eviction frequency thresholds ($f_{\\rm compile}^* > f_{\\rm evict}^*$, damped hysteresis) + hard-deadline mandatory caching override",
+      "layer": "L2A_Theorem",
+      "main_path": "occam_flow/layer2a_firewall/frontier_guards.py",
+      "mutable_online": false,
+      "op_id": "L2A.compute_aware_price_ledger",
+      "oss_path": "occam_v3/frontier_guards.py",
+      "status": "[Theorem-Exact]",
+      "symbol": "ComputeAwarePriceLedger",
+      "theory_files": [
+        "research/jepa/theory/COMPUTE_BOUNDED_LEDGER.md",
+        "research/jepa/theory/CAUSAL_RATE_DISTORTION.md"
+      ],
+      "theory_source": "`COMPUTE_BOUNDED_LEDGER.md` (`C27`) · `CAUSAL_RATE_DISTORTION.md`"
+    },
+    {
+      "display_name": "`AdversarialProtocolGuard`",
+      "extra_symbols": [],
+      "law_or_role": "Exact max-divergence coin-leakage supermartingale deflator $\\Lambda_t=2^{D_\\infty}$ preserving Ville soundness against adaptive opponents + 5-phase multi-agent protocol classifier (`T18` / `C23`)",
+      "layer": "L2A_Theorem",
+      "main_path": "occam_flow/layer2a_firewall/frontier_guards.py",
+      "mutable_online": false,
+      "op_id": "L2A.adversarial_protocol_guard",
+      "oss_path": "occam_v3/frontier_guards.py",
+      "status": "[Theorem-Exact]",
+      "symbol": "AdversarialProtocolGuard",
+      "theory_files": [
+        "research/jepa/theory/MULTIAGENT_PROTOCOL_AND_KERNEL.md",
+        "research/jepa/theory/FLOW_EQUIVALENCE_AND_DECOMPOSITION.md"
+      ],
+      "theory_source": "`MULTIAGENT_PROTOCOL_AND_KERNEL.md` (`C29`) · `FLOW_EQUIVALENCE_AND_DECOMPOSITION.md`"
+    },
+    {
+      "display_name": "`MinimalKernelInvariantChecker`",
+      "extra_symbols": [],
+      "law_or_role": "Exact 5-clause tick attestation of Minimal Immutable Kernel $\\mathcal{K}_{\\min}=(K_{\\rm port},K_{\\rm ledg},K_{\\rm ref})$ catching 100% of self-modification wireheading while permitting full Meta-layer apoptosis",
+      "layer": "L2A_Theorem",
+      "main_path": "occam_flow/layer2a_firewall/frontier_guards.py",
+      "mutable_online": false,
+      "op_id": "L2A.minimal_kernel_checker",
+      "oss_path": "occam_v3/frontier_guards.py",
+      "status": "[Theorem-Exact]",
+      "symbol": "MinimalKernelInvariantChecker",
+      "theory_files": [
+        "research/jepa/theory/MULTIAGENT_PROTOCOL_AND_KERNEL.md"
+      ],
+      "theory_source": "`MULTIAGENT_PROTOCOL_AND_KERNEL.md` (`C29`)"
+    },
+    {
       "display_name": "`PrimalDualAccuracyPressure`",
       "extra_symbols": [],
       "law_or_role": "Dual multiplier $w_i^{(t+1)}=\\mathrm{clip}(w_i^{(t)}+\\eta_w\\cdot\\mathrm{deadband}(e_t-\\epsilon_{\\rm target},\\delta_{\\rm hyst}), w_{\\min}, w_{\\max})$ operationalizing external pressure & price sweep; strictly requires multi-step $d_H(Y)$",
@@ -547,6 +632,56 @@
         "research/jepa/theory/FLOW_EQUIVALENCE_AND_DECOMPOSITION.md"
       ],
       "theory_source": "`SHARED_MEMORY.md`, `FLOW_EQUIVALENCE_AND_DECOMPOSITION.md` (Theorem 3)"
+    },
+    {
+      "display_name": "`MixtureBitGainMeter`",
+      "extra_symbols": [],
+      "law_or_role": "Differentiable PyTorch $M$-component Gaussian-Mixture NLL with DPI-safe Log-Sum-Exp bit-gain $\\mathcal{L}_{\\rm LSE} \\le I(Y;W) \\le H(W)$ (curing single-Gaussian `0`-bit under-count & `3.98x` over-count) + prospective Bayes-MAP finite port symbolizer",
+      "layer": "L2B_Adaptive",
+      "main_path": "occam_flow/layer2b_induction/frontier_probers.py",
+      "mutable_online": true,
+      "op_id": "L2B.mixture_bit_gain_meter",
+      "oss_path": "occam_v3/frontier_probers.py",
+      "status": "[Adaptive Realization]",
+      "symbol": "MixtureBitGainMeter",
+      "theory_files": [
+        "research/jepa/theory/CONTINUOUS_IRREVERSIBLE_BRIDGE.md",
+        "research/jepa/theory/CERTIFIED_EMPOWERMENT.md"
+      ],
+      "theory_source": "`CONTINUOUS_IRREVERSIBLE_BRIDGE.md` (`C26`)"
+    },
+    {
+      "display_name": "`SparseGroupInteractionProber`",
+      "extra_symbols": [],
+      "law_or_role": "Sparse $k\\ge 3$ interaction discovery via Hwang Generalized Binary Splitting (`<=11` vs `559` at $D=16$, `50.8x`) + exact non-adaptive BCH `[15,5,7]` 10-probe `GF(2^4)` decoder (`45.4x`) + randomized antipodal switchback",
+      "layer": "L2B_Adaptive",
+      "main_path": "occam_flow/layer2b_induction/frontier_probers.py",
+      "mutable_online": true,
+      "op_id": "L2B.sparse_group_interaction_prober",
+      "oss_path": "occam_v3/frontier_probers.py",
+      "status": "[Adaptive Realization]",
+      "symbol": "SparseGroupInteractionProber",
+      "theory_files": [
+        "research/jepa/theory/SPARSE_HIGHER_ORDER_AND_BINDING.md",
+        "research/jepa/theory/INDUCTION_AND_PARTIAL_REFUTE.md"
+      ],
+      "theory_source": "`SPARSE_HIGHER_ORDER_AND_BINDING.md` (`C28`)"
+    },
+    {
+      "display_name": "`ActiveCarrierBinder`",
+      "extra_symbols": [],
+      "law_or_role": "Active bit-plane switchback identifying signed channel permutations $\\alpha_M \\in B_d$ in $1+\\lceil\\log_2 d\\rceil$ ticks (`4` ticks for $B_8$ out of `10.3M` maps) + Stage-0/Stage-1 Paid Abort-to-Cold-Start Gate preventing negative transfer",
+      "layer": "L2B_Adaptive",
+      "main_path": "occam_flow/layer2b_induction/frontier_probers.py",
+      "mutable_online": true,
+      "op_id": "L2B.active_carrier_binder",
+      "oss_path": "occam_v3/frontier_probers.py",
+      "status": "[Adaptive Realization]",
+      "symbol": "ActiveCarrierBinder",
+      "theory_files": [
+        "research/jepa/theory/SPARSE_HIGHER_ORDER_AND_BINDING.md"
+      ],
+      "theory_source": "`SPARSE_HIGHER_ORDER_AND_BINDING.md` (`C28`)"
     },
     {
       "display_name": "`AutoMacroStepCalibrator` & `LocalSNRNormalizer`",

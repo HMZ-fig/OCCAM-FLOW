@@ -1,0 +1,38 @@
+{
+  "wall_seconds": 10.65,
+  "results": {
+    "l2a_frontier_guards_imports": [
+      "__future__",
+      "dataclasses",
+      "fractions",
+      "math",
+      "typing"
+    ],
+    "c25_imagination_tightness_k10": 5.0049,
+    "c26_early_handback_trap_risk": {
+      "unannounced": 0.708,
+      "early_handback": 0.2488
+    },
+    "c26_mixture_lse_8seeds": {
+      "mean_single_gauss_dpi_violation_bits": 3.9724,
+      "mean_lse_stick_slip_bits": 1.0,
+      "bimodal_ranking_wins": "8/8",
+      "map_certified": "8/8"
+    },
+    "c27_consolidation_thresholds": {
+      "f_compile_star": "4",
+      "f_evict_star": "4/3"
+    },
+    "c28_sparse_and_binding": {
+      "bch15_3xor_10probes": "30/30",
+      "hwang_gbs_d16_max_probes": 11,
+      "b8_4tick_exact_bindings": "16/16",
+      "isomorphic_saving_ratio": 4.0
+    },
+    "c29_kernel_and_protocol": {
+      "attacks_caught": "5/5",
+      "meta_apoptosis_passed": true,
+      "phases_verified": 5
+    }
+  }
+}
