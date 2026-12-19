@@ -58,6 +58,9 @@ Our headline closed-loop control results are validated on **2D planar rigid-body
 ```bash
 pip install -r repro_bundle/requirements.txt
 
+# Zero-dependency AST Theory-to-Operator Registry audit (verifies Layer 1 stdlib-only & 35 registered symbols)
+python -I -B operator_registry.py --check
+
 # Fast cold verification (~25s): AST Layer-1 check + occam_v3 Tests A-F + 318-line meta_tower 64-seed suite
 python -B repro_bundle/verify_all.py
 
@@ -91,7 +94,9 @@ OCCAM-FLOW/
 ├── run_v31_sdk_benchmark.py         # Cold-verified v3.1 Organ SDK + BURST.md 5-benchmark & 3-failure suite
 ├── repro_bundle/                    # Standalone cold-verification harness (g1, g2, g3, e1, verify_all.py)
 ├── paper/                           # Preprint PDF, Markdown, and 3-engine LaTeX source + 300-DPI figures
-├── THEORY_TO_OPERATOR_MAP.md        # 1-to-1 Axiom/Theorem provenance map for every foundation operator
+├── operator_registry.py             # Pure stdlib AST Theory-to-Operator Registry & provenance auditor (--check/--write)
+├── operator_registry.json           # Machine-readable catalog of Layer 1–3 operators (auto-generated)
+├── THEORY_TO_OPERATOR_MAP.md        # Auto-generated 1-to-1 Axiom/Theorem provenance map for every foundation operator
 ├── LICENSE                          # MIT License
 └── README.md
 ```

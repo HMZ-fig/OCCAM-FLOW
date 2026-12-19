@@ -1,15 +1,18 @@
 # OCCAM-FLOW Theory-to-Operator Provenance Map
 
-This map explicitly separates **exact axiom/theorem operators** from **theory-motivated adaptive probes** and **emergent/engineering organ backends**, so every code primitive in `OCCAM-FLOW v3 / v3.1 / v3.2` traces unambiguously to its mathematical origin (with zero conflation between formal theorems and heuristic implementations).
+> **Auto-generated & AST-verified** by [`operator_registry.py`](operator_registry.py) (`python -I -B operator_registry.py --check`, `27` operators · `35` AST-verified symbols · Layer 1 imports `['dataclasses', 'fractions', 'math']`).
+
+This map explicitly separates **exact axiom/theorem operators** from **theory-motivated adaptive probes** and **emergent/engineering organ backends**, so every code primitive in `OCCAM-FLOW` traces unambiguously to its mathematical origin (with zero conflation between formal theorems and heuristic implementations).
 
 - **Author:** `XiaontOVO`
-- **AI-Assistance Provenance:** `GPT-6.3 (via Codex)` assisted in companion formal theoretical derivations (`META_THEORY.md`, `GROWTH_BY_CONTINUATION.md`, `CERTIFIED_EMPOWERMENT.md`, `RESERVING_CAPACITY.md`, `SHARED_MEMORY.md`, `PAID.md`, `RETIRED.md`, `LOCAL_PRICE.md`, `QUIET_GRID.md`, `AVERTED.md`, `FIRST_LOSS.md`, `BURST.md`, `ORDERED.md`, `REVISION.md`, `PERMISSION.md`); `Gemini 4 Neon (via Antigravity)` assisted in architectural synthesis, Layer 1–3 implementation, cold-verified benchmarks (`wave25`–`wave43`), and manuscript preparation.
+- **AI-Assistance Provenance:** `GPT-6.3 (via Codex)` assisted in companion formal theoretical derivations (`META_THEORY.md`, `GROWTH_BY_CONTINUATION.md`, `CERTIFIED_EMPOWERMENT.md`, `RESERVING_CAPACITY.md`, `SHARED_MEMORY.md`, `PAID.md`, `RETIRED.md`, `LOCAL_PRICE.md`, `QUIET_GRID.md`, `AVERTED.md`, `FIRST_LOSS.md`, `BURST.md`, `ORDERED.md`, `REVISION.md`, `PERMISSION.md`); `Gemini 4 Neon (via Antigravity)` assisted in architectural synthesis, Layer 1–3 implementation, cold-verified benchmarks, and manuscript preparation.
+- **Machine-Readable Catalog:** [`operator_registry.json`](operator_registry.json)
 
 ---
 
 ## 1. Layer 1 — Permanently Frozen Axiom Core (`occam_v3/axiom_core.py`, `[Axiom-Exact]`)
 
-Pure Python stdlib ONLY (`['dataclasses', 'fractions', 'math']`). Never edited by online learning or Meta-optimization.
+Pure Python stdlib ONLY (`['dataclasses', 'fractions', 'math']`). `mutable_online = false`. Never edited by online learning or Meta-optimization.
 
 | Operator / Class | Status | Exact Mathematical Law / Equation | Primary Theory Source |
 | :--- | :---: | :--- | :--- |
@@ -23,7 +26,7 @@ Pure Python stdlib ONLY (`['dataclasses', 'fractions', 'math']`). Never edited b
 
 ## 2. Layer 2A — Write-Locked Statistical & Combinatorial Firewall (`[Theorem-Exact]`)
 
-Owned strictly by Layer 2 (`occam_v3/referee_probe.py`, `organ_sdk/burst_gates.py`, `benchmarks/primal_dual_scaling/primal_dual_scaler.py`). Structurally immutable to Layer 3 & Meta (`assert_redlines_intact`; `g3/F1` proves relaxing it causes `97.6%` self-deception).
+Structurally immutable to Layer 3 & Meta (`mutable_online = false`, enforced by `assert_redlines_intact` and AST audit; `g3/F1` proves relaxing it causes `97.6%` self-deception).
 
 | Operator / Class | Status | Exact Mathematical Law / Guarantee | Primary Theory Source |
 | :--- | :---: | :--- | :--- |
@@ -43,7 +46,7 @@ Owned strictly by Layer 2 (`occam_v3/referee_probe.py`, `organ_sdk/burst_gates.p
 
 ## 3. Layer 2B — Theory-Motivated Self-Adaptive Probes (`[Adaptive Realization]`)
 
-Safe online calibration surfaces tuned by experiments. They **propose** candidates or set demand weights, and **NEVER** weaken Layer 2A red-lines.
+Safe online calibration surfaces tuned by experiments (`mutable_online = true`). They **propose** candidates or set demand weights, and **NEVER** weaken Layer 2A red-lines.
 
 | Operator / Class | Status | Role & Theoretical Motivation | Primary Sources |
 | :--- | :---: | :--- | :--- |
@@ -58,7 +61,12 @@ Safe online calibration surfaces tuned by experiments. They **propose** candidat
 ## 4. Layer 3 — Purely Emergent Organs & Empirical Backends (`[Emergent Backend]`)
 
 Grown strictly from 0 neurons / 0 payload bits inside Layers 1–2; all implementations below are concrete empirical instantiations (NOT universal axioms):
-- `Int4QuantizedDynamics` & `EmergentWorldOrgan` (`occam_v3/emergent_organs.py`): Contrast-split sensory topology from scalar root $W^{(0)}$, frozen `8b` reflexes, on-demand `int4` dynamics + preserved $D_{\rm res}$.
-- `OrganCapsule` (Tier 0 `8b` / Tier 1 RLS->`int4` / Tier 2 local-BP->`int4` freeze) & `OrganBank` (`organ_sdk/`): 5-layer portable organ contour + bind-before-grow cross-scene transfer.
-- `MultiScaleGrowingNeuralOrgan` (`benchmarks/primal_dual_scaling/primal_dual_scaler.py`): Dynamic depth+width PyTorch residual block growth from `0` neurons up to `B_core`.
-- `OccamUnifiedPushTAgent` (`441` lines, `benchmarks/official_gym_pusht/`) & `OccamDMCAgent` + `OccamVisualFirewall` (`445` lines, `benchmarks/official_dmc_closed_loop/`): Compact readable unified engines for unmodified official `gym_pusht/PushT-v0` and `dm_control` MuJoCo A/B proofs.
+
+| Operator / Class | Status | Empirical Role & Scope | Source Module |
+| :--- | :---: | :--- | :--- |
+| `Int4QuantizedDynamics` & `EmergentWorldOrgan` | `[Emergent Backend]` | Contrast-split sensory topology from scalar root $W^{(0)}$, frozen `8b` reflexes, on-demand `int4` dynamics + preserved $D_{\rm res}$ | `wave40` (`occam_v3/emergent_organs.py`) |
+| `OrganCapsule` (Tier 0 `8b` / Tier 1 RLS->`int4` / Tier 2 local-BP->`int4` freeze) | `[Emergent Backend]` | 5-layer portable organ contour (port signature, thin gauge, exact bit bill, attached R-guard, frozen int4 weights + residual hook) | `wave41` (`organ_sdk/organ_spec.py`) |
+| `OrganBank` & `OrganRuntime` | `[Emergent Backend]` | Bind-before-grow cross-scene transfer bank with thin gauge fitting, zero-forgetting $D_{\rm res}$ patch, and `R`-refuted peel-back | `wave41` (`organ_sdk/organ_bank.py`) |
+| `MultiScaleGrowingNeuralOrgan` | `[Emergent Backend]` | Dynamic depth+width PyTorch residual block growth from `0` neurons up to `B_core` under primal-dual accuracy pressure | `wave43` (`benchmarks/primal_dual_scaling/primal_dual_scaler.py`) |
+| `OccamUnifiedPushTAgent` (`441` lines) | `[Emergent Backend]` | Compact readable unified engine for unmodified official `gym_pusht/PushT-v0` A/B proof (zero-GT AST audited) | `wave42/p1` (`benchmarks/official_gym_pusht/`) |
+| `OccamDMCAgent` & `OccamVisualFirewall` (`445` lines) | `[Emergent Backend]` | Compact readable unified engine for unmodified official `dm_control` MuJoCo closed-loop A/B proof (zero-`qpos/qvel` AST audited) | `wave42/p2` (`benchmarks/official_dmc_closed_loop/`) |
