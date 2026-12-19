@@ -16,7 +16,9 @@ from typing import List, Optional, Tuple
 import numpy as np
 from scipy.optimize import linear_sum_assignment
 
-_WAVE40_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+_WAVE40_DIR = os.path.abspath(
+    os.path.join(os.path.dirname(__file__), "..", "..", "wave40-modular-occam-v3")
+)
 if _WAVE40_DIR not in sys.path:
     sys.path.insert(0, _WAVE40_DIR)
 

@@ -1,0 +1,99 @@
+{
+  "wall_seconds": 176.52,
+  "audit": {
+    "gt_violations": 0,
+    "l1_imports": [
+      "dataclasses",
+      "fractions",
+      "math"
+    ]
+  },
+  "exp1_differentiation": {
+    "INDUCTION_ON": {
+      "mean_real_niches_out_of_3": 3.0,
+      "full_3_of_3_rate": 1.0,
+      "decoy_acceptance_rate": 0.0,
+      "mean_real_mse": 0.014249810305672447,
+      "mse_fast": 0.0036782400825110355,
+      "mse_mid": 0.036350554364034234,
+      "mse_slow": 0.0027206364704720747,
+      "mean_used_bits": 102.66666666666667
+    },
+    "SYMMETRIC_OFF": {
+      "mean_real_niches_out_of_3": 1.0,
+      "full_3_of_3_rate": 0.0,
+      "decoy_acceptance_rate": 0.0,
+      "mean_real_mse": 0.2494977298259091,
+      "mse_fast": 0.0036782400825110372,
+      "mse_mid": 0.44129909308865534,
+      "mse_slow": 0.3035158563065608,
+      "mean_used_bits": 28.0
+    },
+    "NO_RIPR_ABLATION": {
+      "mean_real_niches_out_of_3": 3.0,
+      "full_3_of_3_rate": 1.0,
+      "decoy_acceptance_rate": 0.8333333333333334,
+      "mean_real_mse": 0.014249810305672447,
+      "mse_fast": 0.0036782400825110355,
+      "mse_mid": 0.036350554364034234,
+      "mse_slow": 0.0027206364704720747,
+      "mean_used_bits": 322.6666666666667
+    },
+    "wilcoxon_p_induction_vs_symmetric": 0.00048828125
+  },
+  "exp2_dmc_cheetah_6dof": {
+    "INDUCTION_ON_PERSISTENT": {
+      "mean_certified_groups_out_of_6": 4.0,
+      "total_decoy_leaks": 0,
+      "cofund_rate": 0.0,
+      "mean_ep0_return": 2.0987403744504802,
+      "mean_ep1_to_4_return": 1.6373720835620953,
+      "mean_final_ep_return": 1.7342810744872026,
+      "mean_final_bits": 439.3333333333333,
+      "mean_total_reuses": 25.833333333333332,
+      "per_episode_mean_return": [
+        2.0987403744504802,
+        0.6139138771571829,
+        1.3924196605218366,
+        2.8088737220821596,
+        1.7342810744872026
+      ]
+    },
+    "SYMMETRIC_JOINT_PROBE": {
+      "mean_certified_groups_out_of_6": 2.1666666666666665,
+      "total_decoy_leaks": 0,
+      "cofund_rate": 0.0,
+      "mean_ep0_return": 6.9262183003146625,
+      "mean_ep1_to_4_return": 0.42625006873104015,
+      "mean_final_ep_return": 0.1396269220621317,
+      "mean_final_bits": 0.0,
+      "mean_total_reuses": 0.0,
+      "per_episode_mean_return": [
+        6.9262183003146625,
+        0.7758053140440876,
+        0.6975031943679055,
+        0.09206484445003564,
+        0.1396269220621317
+      ]
+    },
+    "RANDOM": {
+      "mean_certified_groups_out_of_6": 0.0,
+      "total_decoy_leaks": 0,
+      "cofund_rate": 0.0,
+      "mean_ep0_return": 1.2382328089012822,
+      "mean_ep1_to_4_return": 0.5036433978215088,
+      "mean_final_ep_return": 0.2792525176275839,
+      "mean_final_bits": 0.0,
+      "mean_total_reuses": 0.0,
+      "per_episode_mean_return": [
+        1.2382328089012822,
+        0.6283170240886561,
+        0.48898803128993334,
+        0.6180160182798621,
+        0.2792525176275839
+      ]
+    },
+    "wilcoxon_p_induction_vs_symmetric": 0.21875,
+    "wilcoxon_p_induction_vs_random": 0.3125
+  }
+}

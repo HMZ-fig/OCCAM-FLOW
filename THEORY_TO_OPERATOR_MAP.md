@@ -1,16 +1,16 @@
 # OCCAM-FLOW Theory-to-Operator Provenance Map
 
-> **Auto-generated & AST-verified** by [`operator_registry.py`](operator_registry.py) (`python -I -B operator_registry.py --check`, `30` operators · `38` AST-verified symbols · Layer 1 imports `['dataclasses', 'fractions', 'math']`).
+> **Auto-generated & AST-verified** by [`operator_registry.py`](operator_registry.py) (`python -I -B operator_registry.py --check`, `35` operators · `43` AST-verified symbols · Layer 1 imports `['dataclasses', 'fractions', 'math']`).
 
-This map explicitly separates **exact axiom/theorem operators** from **theory-motivated adaptive probes** and **emergent/engineering organ backends**, so every code primitive in `OCCAM-FLOW` traces unambiguously to its mathematical origin (with zero conflation between formal theorems and heuristic implementations).
+This map explicitly separates **exact axiom/theorem operators** from **theory-motivated adaptive probes & developmental induction fields** and **emergent/engineering organ backends**, so every code primitive in `OCCAM-FLOW` traces unambiguously to its mathematical origin.
 
 - **Author:** `XiaontOVO`
-- **AI-Assistance Provenance:** `GPT-6.3 (via Codex)` assisted in companion formal theoretical derivations (`META_THEORY.md`, `GROWTH_BY_CONTINUATION.md`, `CERTIFIED_EMPOWERMENT.md`, `RESERVING_CAPACITY.md`, `SHARED_MEMORY.md`, `PAID.md`, `RETIRED.md`, `LOCAL_PRICE.md`, `QUIET_GRID.md`, `AVERTED.md`, `FIRST_LOSS.md`, `BURST.md`, `ORDERED.md`, `REVISION.md`, `PERMISSION.md`, `CARRIAGE.md`, `DEFERRAL.md`); `Gemini 4 Neon (via Antigravity)` assisted in architectural synthesis, Layer 1–3 implementation, cold-verified benchmarks, and manuscript preparation.
+- **AI-Assistance Provenance:** `GPT-6.3 (via Codex)` assisted in companion formal theoretical derivations (`research/Meta/META_THEORY.md`, `research/jepa/theory/*.md` — 61 theory documents & 264 finite verification checks); `Gemini 4 Neon (via Antigravity)` assisted in architectural synthesis, Layer 1–3 implementation, cold-verified benchmarks, and manuscript preparation.
 - **Machine-Readable Catalog:** [`operator_registry.json`](operator_registry.json)
 
 ---
 
-## 1. Layer 1 — Permanently Frozen Axiom Core (`occam_v3/axiom_core.py`, `[Axiom-Exact]`)
+## 1. Layer 1 — Permanently Frozen Axiom Core (`occam_flow/layer1_axiom/axiom_core.py`, `[Axiom-Exact]`)
 
 Pure Python stdlib ONLY (`['dataclasses', 'fractions', 'math']`). `mutable_online = false`. Never edited by online learning or Meta-optimization.
 
@@ -26,7 +26,7 @@ Pure Python stdlib ONLY (`['dataclasses', 'fractions', 'math']`). `mutable_onlin
 
 ## 2. Layer 2A — Write-Locked Statistical & Combinatorial Firewall (`[Theorem-Exact]`)
 
-Structurally immutable to Layer 3 & Meta (`mutable_online = false`, enforced by `assert_redlines_intact` and AST audit; `g3/F1` proves relaxing it causes `97.6%` self-deception).
+Structurally immutable to Layer 3 & Meta (`mutable_online = false`, enforced by `assert_redlines_intact` and AST audit).
 
 | Operator / Class | Status | Exact Mathematical Law / Guarantee | Primary Theory Source |
 | :--- | :---: | :--- | :--- |
@@ -42,21 +42,25 @@ Structurally immutable to Layer 3 & Meta (`mutable_online = false`, enforced by 
 | `FixedShareOrganRouter` | `[Theorem-Exact]` | Positive-integer finite-share mixture ($D=J(N-1)$, `22`b for $J=3,N=748$), deterministic switching regret $\le \log_2 J + s\log_2 D + (n-1-s)\log_2\frac{D}{D-J}$ | `ORDERED.md` (`ccd7a972`) · `wave43` |
 | `IntervalAbstentionGuard` & `ThreeTermTransferLossAuditor` | `[Theorem-Exact]` | Minimal retraction $E=(O^+\cap\downarrow N)\uplus(O^-\cap\uparrow P)$, unseen free-interval abstention $[f_-(z), f_+(z)]$, exact 3-term loss $(D-D_L)+(D_L-D_{L,O})+(D_{L,O}-\Delta)$, Myhill–Nerode live bits | `REVISION.md` (`639d9885`) · `wave43` |
 | `MemoryValueRegretGate` | `[Theorem-Exact]` | Exact non-regression memory value $V(h,b)-V(h)$ on intersected $A_h$, exact $\mathbb{Q}$-saddle minimax regret separating missing past memory from within-past future conflict (`3.36 -> 0.80`), & probe TV lower bound $L_{\rm probe} \ge \frac{ab}{a+b}(1-\operatorname{TV}(P,Q))$ | `CARRIAGE.md` (`74b27a69`) · `wave44` |
-| `TwoDeadlineDeferralGate` | `[Theorem-Exact]` | Exact two-deadline contingent deferral deficit $\rho = \min_a \max_z \min_b \max_{w:Z(a,w)=z} D_w(a,b)$, deadline obstruction $E_w(a)+\max_b L_w(a,b) < B_w$, & raw-pair vs ratio-collapse `(00,11)` diagnostic | `DEFERRAL.md` (`160f12cc..2ad6572b`) · `wave44` |
+| `TwoDeadlineDeferralGate` | `[Theorem-Exact]` | Exact two-deadline contingent deferral deficit $\rho = \min_a \max_z \min_b \max_{w:Z(a,w)=z} D_w(a,b)$, deadline obstruction $E_w(a)+\max_b L_w(a,b) < B_w$, & raw-pair vs ratio-collapse `(00,11)` diagnostic | `DEFERRAL.md` (`160f12cc..8abf5c3b`) · `wave44` |
 | `ExpiredCalibrationTicket` | `[Theorem-Exact]` | Premise-preserving 1-use non-renewable post-refutation calibration ticket: permits retired scalar once iff duration ratio $(1+i)(1+v)=(1+j)(1+u)$ agrees with fresh reading, then unconditionally expires | `DEFERRAL.md` (`8c985751`) · `wave44` |
 
 ---
 
-## 3. Layer 2B — Theory-Motivated Self-Adaptive Probes (`[Adaptive Realization]`)
+## 3. Layer 2B — Self-Adaptive Probes & Developmental Induction Fields (`[Adaptive Realization]`)
 
-Safe online calibration surfaces tuned by experiments (`mutable_online = true`). They **propose** candidates or set demand weights, and **NEVER** weaken Layer 2A red-lines.
+Safe online calibration & pure information-theoretic morphogen induction surfaces (`mutable_online = true`). They break symmetry and propose candidates, and **NEVER** weaken Layer 2A red-lines.
 
 | Operator / Class | Status | Role & Theoretical Motivation | Primary Sources |
 | :--- | :---: | :--- | :--- |
-| `PrimalDualAccuracyPressure` | `[Adaptive Realization]` | Dual multiplier $w_i^{(t+1)}=\mathrm{clip}(w_i^{(t)}+\eta_w\cdot\mathrm{deadband}(e_t-\epsilon_{\rm target},\delta_{\rm hyst}), w_{\min}, w_{\max})$ operationalizing external pressure (`CERTIFIED_EMPOWERMENT.md`) & price sweep (`SHARED_MEMORY.md`); strictly requires multi-step $d_H(Y)$ (per `PERMISSION.md` `52030` myopic-rescue harm proof) | `CERTIFIED_EMPOWERMENT.md`, `SHARED_MEMORY.md`, `PERMISSION.md` · `wave43` |
-| `AutoMacroStepCalibrator` & `LocalSNRNormalizer` | `[Adaptive Realization]` | Cures 1-step full-frame MSE dilution (`wave35` `dmc_cartpole` `bits=0` wall) via multi-step horizon $k$ and local-variance SNR normalization | `wave40` · `wave42/p2` |
-| `OnlineMADPremiseGate` | `[Adaptive Realization]` | Adaptive median-absolute-deviation calibration curing fixed-threshold jitter collapse (`h1/F3`) while preserving obstruction premise gating (`COMPOSE.md`) | `COMPOSE.md` · `h1`/`wave40` |
-| `PolarMomentumGuard` | `[Adaptive Realization]` | $O(2)$ unsigned-cosine + signed Page-CUSUM 180° flip detector + 1-tick null-hold momentum check (`h2`) | `SWEPT` · `h2`/`wave40` |
+| `PrimalDualAccuracyPressure` | `[Adaptive Realization]` | Dual multiplier $w_i^{(t+1)}=\mathrm{clip}(w_i^{(t)}+\eta_w\cdot\mathrm{deadband}(e_t-\epsilon_{\rm target},\delta_{\rm hyst}), w_{\min}, w_{\max})$ operationalizing external pressure & price sweep; strictly requires multi-step $d_H(Y)$ | `CERTIFIED_EMPOWERMENT.md`, `SHARED_MEMORY.md`, `PERMISSION.md` · `wave43` |
+| `HorizonDemandSpectrum` | `[Adaptive Realization]` | Morphogen Field 1: dyadic multi-horizon primal-dual demand spectrum $H \in \{1,4,16,64\}$ breaking single-horizon symmetry to induce fast reflex, mid dynamics, and slow memory niches (`3/3` niches, `17.5x` lower MSE) | `GROWTH_BY_CONTINUATION.md`, `SHARED_MEMORY.md`, `CARRIAGE.md` · `w44c` |
+| `DampingSpectrumPool` | `[Adaptive Realization]` | Morphogen Field 2: unified geometric damping spectrum $b_{\rm fast} \ll b_{\rm mid} \ll b_{\rm slow}$ eliminating hardcoded State/Parameter walls via Layer 1 `LedgerJ` 3-zone routing | `SHARED_MEMORY.md` (`3e6be94`) · `w44c` |
+| `ResidualNicheExcluder` | `[Adaptive Realization]` | Morphogen Field 3: orthogonal residual $D_{\rm res} = Y - \hat{Y}_{\rm frozen}$ targeting + Layer 2A `solve_ripr` decoy immunity (`0.0%` vs `83.3%` without RIPr) + $\Delta R^2_{\rm orth}$ niche exclusion | `GROWTH_BY_CONTINUATION.md`, `CERTIFIED_EMPOWERMENT.md` · `w44c` |
+| `ActionGroupSwitchbackInducer` | `[Adaptive Realization]` | Morphogen Field 4: isolated action-group antipodal switchback empowerment + Layer 1 `CoFundEscrow` macro-organ bundling (`4.00/6` vs `2.17/6` certified 6-DoF `cheetah/run` actuators, `0` decoy leaks) | `CERTIFIED_EMPOWERMENT.md`, `GROWTH_BY_CONTINUATION.md` · `w44c` |
+| `AutoMacroStepCalibrator` & `LocalSNRNormalizer` | `[Adaptive Realization]` | Cures 1-step full-frame MSE dilution (`dmc_cartpole` `bits=0` wall) via multi-step horizon $k$ and local-variance SNR normalization | `wave40` · `wave42/p2` |
+| `OnlineMADPremiseGate` | `[Adaptive Realization]` | Adaptive median-absolute-deviation calibration curing fixed-threshold jitter collapse while preserving obstruction premise gating (`COMPOSE.md`) | `COMPOSE.md` · `h1`/`wave40` |
+| `PolarMomentumGuard` | `[Adaptive Realization]` | $O(2)$ unsigned-cosine + signed Page-CUSUM 180° flip detector + 1-tick null-hold momentum check (`h2`) | `POLARITY.md` · `h2`/`wave40` |
 | `PowerOptimalFlagSelector` | `[Adaptive Realization]` | Finite-cohort exact power optimization over candidate flags (beats naive max-separation; preserves stratified context) | `AVERTED.md` · `wave40` |
 
 ---
@@ -67,9 +71,10 @@ Grown strictly from 0 neurons / 0 payload bits inside Layers 1–2; all implemen
 
 | Operator / Class | Status | Empirical Role & Scope | Source Module |
 | :--- | :---: | :--- | :--- |
-| `Int4QuantizedDynamics` & `EmergentWorldOrgan` | `[Emergent Backend]` | Contrast-split sensory topology from scalar root $W^{(0)}$, frozen `8b` reflexes, on-demand `int4` dynamics + preserved $D_{\rm res}$ | `wave40` (`occam_v3/emergent_organs.py`) |
-| `OrganCapsule` (Tier 0 `8b` / Tier 1 RLS->`int4` / Tier 2 local-BP->`int4` freeze) | `[Emergent Backend]` | 5-layer portable organ contour (port signature, thin gauge, exact bit bill, attached R-guard, frozen int4 weights + residual hook) | `wave41` (`organ_sdk/organ_spec.py`) |
-| `OrganBank` & `OrganRuntime` | `[Emergent Backend]` | Bind-before-grow cross-scene transfer bank with thin gauge fitting, zero-forgetting $D_{\rm res}$ patch, and `R`-refuted peel-back | `wave41` (`organ_sdk/organ_bank.py`) |
+| `Int4QuantizedDynamics` & `EmergentWorldOrgan` | `[Emergent Backend]` | Contrast-split sensory topology from scalar root $W^{(0)}$, frozen `8b` reflexes, on-demand `int4` dynamics + preserved $D_{\rm res}$ | `wave40` (`occam_flow/layer3_organs/emergent_organs.py`) |
+| `OrganCapsule` (Tier 0 `8b` / Tier 1 RLS->`int4` / Tier 2 local-BP->`int4` freeze) | `[Emergent Backend]` | 5-layer portable organ contour (port signature, thin gauge, exact bit bill, attached R-guard, frozen int4 weights + residual hook) | `wave41` (`occam_flow/layer3_organs/organ_sdk/organ_spec.py`) |
+| `OrganBank` & `OrganRuntime` | `[Emergent Backend]` | Bind-before-grow cross-scene transfer bank with thin gauge fitting, zero-forgetting $D_{\rm res}$ patch, and `R`-refuted peel-back | `wave41` (`occam_flow/layer3_organs/organ_sdk/organ_bank.py`) |
+| `PersistentOrganCurriculumBank` | `[Emergent Backend]` | Cross-episode persistent frozen organ bank strictly billed inside Layer 1 `FlatBitPool` (eliminates per-episode amnesia with `0.0` core drift; `3.84x` `cheetah/run` Ep 1..4 return over amnesia baseline) | `w44c` (`occam_flow/layer2b_induction/developmental_induction.py`) |
 | `MultiScaleGrowingNeuralOrgan` | `[Emergent Backend]` | Dynamic depth+width PyTorch residual block growth from `0` neurons up to `B_core` under primal-dual accuracy pressure | `wave43` (`benchmarks/primal_dual_scaling/primal_dual_scaler.py`) |
 | `OccamUnifiedPushTAgent` (`441` lines) | `[Emergent Backend]` | Compact readable unified engine for unmodified official `gym_pusht/PushT-v0` A/B proof (zero-GT AST audited) | `wave42/p1` (`benchmarks/official_gym_pusht/`) |
-| `OccamDMCAgent` & `OccamVisualFirewall` (`445` lines) | `[Emergent Backend]` | Compact readable unified engine for unmodified official `dm_control` MuJoCo closed-loop A/B proof (zero-`qpos/qvel` AST audited) | `wave42/p2` (`benchmarks/official_dmc_closed_loop/`) |
+| `OccamDMCAgent` & `OccamVisualFirewall` (`445` lines) | `[Emergent Backend]` | Compact readable unified engine for unmodified official `dm_control` MuJoCo closed-loop A/B proof (zero-`qpos/qvel` AST audited) | `wave42/p2` (`benchmarks/official_dmc_mujoco/`) |

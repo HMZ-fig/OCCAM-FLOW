@@ -12,11 +12,12 @@
     "layer_counts": {
       "L1_Axiom": 5,
       "L2A_Theorem": 14,
-      "L2B_Adaptive": 5,
-      "L3_Emergent": 6
+      "L2B_Adaptive": 9,
+      "L3_Emergent": 7
     },
-    "operators_total": 30,
-    "symbols_verified": 38
+    "operators_total": 35,
+    "symbols_verified": 43,
+    "theory_links_verified": 0
   },
   "author": "XiaontOVO",
   "operators": [
@@ -25,12 +26,15 @@
       "extra_symbols": [],
       "law_or_role": "Single untyped finite bit pool (`used_bits <= B_core`) + synchronous reversible outlet (`evict_bits <= D_out`, zero deferred deletion)",
       "layer": "L1_Axiom",
-      "local_path": "wave40-modular-occam-v3/occam_v3/axiom_core.py",
+      "main_path": "occam_flow/layer1_axiom/axiom_core.py",
       "mutable_online": false,
       "op_id": "L1.flat_bit_pool",
       "oss_path": "occam_v3/axiom_core.py",
       "status": "[Axiom-Exact]",
       "symbol": "FlatBitPool",
+      "theory_files": [
+        "research/jepa/theory/RESERVING_CAPACITY.md"
+      ],
       "theory_source": "Axiom II · `RESERVING_CAPACITY.md` (`1d8e4af`) · `t10`"
     },
     {
@@ -38,12 +42,15 @@
       "extra_symbols": [],
       "law_or_role": "$J(C;D) = c H(C) + \\sum_i w_i H(Y_i \\mid C) + a H(C\\mid D) + b H(D\\mid C)$ $\\Rightarrow$ Growth $u > c+a$, Hysteresis $c-b \\le u \\le c+a$, Apoptosis $u < c-b$, with hierarchical damping $0 < b_{\\rm act} \\ll b_{\\rm topo} < \\infty$",
       "layer": "L1_Axiom",
-      "local_path": "wave40-modular-occam-v3/occam_v3/axiom_core.py",
+      "main_path": "occam_flow/layer1_axiom/axiom_core.py",
       "mutable_online": false,
       "op_id": "L1.ledger_j",
       "oss_path": "occam_v3/axiom_core.py",
       "status": "[Axiom-Exact]",
       "symbol": "LedgerJ",
+      "theory_files": [
+        "research/jepa/theory/SHARED_MEMORY.md"
+      ],
       "theory_source": "Axiom III · `SHARED_MEMORY.md` (`3e6be94`) · `e1`/`e2`/`g3`"
     },
     {
@@ -51,12 +58,15 @@
       "extra_symbols": [],
       "law_or_role": "$k$-bundle co-growth & Lindahl multi-flow escrow where single-node growth loses while full shared $k$-chain strictly profits",
       "layer": "L1_Axiom",
-      "local_path": "wave40-modular-occam-v3/occam_v3/axiom_core.py",
+      "main_path": "occam_flow/layer1_axiom/axiom_core.py",
       "mutable_online": false,
       "op_id": "L1.cofund_escrow",
       "oss_path": "occam_v3/axiom_core.py",
       "status": "[Axiom-Exact]",
       "symbol": "CoFundEscrow",
+      "theory_files": [
+        "research/jepa/theory/GROWTH_BY_CONTINUATION.md"
+      ],
       "theory_source": "Axiom III · `GROWTH_BY_CONTINUATION.md` (`172a96e`) · `t7`/`h3`"
     },
     {
@@ -64,12 +74,15 @@
       "extra_symbols": [],
       "law_or_role": "Four conservation-preserving pool mutations + priced retirement handover ($C_{\\rm join} = 1/2$) & direct-to-root DPI endpoint guard",
       "layer": "L1_Axiom",
-      "local_path": "wave40-modular-occam-v3/occam_v3/axiom_core.py",
+      "main_path": "occam_flow/layer1_axiom/axiom_core.py",
       "mutable_online": false,
       "op_id": "L1.atomic_edits",
       "oss_path": "occam_v3/axiom_core.py",
       "status": "[Axiom-Exact]",
       "symbol": "AtomicEdits",
+      "theory_files": [
+        "research/jepa/theory/RETIRED.md"
+      ],
       "theory_source": "Axioms I–III · `RETIRED.md` · `v1`/`f2`/`g3`"
     },
     {
@@ -77,12 +90,15 @@
       "extra_symbols": [],
       "law_or_role": "Exact symmetric signed `int4` parameter + exponent + header bit billing (zero float32 bit smuggling)",
       "layer": "L1_Axiom",
-      "local_path": "wave40-modular-occam-v3/occam_v3/axiom_core.py",
+      "main_path": "occam_flow/layer1_axiom/axiom_core.py",
       "mutable_online": false,
       "op_id": "L1.int4_packed_bits",
       "oss_path": "occam_v3/axiom_core.py",
       "status": "[Axiom-Exact]",
       "symbol": "int4_packed_bits",
+      "theory_files": [
+        "research/Meta/META_THEORY.md"
+      ],
       "theory_source": "Axiom II · `f4`/`wave40`"
     },
     {
@@ -90,12 +106,15 @@
       "extra_symbols": [],
       "law_or_role": "Waterfill–Newton convex-hull Reverse Information Projection ($\\mathcal{C}_{\\rm cert}$ duality, gap $< 10^{-9}$b; exact $B_\\lambda = 0$ on Noisy-TV & switching-mirror mixtures)",
       "layer": "L2A_Theorem",
-      "local_path": "wave40-modular-occam-v3/occam_v3/referee_probe.py",
+      "main_path": "occam_flow/layer2a_firewall/referee_probe.py",
       "mutable_online": false,
       "op_id": "L2A.solve_ripr",
       "oss_path": "occam_v3/referee_probe.py",
       "status": "[Theorem-Exact]",
       "symbol": "solve_ripr",
+      "theory_files": [
+        "research/jepa/theory/CERTIFIED_EMPOWERMENT.md"
+      ],
       "theory_source": "`CERTIFIED_EMPOWERMENT.md` (`9c016ac`) · `t8`"
     },
     {
@@ -103,12 +122,15 @@
       "extra_symbols": [],
       "law_or_role": "Exact-integer (`UNIT = 2^64`) Ville-safe active incumbent refutation ($0$ float64 ULP drift, $O(\\log k)$ shift eviction)",
       "layer": "L2A_Theorem",
-      "local_path": "wave40-modular-occam-v3/occam_v3/referee_probe.py",
+      "main_path": "occam_flow/layer2a_firewall/referee_probe.py",
       "mutable_online": false,
       "op_id": "L2A.restart_supermartingale",
       "oss_path": "occam_v3/referee_probe.py",
       "status": "[Theorem-Exact]",
       "symbol": "RestartSupermartingaleR",
+      "theory_files": [
+        "research/Meta/META_THEORY.md"
+      ],
       "theory_source": "`META_THEORY.md` · `m5`/`t3`/`v06`"
     },
     {
@@ -116,12 +138,15 @@
       "extra_symbols": [],
       "law_or_role": "Outward-rounded integer $2^{1/4096}$ (12 `isqrt` steps) + dyadic switchback blocks $L \\in \\{1,2,4,8,16\\}$ with Kraft $\\delta_k$ & accountable $\\max(Y^{\\rm steady}, Y^{\\rm full})$",
       "layer": "L2A_Theorem",
-      "local_path": "wave40-modular-occam-v3/occam_v3/referee_probe.py",
+      "main_path": "occam_flow/layer2a_firewall/referee_probe.py",
       "mutable_online": false,
       "op_id": "L2A.dyadic_paid_referee",
       "oss_path": "occam_v3/referee_probe.py",
       "status": "[Theorem-Exact]",
       "symbol": "DyadicSwitchbackPaidReferee",
+      "theory_files": [
+        "research/jepa/theory/PAID.md"
+      ],
       "theory_source": "`PAID.md` · `v2`/`h3`"
     },
     {
@@ -129,12 +154,16 @@
       "extra_symbols": [],
       "law_or_role": "`31–32` B simultaneous 8-price width envelope retaining held-out bounds across shifting carriers",
       "layer": "L2A_Theorem",
-      "local_path": "wave40-modular-occam-v3/occam_v3/referee_probe.py",
+      "main_path": "occam_flow/layer2a_firewall/referee_probe.py",
       "mutable_online": false,
       "op_id": "L2A.eight_price_width",
       "oss_path": "occam_v3/referee_probe.py",
       "status": "[Theorem-Exact]",
       "symbol": "EightPriceWidthTracker",
+      "theory_files": [
+        "research/jepa/results/pb_gcfa/online/LOCAL_PRICE.md",
+        "research/jepa/theory/CONTINUATION_PRICE.md"
+      ],
       "theory_source": "`LOCAL_PRICE.md` · `wave40`"
     },
     {
@@ -142,12 +171,15 @@
       "extra_symbols": [],
       "law_or_role": "Separates memory-edit savings from policy-evaluation accuracy (rejects policy-accurate negative-savings edits)",
       "layer": "L2A_Theorem",
-      "local_path": "wave40-modular-occam-v3/occam_v3/referee_probe.py",
+      "main_path": "occam_flow/layer2a_firewall/referee_probe.py",
       "mutable_online": false,
       "op_id": "L2A.memory_edit_vs_policy",
       "oss_path": "occam_v3/referee_probe.py",
       "status": "[Theorem-Exact]",
       "symbol": "MemoryEditVsPolicyEvaluator",
+      "theory_files": [
+        "research/jepa/theory/QUIET_GRID.md"
+      ],
       "theory_source": "`QUIET_GRID.md` · `wave40`"
     },
     {
@@ -155,12 +187,15 @@
       "extra_symbols": [],
       "law_or_role": "Non-i.i.d. exposure cap ($p_{\\rm ref}=7/32, k=3, N_{\\rm cap}=24$) bounding false declaration $\\le 49/1024$ (`4.54%`) with hard cap $\\le 72$",
       "layer": "L2A_Theorem",
-      "local_path": "wave40-modular-occam-v3/occam_v3/referee_probe.py",
+      "main_path": "occam_flow/layer2a_firewall/referee_probe.py",
       "mutable_online": false,
       "op_id": "L2A.early_handback_cap",
       "oss_path": "occam_v3/referee_probe.py",
       "status": "[Theorem-Exact]",
       "symbol": "EarlyHandbackExposureCap",
+      "theory_files": [
+        "research/jepa/theory/FIRST_LOSS.md"
+      ],
       "theory_source": "`FIRST_LOSS.md` · `wave40`"
     },
     {
@@ -168,12 +203,15 @@
       "extra_symbols": [],
       "law_or_role": "Zero-future-sample worst comparison loss $\\max_Y[D(X,Y)-D_T(X,Y)] = \\max_U \\#\\{i : X_i \\in B_T(U)\\}$ & single-sided $\\sup_Y[D(X,Y)-D(L,Y)]=D(X,L)$",
       "layer": "L2A_Theorem",
-      "local_path": "wave41-occam-v31-organ-sdk/organ_sdk/burst_gates.py",
+      "main_path": "occam_flow/layer2a_firewall/burst_gates.py",
       "mutable_online": false,
       "op_id": "L2A.two_sided_compression_loss",
       "oss_path": "organ_sdk/burst_gates.py",
       "status": "[Theorem-Exact]",
       "symbol": "TwoSidedCompressionLossGate",
+      "theory_files": [
+        "research/jepa/theory/BURST.md"
+      ],
       "theory_source": "`BURST.md` (`f546c757`) · `wave41`"
     },
     {
@@ -181,12 +219,15 @@
       "extra_symbols": [],
       "law_or_role": "Zero-prior continuation state retention iff $\\exists k\\in J, 1\\le k-i\\le r, a_i+(k-i)<b_k$; exact $N(n)=n+1+\\lfloor n^2/4\\rfloor$ ($N(126)=4,096=12$b)",
       "layer": "L2A_Theorem",
-      "local_path": "wave41-occam-v31-organ-sdk/organ_sdk/burst_gates.py",
+      "main_path": "occam_flow/layer2a_firewall/burst_gates.py",
       "mutable_online": false,
       "op_id": "L2A.continuation_age_gate",
       "oss_path": "organ_sdk/burst_gates.py",
       "status": "[Theorem-Exact]",
       "symbol": "ContinuationAgeGate",
+      "theory_files": [
+        "research/jepa/theory/BURST.md"
+      ],
       "theory_source": "`BURST.md` (`f546c757`) · `wave41`"
     },
     {
@@ -194,12 +235,15 @@
       "extra_symbols": [],
       "law_or_role": "Strict dyadic occupancy-bin refinement ($B \\in \\{1,2,4,8,16,32,64\\}$) ensuring monotone evidence vs non-dyadic boundary regression (`5->6`)",
       "layer": "L2A_Theorem",
-      "local_path": "wave41-occam-v31-organ-sdk/organ_sdk/burst_gates.py",
+      "main_path": "occam_flow/layer2a_firewall/burst_gates.py",
       "mutable_online": false,
       "op_id": "L2A.dyadic_phase_refiner",
       "oss_path": "organ_sdk/burst_gates.py",
       "status": "[Theorem-Exact]",
       "symbol": "DyadicPhaseRefiner",
+      "theory_files": [
+        "research/jepa/theory/BURST.md"
+      ],
       "theory_source": "`BURST.md` (`f546c757`) · `wave41`"
     },
     {
@@ -207,12 +251,15 @@
       "extra_symbols": [],
       "law_or_role": "Positive-integer finite-share mixture ($D=J(N-1)$, `22`b for $J=3,N=748$), deterministic switching regret $\\le \\log_2 J + s\\log_2 D + (n-1-s)\\log_2\\frac{D}{D-J}$",
       "layer": "L2A_Theorem",
-      "local_path": "wave43-primal-dual-scaling/primal_dual_scaler.py",
+      "main_path": "benchmarks/primal_dual_scaling/primal_dual_scaler.py",
       "mutable_online": false,
       "op_id": "L2A.fixed_share_router",
       "oss_path": "benchmarks/primal_dual_scaling/primal_dual_scaler.py",
       "status": "[Theorem-Exact]",
       "symbol": "FixedShareOrganRouter",
+      "theory_files": [
+        "research/jepa/theory/ORDERED.md"
+      ],
       "theory_source": "`ORDERED.md` (`ccd7a972`) · `wave43`"
     },
     {
@@ -222,12 +269,15 @@
       ],
       "law_or_role": "Minimal retraction $E=(O^+\\cap\\downarrow N)\\uplus(O^-\\cap\\uparrow P)$, unseen free-interval abstention $[f_-(z), f_+(z)]$, exact 3-term loss $(D-D_L)+(D_L-D_{L,O})+(D_{L,O}-\\Delta)$, Myhill–Nerode live bits",
       "layer": "L2A_Theorem",
-      "local_path": "wave43-primal-dual-scaling/primal_dual_scaler.py",
+      "main_path": "benchmarks/primal_dual_scaling/primal_dual_scaler.py",
       "mutable_online": false,
       "op_id": "L2A.interval_abstention_guard",
       "oss_path": "benchmarks/primal_dual_scaling/primal_dual_scaler.py",
       "status": "[Theorem-Exact]",
       "symbol": "IntervalAbstentionGuard",
+      "theory_files": [
+        "research/jepa/theory/REVISION.md"
+      ],
       "theory_source": "`REVISION.md` (`639d9885`) · `wave43`"
     },
     {
@@ -235,12 +285,15 @@
       "extra_symbols": [],
       "law_or_role": "Exact non-regression memory value $V(h,b)-V(h)$ on intersected $A_h$, exact $\\mathbb{Q}$-saddle minimax regret separating missing past memory from within-past future conflict (`3.36 -> 0.80`), & probe TV lower bound $L_{\\rm probe} \\ge \\frac{ab}{a+b}(1-\\operatorname{TV}(P,Q))$",
       "layer": "L2A_Theorem",
-      "local_path": "wave44-true-latent-world-model/carriage_deferral_gates.py",
+      "main_path": "occam_flow/layer2a_firewall/carriage_deferral.py",
       "mutable_online": false,
       "op_id": "L2A.memory_value_regret",
       "oss_path": "occam_v3/carriage_deferral_gates.py",
       "status": "[Theorem-Exact]",
       "symbol": "MemoryValueRegretGate",
+      "theory_files": [
+        "research/jepa/theory/CARRIAGE.md"
+      ],
       "theory_source": "`CARRIAGE.md` (`74b27a69`) · `wave44`"
     },
     {
@@ -248,66 +301,146 @@
       "extra_symbols": [],
       "law_or_role": "Exact two-deadline contingent deferral deficit $\\rho = \\min_a \\max_z \\min_b \\max_{w:Z(a,w)=z} D_w(a,b)$, deadline obstruction $E_w(a)+\\max_b L_w(a,b) < B_w$, & raw-pair vs ratio-collapse `(00,11)` diagnostic",
       "layer": "L2A_Theorem",
-      "local_path": "wave44-true-latent-world-model/carriage_deferral_gates.py",
+      "main_path": "occam_flow/layer2a_firewall/carriage_deferral.py",
       "mutable_online": false,
       "op_id": "L2A.two_deadline_deferral",
       "oss_path": "occam_v3/carriage_deferral_gates.py",
       "status": "[Theorem-Exact]",
       "symbol": "TwoDeadlineDeferralGate",
-      "theory_source": "`DEFERRAL.md` (`160f12cc..2ad6572b`) · `wave44`"
+      "theory_files": [
+        "research/jepa/theory/DEFERRAL.md"
+      ],
+      "theory_source": "`DEFERRAL.md` (`160f12cc..8abf5c3b`) · `wave44`"
     },
     {
       "display_name": "`ExpiredCalibrationTicket`",
       "extra_symbols": [],
       "law_or_role": "Premise-preserving 1-use non-renewable post-refutation calibration ticket: permits retired scalar once iff duration ratio $(1+i)(1+v)=(1+j)(1+u)$ agrees with fresh reading, then unconditionally expires",
       "layer": "L2A_Theorem",
-      "local_path": "wave44-true-latent-world-model/carriage_deferral_gates.py",
+      "main_path": "occam_flow/layer2a_firewall/carriage_deferral.py",
       "mutable_online": false,
       "op_id": "L2A.expired_calibration_ticket",
       "oss_path": "occam_v3/carriage_deferral_gates.py",
       "status": "[Theorem-Exact]",
       "symbol": "ExpiredCalibrationTicket",
+      "theory_files": [
+        "research/jepa/theory/DEFERRAL.md"
+      ],
       "theory_source": "`DEFERRAL.md` (`8c985751`) · `wave44`"
     },
     {
       "display_name": "`PrimalDualAccuracyPressure`",
       "extra_symbols": [],
-      "law_or_role": "Dual multiplier $w_i^{(t+1)}=\\mathrm{clip}(w_i^{(t)}+\\eta_w\\cdot\\mathrm{deadband}(e_t-\\epsilon_{\\rm target},\\delta_{\\rm hyst}), w_{\\min}, w_{\\max})$ operationalizing external pressure (`CERTIFIED_EMPOWERMENT.md`) & price sweep (`SHARED_MEMORY.md`); strictly requires multi-step $d_H(Y)$ (per `PERMISSION.md` `52030` myopic-rescue harm proof)",
+      "law_or_role": "Dual multiplier $w_i^{(t+1)}=\\mathrm{clip}(w_i^{(t)}+\\eta_w\\cdot\\mathrm{deadband}(e_t-\\epsilon_{\\rm target},\\delta_{\\rm hyst}), w_{\\min}, w_{\\max})$ operationalizing external pressure & price sweep; strictly requires multi-step $d_H(Y)$",
       "layer": "L2B_Adaptive",
-      "local_path": "wave43-primal-dual-scaling/primal_dual_scaler.py",
+      "main_path": "benchmarks/primal_dual_scaling/primal_dual_scaler.py",
       "mutable_online": true,
       "op_id": "L2B.primal_dual_pressure",
       "oss_path": "benchmarks/primal_dual_scaling/primal_dual_scaler.py",
       "status": "[Adaptive Realization]",
       "symbol": "PrimalDualAccuracyPressure",
+      "theory_files": [
+        "research/jepa/theory/CERTIFIED_EMPOWERMENT.md",
+        "research/jepa/theory/SHARED_MEMORY.md",
+        "research/jepa/theory/PERMISSION.md"
+      ],
       "theory_source": "`CERTIFIED_EMPOWERMENT.md`, `SHARED_MEMORY.md`, `PERMISSION.md` · `wave43`"
+    },
+    {
+      "display_name": "`HorizonDemandSpectrum`",
+      "extra_symbols": [],
+      "law_or_role": "Morphogen Field 1: dyadic multi-horizon primal-dual demand spectrum $H \\in \\{1,4,16,64\\}$ breaking single-horizon symmetry to induce fast reflex, mid dynamics, and slow memory niches (`3/3` niches, `17.5x` lower MSE)",
+      "layer": "L2B_Adaptive",
+      "main_path": "occam_flow/layer2b_induction/developmental_induction.py",
+      "mutable_online": true,
+      "op_id": "L2B.horizon_demand_spectrum",
+      "oss_path": "occam_v3/developmental_induction.py",
+      "status": "[Adaptive Realization]",
+      "symbol": "HorizonDemandSpectrum",
+      "theory_files": [
+        "research/jepa/theory/GROWTH_BY_CONTINUATION.md",
+        "research/jepa/theory/CARRIAGE.md"
+      ],
+      "theory_source": "`GROWTH_BY_CONTINUATION.md`, `SHARED_MEMORY.md`, `CARRIAGE.md` · `w44c`"
+    },
+    {
+      "display_name": "`DampingSpectrumPool`",
+      "extra_symbols": [],
+      "law_or_role": "Morphogen Field 2: unified geometric damping spectrum $b_{\\rm fast} \\ll b_{\\rm mid} \\ll b_{\\rm slow}$ eliminating hardcoded State/Parameter walls via Layer 1 `LedgerJ` 3-zone routing",
+      "layer": "L2B_Adaptive",
+      "main_path": "occam_flow/layer2b_induction/developmental_induction.py",
+      "mutable_online": true,
+      "op_id": "L2B.damping_spectrum_pool",
+      "oss_path": "occam_v3/developmental_induction.py",
+      "status": "[Adaptive Realization]",
+      "symbol": "DampingSpectrumPool",
+      "theory_files": [
+        "research/jepa/theory/SHARED_MEMORY.md"
+      ],
+      "theory_source": "`SHARED_MEMORY.md` (`3e6be94`) · `w44c`"
+    },
+    {
+      "display_name": "`ResidualNicheExcluder`",
+      "extra_symbols": [],
+      "law_or_role": "Morphogen Field 3: orthogonal residual $D_{\\rm res} = Y - \\hat{Y}_{\\rm frozen}$ targeting + Layer 2A `solve_ripr` decoy immunity (`0.0%` vs `83.3%` without RIPr) + $\\Delta R^2_{\\rm orth}$ niche exclusion",
+      "layer": "L2B_Adaptive",
+      "main_path": "occam_flow/layer2b_induction/developmental_induction.py",
+      "mutable_online": true,
+      "op_id": "L2B.residual_niche_excluder",
+      "oss_path": "occam_v3/developmental_induction.py",
+      "status": "[Adaptive Realization]",
+      "symbol": "ResidualNicheExcluder",
+      "theory_files": [
+        "research/jepa/theory/CERTIFIED_EMPOWERMENT.md"
+      ],
+      "theory_source": "`GROWTH_BY_CONTINUATION.md`, `CERTIFIED_EMPOWERMENT.md` · `w44c`"
+    },
+    {
+      "display_name": "`ActionGroupSwitchbackInducer`",
+      "extra_symbols": [],
+      "law_or_role": "Morphogen Field 4: isolated action-group antipodal switchback empowerment + Layer 1 `CoFundEscrow` macro-organ bundling (`4.00/6` vs `2.17/6` certified 6-DoF `cheetah/run` actuators, `0` decoy leaks)",
+      "layer": "L2B_Adaptive",
+      "main_path": "occam_flow/layer2b_induction/developmental_induction.py",
+      "mutable_online": true,
+      "op_id": "L2B.action_group_switchback",
+      "oss_path": "occam_v3/developmental_induction.py",
+      "status": "[Adaptive Realization]",
+      "symbol": "ActionGroupSwitchbackInducer",
+      "theory_files": [
+        "research/jepa/theory/CERTIFIED_EMPOWERMENT.md"
+      ],
+      "theory_source": "`CERTIFIED_EMPOWERMENT.md`, `GROWTH_BY_CONTINUATION.md` · `w44c`"
     },
     {
       "display_name": "`AutoMacroStepCalibrator` & `LocalSNRNormalizer`",
       "extra_symbols": [
         "LocalSNRNormalizer"
       ],
-      "law_or_role": "Cures 1-step full-frame MSE dilution (`wave35` `dmc_cartpole` `bits=0` wall) via multi-step horizon $k$ and local-variance SNR normalization",
+      "law_or_role": "Cures 1-step full-frame MSE dilution (`dmc_cartpole` `bits=0` wall) via multi-step horizon $k$ and local-variance SNR normalization",
       "layer": "L2B_Adaptive",
-      "local_path": "wave40-modular-occam-v3/occam_v3/referee_probe.py",
+      "main_path": "occam_flow/layer2a_firewall/referee_probe.py",
       "mutable_online": true,
       "op_id": "L2B.macro_step_snr",
       "oss_path": "occam_v3/referee_probe.py",
       "status": "[Adaptive Realization]",
       "symbol": "AutoMacroStepCalibrator",
+      "theory_files": [],
       "theory_source": "`wave40` · `wave42/p2`"
     },
     {
       "display_name": "`OnlineMADPremiseGate`",
       "extra_symbols": [],
-      "law_or_role": "Adaptive median-absolute-deviation calibration curing fixed-threshold jitter collapse (`h1/F3`) while preserving obstruction premise gating (`COMPOSE.md`)",
+      "law_or_role": "Adaptive median-absolute-deviation calibration curing fixed-threshold jitter collapse while preserving obstruction premise gating (`COMPOSE.md`)",
       "layer": "L2B_Adaptive",
-      "local_path": "wave40-modular-occam-v3/occam_v3/referee_probe.py",
+      "main_path": "occam_flow/layer2a_firewall/referee_probe.py",
       "mutable_online": true,
       "op_id": "L2B.online_mad_premise",
       "oss_path": "occam_v3/referee_probe.py",
       "status": "[Adaptive Realization]",
       "symbol": "OnlineMADPremiseGate",
+      "theory_files": [
+        "research/jepa/theory/COMPOSE.md"
+      ],
       "theory_source": "`COMPOSE.md` · `h1`/`wave40`"
     },
     {
@@ -315,25 +448,31 @@
       "extra_symbols": [],
       "law_or_role": "$O(2)$ unsigned-cosine + signed Page-CUSUM 180° flip detector + 1-tick null-hold momentum check (`h2`)",
       "layer": "L2B_Adaptive",
-      "local_path": "wave40-modular-occam-v3/occam_v3/referee_probe.py",
+      "main_path": "occam_flow/layer2a_firewall/referee_probe.py",
       "mutable_online": true,
       "op_id": "L2B.polar_momentum_guard",
       "oss_path": "occam_v3/referee_probe.py",
       "status": "[Adaptive Realization]",
       "symbol": "PolarMomentumGuard",
-      "theory_source": "`SWEPT` · `h2`/`wave40`"
+      "theory_files": [
+        "research/jepa/theory/POLARITY.md"
+      ],
+      "theory_source": "`POLARITY.md` · `h2`/`wave40`"
     },
     {
       "display_name": "`PowerOptimalFlagSelector`",
       "extra_symbols": [],
       "law_or_role": "Finite-cohort exact power optimization over candidate flags (beats naive max-separation; preserves stratified context)",
       "layer": "L2B_Adaptive",
-      "local_path": "wave40-modular-occam-v3/occam_v3/referee_probe.py",
+      "main_path": "occam_flow/layer2a_firewall/referee_probe.py",
       "mutable_online": true,
       "op_id": "L2B.power_optimal_flag",
       "oss_path": "occam_v3/referee_probe.py",
       "status": "[Adaptive Realization]",
       "symbol": "PowerOptimalFlagSelector",
+      "theory_files": [
+        "research/jepa/theory/AVERTED.md"
+      ],
       "theory_source": "`AVERTED.md` · `wave40`"
     },
     {
@@ -343,13 +482,14 @@
       ],
       "law_or_role": "Contrast-split sensory topology from scalar root $W^{(0)}$, frozen `8b` reflexes, on-demand `int4` dynamics + preserved $D_{\\rm res}$",
       "layer": "L3_Emergent",
-      "local_path": "wave40-modular-occam-v3/occam_v3/emergent_organs.py",
+      "main_path": "occam_flow/layer3_organs/emergent_organs.py",
       "mutable_online": true,
       "op_id": "L3.emergent_world_organ",
       "oss_path": "occam_v3/emergent_organs.py",
       "status": "[Emergent Backend]",
       "symbol": "EmergentWorldOrgan",
-      "theory_source": "`wave40` (`occam_v3/emergent_organs.py`)"
+      "theory_files": [],
+      "theory_source": "`wave40` (`occam_flow/layer3_organs/emergent_organs.py`)"
     },
     {
       "display_name": "`OrganCapsule` (Tier 0 `8b` / Tier 1 RLS->`int4` / Tier 2 local-BP->`int4` freeze)",
@@ -360,13 +500,14 @@
       ],
       "law_or_role": "5-layer portable organ contour (port signature, thin gauge, exact bit bill, attached R-guard, frozen int4 weights + residual hook)",
       "layer": "L3_Emergent",
-      "local_path": "wave41-occam-v31-organ-sdk/organ_sdk/organ_spec.py",
+      "main_path": "occam_flow/layer3_organs/organ_sdk/organ_spec.py",
       "mutable_online": true,
       "op_id": "L3.organ_capsule",
       "oss_path": "organ_sdk/organ_spec.py",
       "status": "[Emergent Backend]",
       "symbol": "OrganCapsule",
-      "theory_source": "`wave41` (`organ_sdk/organ_spec.py`)"
+      "theory_files": [],
+      "theory_source": "`wave41` (`occam_flow/layer3_organs/organ_sdk/organ_spec.py`)"
     },
     {
       "display_name": "`OrganBank` & `OrganRuntime`",
@@ -375,25 +516,41 @@
       ],
       "law_or_role": "Bind-before-grow cross-scene transfer bank with thin gauge fitting, zero-forgetting $D_{\\rm res}$ patch, and `R`-refuted peel-back",
       "layer": "L3_Emergent",
-      "local_path": "wave41-occam-v31-organ-sdk/organ_sdk/organ_bank.py",
+      "main_path": "occam_flow/layer3_organs/organ_sdk/organ_bank.py",
       "mutable_online": true,
       "op_id": "L3.organ_bank",
       "oss_path": "organ_sdk/organ_bank.py",
       "status": "[Emergent Backend]",
       "symbol": "OrganBank",
-      "theory_source": "`wave41` (`organ_sdk/organ_bank.py`)"
+      "theory_files": [],
+      "theory_source": "`wave41` (`occam_flow/layer3_organs/organ_sdk/organ_bank.py`)"
+    },
+    {
+      "display_name": "`PersistentOrganCurriculumBank`",
+      "extra_symbols": [],
+      "law_or_role": "Cross-episode persistent frozen organ bank strictly billed inside Layer 1 `FlatBitPool` (eliminates per-episode amnesia with `0.0` core drift; `3.84x` `cheetah/run` Ep 1..4 return over amnesia baseline)",
+      "layer": "L3_Emergent",
+      "main_path": "occam_flow/layer2b_induction/developmental_induction.py",
+      "mutable_online": true,
+      "op_id": "L3.persistent_organ_curriculum_bank",
+      "oss_path": "occam_v3/developmental_induction.py",
+      "status": "[Emergent Backend]",
+      "symbol": "PersistentOrganCurriculumBank",
+      "theory_files": [],
+      "theory_source": "`w44c` (`occam_flow/layer2b_induction/developmental_induction.py`)"
     },
     {
       "display_name": "`MultiScaleGrowingNeuralOrgan`",
       "extra_symbols": [],
       "law_or_role": "Dynamic depth+width PyTorch residual block growth from `0` neurons up to `B_core` under primal-dual accuracy pressure",
       "layer": "L3_Emergent",
-      "local_path": "wave43-primal-dual-scaling/primal_dual_scaler.py",
+      "main_path": "benchmarks/primal_dual_scaling/primal_dual_scaler.py",
       "mutable_online": true,
       "op_id": "L3.multiscale_neural_organ",
       "oss_path": "benchmarks/primal_dual_scaling/primal_dual_scaler.py",
       "status": "[Emergent Backend]",
       "symbol": "MultiScaleGrowingNeuralOrgan",
+      "theory_files": [],
       "theory_source": "`wave43` (`benchmarks/primal_dual_scaling/primal_dual_scaler.py`)"
     },
     {
@@ -401,12 +558,13 @@
       "extra_symbols": [],
       "law_or_role": "Compact readable unified engine for unmodified official `gym_pusht/PushT-v0` A/B proof (zero-GT AST audited)",
       "layer": "L3_Emergent",
-      "local_path": "wave42-ironclad-third-party-proof/p1-official-gym-pusht/occam_unified_core.py",
+      "main_path": "benchmarks/official_gym_pusht/occam_unified_core.py",
       "mutable_online": true,
       "op_id": "L3.unified_pusht_agent",
       "oss_path": "benchmarks/official_gym_pusht/occam_unified_core.py",
       "status": "[Emergent Backend]",
       "symbol": "OccamUnifiedPushTAgent",
+      "theory_files": [],
       "theory_source": "`wave42/p1` (`benchmarks/official_gym_pusht/`)"
     },
     {
@@ -416,14 +574,15 @@
       ],
       "law_or_role": "Compact readable unified engine for unmodified official `dm_control` MuJoCo closed-loop A/B proof (zero-`qpos/qvel` AST audited)",
       "layer": "L3_Emergent",
-      "local_path": "wave42-ironclad-third-party-proof/p2-official-dmc-closed-loop/occam_dmc_core.py",
+      "main_path": "benchmarks/official_dmc_mujoco/occam_dmc_core.py",
       "mutable_online": true,
       "op_id": "L3.official_dmc_agent",
       "oss_path": "benchmarks/official_dmc_closed_loop/occam_dmc_core.py",
       "status": "[Emergent Backend]",
       "symbol": "OccamDMCAgent",
-      "theory_source": "`wave42/p2` (`benchmarks/official_dmc_closed_loop/`)"
+      "theory_files": [],
+      "theory_source": "`wave42/p2` (`benchmarks/official_dmc_mujoco/`)"
     }
   ],
-  "schema_version": "1.0"
+  "schema_version": "2.0"
 }

@@ -18,7 +18,8 @@ import numpy as np
 os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
 os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
 
-for _p in reversed([p for p in os.environ.get("OCCAM_EXTRA_SYS_PATH", "").split(os.pathsep) if p]):
+_EXTRA_PATHS = [p for p in os.environ.get("OCCAM_EXTRA_SYS_PATH", "").split(os.pathsep) if p]
+for _p in reversed(_EXTRA_PATHS):
     if os.path.isdir(_p) and _p not in sys.path:
         sys.path.insert(0, _p)
 

@@ -20,7 +20,9 @@ import sys
 from typing import Optional
 import numpy as np
 
-_WAVE40_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+_WAVE40_DIR = os.path.abspath(
+    os.path.join(os.path.dirname(__file__), "..", "..", "wave40-modular-occam-v3")
+)
 if _WAVE40_DIR not in sys.path:
     sys.path.insert(0, _WAVE40_DIR)
 
