@@ -1,0 +1,82 @@
+{
+  "variant": "v543",
+  "all_pass": true,
+  "elapsed_sec": 7.32,
+  "gates": {
+    "a_zero_gt": {
+      "pass": true,
+      "common": {
+        "module": "v54_common.py",
+        "passed": true,
+        "ast_hits": [],
+        "text_hits": []
+      },
+      "variant": {
+        "module": "occam_v543_minconstraint.py",
+        "passed": true,
+        "ast_hits": [],
+        "text_hits": []
+      }
+    },
+    "b_f1_refusal": {
+      "pass": true,
+      "n_kept": 0
+    },
+    "c_adaptive_ripr_noisytv": {
+      "pass": true,
+      "decoy_rej": 1.0,
+      "adaptive_bursts": 12,
+      "adaptive_transitions": 402
+    },
+    "d_anticollapse_widen_int4": {
+      "pass": true,
+      "z_std": 0.07943,
+      "a_std": 0.5841,
+      "q_std": 0.0205,
+      "ent": 0.694,
+      "diff_1_to_2": 0.0,
+      "diff_2_to_3": 2.9802322387695312e-08,
+      "budget": {
+        "variant": "v543",
+        "stage": 3,
+        "used_bits": 8522144,
+        "capacity_bits": 16000000,
+        "utilization": 0.532634,
+        "overflow_events": 0,
+        "n_records": 9,
+        "has_frozen_source": false
+      }
+    },
+    "e_transfer_int4_bank": {
+      "pass": true,
+      "frozen_drift": 0.0,
+      "budget": {
+        "variant": "v543",
+        "stage": 1,
+        "used_bits": 6793232,
+        "capacity_bits": 16000000,
+        "utilization": 0.424577,
+        "overflow_events": 0,
+        "n_records": 10,
+        "has_frozen_source": true
+      }
+    },
+    "f_shift_d_res": {
+      "pass": true,
+      "base_drift": 0.0,
+      "shift_info": {
+        "steps": 4,
+        "loss_start": 0.037618,
+        "loss_end": 0.036289
+      }
+    },
+    "g_endogenous_decoy_block": {
+      "pass": true,
+      "decision": {
+        "grow": false,
+        "zone": "DECOY_BLOCKED",
+        "u_eff": 0.0
+      }
+    }
+  }
+}

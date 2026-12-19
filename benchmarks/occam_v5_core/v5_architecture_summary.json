@@ -1,7 +1,7 @@
 {
   "suite": "occam_v5_architecture_end_to_end",
   "passed": true,
-  "total_wall_seconds": 11.2103,
+  "total_wall_seconds": 11.7213,
   "part_a_stdlib_5_primitives": {
     "primitive_1_immutable_kernel": {
       "passed": true,
@@ -151,7 +151,7 @@
       },
       "gf16_mac_tamper_detection": "90/90"
     },
-    "wall_seconds": 0.1154,
+    "wall_seconds": 0.166,
     "passed": true
   },
   "part_b_live_world_model_proofs": {
@@ -256,7 +256,7 @@
         "grow_refused_reason": "c38_ripr_margin_refused"
       }
     },
-    "wall_seconds": 8.391,
+    "wall_seconds": 7.6106,
     "passed": true
   }
 }

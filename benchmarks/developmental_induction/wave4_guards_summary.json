@@ -1,5 +1,5 @@
 {
-  "wall_seconds": 0.012,
+  "wall_seconds": 0.009,
   "results": {
     "l2a_stdlib_imports": [
       "__future__",
