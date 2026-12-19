@@ -1,0 +1,64 @@
+# OCCAM-FLOW Theory-to-Operator Provenance Map
+
+This map explicitly separates **exact axiom/theorem operators** from **theory-motivated adaptive probes** and **emergent/engineering organ backends**, so every code primitive in `OCCAM-FLOW v3 / v3.1 / v3.2` traces unambiguously to its mathematical origin (with zero conflation between formal theorems and heuristic implementations).
+
+- **Author:** `XiaontOVO`
+- **AI-Assistance Provenance:** `GPT-6.3 (via Codex)` assisted in companion formal theoretical derivations (`META_THEORY.md`, `GROWTH_BY_CONTINUATION.md`, `CERTIFIED_EMPOWERMENT.md`, `RESERVING_CAPACITY.md`, `SHARED_MEMORY.md`, `PAID.md`, `RETIRED.md`, `LOCAL_PRICE.md`, `QUIET_GRID.md`, `AVERTED.md`, `FIRST_LOSS.md`, `BURST.md`, `ORDERED.md`, `REVISION.md`, `PERMISSION.md`); `Gemini 4 Neon (via Antigravity)` assisted in architectural synthesis, Layer 1–3 implementation, cold-verified benchmarks (`wave25`–`wave43`), and manuscript preparation.
+
+---
+
+## 1. Layer 1 — Permanently Frozen Axiom Core (`occam_v3/axiom_core.py`, `[Axiom-Exact]`)
+
+Pure Python stdlib ONLY (`['dataclasses', 'fractions', 'math']`). Never edited by online learning or Meta-optimization.
+
+| Operator / Class | Status | Exact Mathematical Law / Equation | Primary Theory Source |
+| :--- | :---: | :--- | :--- |
+| `FlatBitPool(B_core, D_out)` | `[Axiom-Exact]` | Single untyped finite bit pool (`used_bits <= B_core`) + synchronous reversible outlet (`evict_bits <= D_out`, zero deferred deletion) | Axiom II · `RESERVING_CAPACITY.md` (`1d8e4af`) · `t10` |
+| `LedgerJ` (3-Zone Law) | `[Axiom-Exact]` | $J(C;D) = c H(C) + \sum_i w_i H(Y_i \mid C) + a H(C\mid D) + b H(D\mid C)$ $\Rightarrow$ Growth $u > c+a$, Hysteresis $c-b \le u \le c+a$, Apoptosis $u < c-b$, with hierarchical damping $0 < b_{\rm act} \ll b_{\rm topo} < \infty$ | Axiom III · `SHARED_MEMORY.md` (`3e6be94`) · `e1`/`e2`/`g3` |
+| `CoFundEscrow` | `[Axiom-Exact]` | $k$-bundle co-growth & Lindahl multi-flow escrow where single-node growth loses while full shared $k$-chain strictly profits | Axiom III · `GROWTH_BY_CONTINUATION.md` (`172a96e`) · `t7`/`h3` |
+| `AtomicEdits` (`Refine`, `CoGrow`, `FreezeRetire`, `TakeoverSwap`) | `[Axiom-Exact]` | Four conservation-preserving pool mutations + priced retirement handover ($C_{\rm join} = 1/2$) & direct-to-root DPI endpoint guard | Axioms I–III · `RETIRED.md` · `v1`/`f2`/`g3` |
+| `int4_packed_bits` | `[Axiom-Exact]` | Exact symmetric signed `int4` parameter + exponent + header bit billing (zero float32 bit smuggling) | Axiom II · `f4`/`wave40` |
+
+---
+
+## 2. Layer 2A — Write-Locked Statistical & Combinatorial Firewall (`[Theorem-Exact]`)
+
+Owned strictly by Layer 2 (`occam_v3/referee_probe.py`, `organ_sdk/burst_gates.py`, `benchmarks/primal_dual_scaling/primal_dual_scaler.py`). Structurally immutable to Layer 3 & Meta (`assert_redlines_intact`; `g3/F1` proves relaxing it causes `97.6%` self-deception).
+
+| Operator / Class | Status | Exact Mathematical Law / Guarantee | Primary Theory Source |
+| :--- | :---: | :--- | :--- |
+| `solve_ripr` | `[Theorem-Exact]` | Waterfill–Newton convex-hull Reverse Information Projection ($\mathcal{C}_{\rm cert}$ duality, gap $< 10^{-9}$b; exact $B_\lambda = 0$ on Noisy-TV & switching-mirror mixtures) | `CERTIFIED_EMPOWERMENT.md` (`9c016ac`) · `t8` |
+| `RestartSupermartingaleR` | `[Theorem-Exact]` | Exact-integer (`UNIT = 2^64`) Ville-safe active incumbent refutation ($0$ float64 ULP drift, $O(\log k)$ shift eviction) | `META_THEORY.md` · `m5`/`t3`/`v06` |
+| `DyadicSwitchbackPaidReferee` | `[Theorem-Exact]` | Outward-rounded integer $2^{1/4096}$ (12 `isqrt` steps) + dyadic switchback blocks $L \in \{1,2,4,8,16\}$ with Kraft $\delta_k$ & accountable $\max(Y^{\rm steady}, Y^{\rm full})$ | `PAID.md` · `v2`/`h3` |
+| `EightPriceWidthTracker` | `[Theorem-Exact]` | `31–32` B simultaneous 8-price width envelope retaining held-out bounds across shifting carriers | `LOCAL_PRICE.md` · `wave40` |
+| `MemoryEditVsPolicyEvaluator` | `[Theorem-Exact]` | Separates memory-edit savings from policy-evaluation accuracy (rejects policy-accurate negative-savings edits) | `QUIET_GRID.md` · `wave40` |
+| `EarlyHandbackExposureCap` | `[Theorem-Exact]` | Non-i.i.d. exposure cap ($p_{\rm ref}=7/32, k=3, N_{\rm cap}=24$) bounding false declaration $\le 49/1024$ (`4.54%`) with hard cap $\le 72$ | `FIRST_LOSS.md` · `wave40` |
+| `TwoSidedCompressionLossGate` | `[Theorem-Exact]` | Zero-future-sample worst comparison loss $\max_Y[D(X,Y)-D_T(X,Y)] = \max_U \#\{i : X_i \in B_T(U)\}$ & single-sided $\sup_Y[D(X,Y)-D(L,Y)]=D(X,L)$ | `BURST.md` (`f546c757`) · `wave41` |
+| `ContinuationAgeGate` | `[Theorem-Exact]` | Zero-prior continuation state retention iff $\exists k\in J, 1\le k-i\le r, a_i+(k-i)<b_k$; exact $N(n)=n+1+\lfloor n^2/4\rfloor$ ($N(126)=4,096=12$b) | `BURST.md` (`f546c757`) · `wave41` |
+| `DyadicPhaseRefiner` | `[Theorem-Exact]` | Strict dyadic occupancy-bin refinement ($B \in \{1,2,4,8,16,32,64\}$) ensuring monotone evidence vs non-dyadic boundary regression (`5->6`) | `BURST.md` (`f546c757`) · `wave41` |
+| `FixedShareOrganRouter` | `[Theorem-Exact]` | Positive-integer finite-share mixture ($D=J(N-1)$, `22`b for $J=3,N=748$), deterministic switching regret $\le \log_2 J + s\log_2 D + (n-1-s)\log_2\frac{D}{D-J}$ | `ORDERED.md` (`ccd7a972`) · `wave43` |
+| `IntervalAbstentionGuard` & `ThreeTermTransferLossAuditor` | `[Theorem-Exact]` | Minimal retraction $E=(O^+\cap\downarrow N)\uplus(O^-\cap\uparrow P)$, unseen free-interval abstention $[f_-(z), f_+(z)]$, exact 3-term loss $(D-D_L)+(D_L-D_{L,O})+(D_{L,O}-\Delta)$, Myhill–Nerode live bits | `REVISION.md` (`639d9885`) · `wave43` |
+
+---
+
+## 3. Layer 2B — Theory-Motivated Self-Adaptive Probes (`[Adaptive Realization]`)
+
+Safe online calibration surfaces tuned by experiments. They **propose** candidates or set demand weights, and **NEVER** weaken Layer 2A red-lines.
+
+| Operator / Class | Status | Role & Theoretical Motivation | Primary Sources |
+| :--- | :---: | :--- | :--- |
+| `PrimalDualAccuracyPressure` | `[Adaptive Realization]` | Dual multiplier $w_i^{(t+1)}=\mathrm{clip}(w_i^{(t)}+\eta_w\cdot\mathrm{deadband}(e_t-\epsilon_{\rm target},\delta_{\rm hyst}), w_{\min}, w_{\max})$ operationalizing external pressure (`CERTIFIED_EMPOWERMENT.md`) & price sweep (`SHARED_MEMORY.md`); strictly requires multi-step $d_H(Y)$ (per `PERMISSION.md` `52030` myopic-rescue harm proof) | `CERTIFIED_EMPOWERMENT.md`, `SHARED_MEMORY.md`, `PERMISSION.md` · `wave43` |
+| `AutoMacroStepCalibrator` & `LocalSNRNormalizer` | `[Adaptive Realization]` | Cures 1-step full-frame MSE dilution (`wave35` `dmc_cartpole` `bits=0` wall) via multi-step horizon $k$ and local-variance SNR normalization | `wave40` · `wave42/p2` |
+| `OnlineMADPremiseGate` | `[Adaptive Realization]` | Adaptive median-absolute-deviation calibration curing fixed-threshold jitter collapse (`h1/F3`) while preserving obstruction premise gating (`COMPOSE.md`) | `COMPOSE.md` · `h1`/`wave40` |
+| `PolarMomentumGuard` | `[Adaptive Realization]` | $O(2)$ unsigned-cosine + signed Page-CUSUM 180° flip detector + 1-tick null-hold momentum check (`h2`) | `SWEPT` · `h2`/`wave40` |
+| `PowerOptimalFlagSelector` | `[Adaptive Realization]` | Finite-cohort exact power optimization over candidate flags (beats naive max-separation; preserves stratified context) | `AVERTED.md` · `wave40` |
+
+---
+
+## 4. Layer 3 — Purely Emergent Organs & Empirical Backends (`[Emergent Backend]`)
+
+Grown strictly from 0 neurons / 0 payload bits inside Layers 1–2; all implementations below are concrete empirical instantiations (NOT universal axioms):
+- `Int4QuantizedDynamics` & `EmergentWorldOrgan` (`occam_v3/emergent_organs.py`): Contrast-split sensory topology from scalar root $W^{(0)}$, frozen `8b` reflexes, on-demand `int4` dynamics + preserved $D_{\rm res}$.
+- `OrganCapsule` (Tier 0 `8b` / Tier 1 RLS->`int4` / Tier 2 local-BP->`int4` freeze) & `OrganBank` (`organ_sdk/`): 5-layer portable organ contour + bind-before-grow cross-scene transfer.
+- `MultiScaleGrowingNeuralOrgan` (`benchmarks/primal_dual_scaling/primal_dual_scaler.py`): Dynamic depth+width PyTorch residual block growth from `0` neurons up to `B_core`.
+- `OccamUnifiedPushTAgent` (`441` lines, `benchmarks/official_gym_pusht/`) & `OccamDMCAgent` + `OccamVisualFirewall` (`445` lines, `benchmarks/official_dmc_closed_loop/`): Compact readable unified engines for unmodified official `gym_pusht/PushT-v0` and `dm_control` MuJoCo A/B proofs.

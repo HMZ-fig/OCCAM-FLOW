@@ -4,6 +4,7 @@
 
 **Author:** `XiaontOVO`  
 **Zenodo Preprint (v1.0.0-restricted):** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25403994.svg)](https://doi.org/10.5281/zenodo.25403994) · https://zenodo.org/records/25403994  
+**Theory-to-Operator Provenance Map:** [`THEORY_TO_OPERATOR_MAP.md`](THEORY_TO_OPERATOR_MAP.md) *(1-to-1 map separating `[Axiom-Exact]` / `[Theorem-Exact]` operators from adaptive Layer-2B realizations & Layer-3 backends)*  
 **Preprint Files:** [`paper/OCCAM_FLOW_v3_Preprint.pdf`](paper/OCCAM_FLOW_v3_Preprint.pdf) · [`paper/OCCAM_FLOW_v3_Preprint.md`](paper/OCCAM_FLOW_v3_Preprint.md) · 3-Engine LaTeX (`paper/tex-source/`)  
 **License:** MIT ([`LICENSE`](LICENSE))
 
@@ -40,12 +41,15 @@
 | **Scrambled-Camera Topology (`e1`)** | Cross-scale sign acc / 2D $R^2$ | **`100.0%` / `0.9130`** | Unlearned scrambled `50.8%–59.7%` | `0/7,680` decoy bytes refined; `3.11M` substeps `max_disp == 0.0` |
 | **Modular 3-Layer & Small-Scene (`wave40`)** | `H=8` rollout MSE / Null FP | **`6.51×` cut (`24/24`)** / **`4.54% <= 49/1024`** | 1-step MSE dormancy (`0%` growth); max-sep flag `41.38%` vs `47.51%` | AST Layer-1 stdlib-only; `0%` decoys; `0/24` uncontrollable false growth |
 | **v3.1 Organ SDK + `BURST.md` Gates (`organ_sdk/`)** | Frozen reuse (`EnvB`/`EnvE2`) & Decoy FP | **`95.8%` / `87.5%`** reuse (**`14.2×` / `8.1×`** bit-tick cut), **`0/24`** decoy | Naive transfer `12.6×`–`39.2×` worse MSE; `NaiveMI` `24/24` decoy | `0.0` core weight delta; `0` forgetting on `EnvC` `D_res`; `0/9,600` `BURST` disc; `N(126)=4,096` |
+| **Unmodified Official `gym-pusht` A/B (`441`L core)** | Official `coverage >= 0.85` / `is_success > 0.95` (96 eps) | **`82.3%`** / **`53.1%`** (med `0.946–0.952`, 4 regimes) | `NO_GUARD` `5.2%` (`R2` **`24-0-0`** $p=1.19\times 10^{-7}$, `R4` `14/24 vs 0/24`) | Unmodified PyPI `gym_pusht/PushT-v0`; AST zero-GT `0` viol; `441`-line core |
+| **Unmodified Official `dm_control` MuJoCo A/B (`445`L core)** | Real `cartpole` wake & Closed-Loop Return (12 seeds) | **`12/12` wake (`4.74×` `H=8` MSE)**; `reacher` `R2` **`129.3×`**, `R3` **`52.9×`**; `cartpole` `R2` **`4.38×`**, `R3` **`2.33×`** | `Legacy` `0/12` wake (`0`b); `OFF_MSE` collapses to `3.2` (`reacher R2`) / `74.5` (`cartpole R2`) | Unmodified PyPI `dm_control`; AST zero-`qpos/qvel` `0` viol; `0%` decoy (`0/12` unconn) |
+| **Primal-Dual Accuracy Pressure 0-Neuron Scaling** | Emergent bits (`W1 -> W2 -> W3` real DMC) & Decoy % | **`552b -> 59.2Kb -> 171.9Kb`**, **`0.00%`** decoy bloat | `NoPressure` plateaus at `665b/1.4Kb` (`2.78×–2.96×` worse MSE); `NoRIPr` `31.1%` decoy | Beats `Fixed_Dense` on `W3` in BOTH MSE & bits (`1.42×`); `ORDERED` `0/800`, `REVISION` `6.29×` OOD cut |
 
 ---
 
 ## Honest Limitations & Breaking-Point Atlas
 
-Our headline closed-loop control results (`98.3%` / `96.7%`) are validated on **2D planar rigid-body continuous `pymunk 7.2.0` RGB Push-T** with zero pretraining and zero ground truth — they are **not** yet validated on 3D high-DoF visual manipulation, deformable objects, or physical robot hardware. All proven failure modes are preserved verbatim in our benchmarks and preprint Section 4 (including `300`-tick causal identification floor, near-zero-friction ice glide, opaque corner curtains, $\sigma = 24$ SNR cliff, narrow `80`-u SE(2) keyhole slits, `97.64%` self-deception when removing Referee write-protection, exact finite-horizon break-even $T^* = 56$, flicker threshold $P^* = 36$, and exact oracle $s^* = 14$ cohort power wall).
+Our headline closed-loop control results are validated on **2D planar rigid-body Push-T** (including unmodified official PyPI `gym_pusht/PushT-v0`, where zero-pretraining `OCCAM_ON` achieves `53.1%` @ official `>0.95` vs `~85–95%` for offline demo-pretrained Diffusion Policy) and **low-DoF official `dm_control` MuJoCo** (`reacher/easy`, `cartpole/swingup`). They are **not** yet competitive with 1M-step pretrained models on 6-DoF moving-camera locomotion (`cheetah/run`: `11.4` vs `10.7` Random under `72`b zero-pretraining budget) or 3D physical robot hardware, and `dm_control` `R4` honestly documents a bias–variance trade-off where hard buffer flushing under sign-preserving gravity shifts trails un-flushed MPC (`222.1` vs `259.3`). All proven failure modes are preserved verbatim in our benchmarks and preprint Section 4.
 
 ---
 
@@ -60,6 +64,13 @@ python -B repro_bundle/verify_all.py
 # v3.1 Organ SDK benchmark (~49s): WorldPort, 5-layer OrganCapsule, OrganBank bind-before-grow & BURST.md gates
 python -B run_v31_sdk_benchmark.py
 
+# Unmodified official third-party A/B proofs (requires: pip install gymnasium gym-pusht mujoco dm-control torch)
+python -B benchmarks/official_gym_pusht/eval_official_gym_pusht.py
+python -B benchmarks/official_dmc_closed_loop/eval_official_dmc.py
+
+# Primal-Dual Accuracy Pressure 0-neuron emergent scaling + ORDERED/REVISION gates (supports --device cuda --colab-scale)
+python -B benchmarks/primal_dual_scaling/run_wave43_benchmark.py
+
 # Full continuous pymunk 7.2.0 reproduction (60-seed g1 + 60-seed g2 + scrambled-camera e1)
 python -B repro_bundle/verify_all.py --full
 ```
@@ -72,10 +83,15 @@ python -B repro_bundle/verify_all.py --full
 OCCAM-FLOW/
 ├── occam_v3/                        # Canonical 3-layer package (axiom_core, referee_probe, emergent_organs)
 ├── organ_sdk/                       # v3.1 Organ SDK: WorldPort, OrganCapsule, OrganBank, BURST.md gates
+├── benchmarks/
+│   ├── official_gym_pusht/          # Unmodified official gym-pusht 441-line core & single-variable A/B proof
+│   ├── official_dmc_closed_loop/    # Unmodified official dm_control MuJoCo 445-line core & closed-loop A/B proof
+│   └── primal_dual_scaling/         # Primal-Dual Accuracy Pressure 0-neuron scaling + ORDERED/REVISION gates
 ├── test_modular_and_small_scene.py  # Layer-isolation, small-scene awakening & Codex guard suite (Tests A-F)
 ├── run_v31_sdk_benchmark.py         # Cold-verified v3.1 Organ SDK + BURST.md 5-benchmark & 3-failure suite
 ├── repro_bundle/                    # Standalone cold-verification harness (g1, g2, g3, e1, verify_all.py)
 ├── paper/                           # Preprint PDF, Markdown, and 3-engine LaTeX source + 300-DPI figures
+├── THEORY_TO_OPERATOR_MAP.md        # 1-to-1 Axiom/Theorem provenance map for every foundation operator
 ├── LICENSE                          # MIT License
 └── README.md
 ```
