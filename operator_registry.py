@@ -323,6 +323,23 @@ OPERATOR_REGISTRY: tuple[OperatorEntry, ...] = (
         "`wave42/p2` (`benchmarks/official_dmc_mujoco/`)",
         extra_symbols=("OccamVisualFirewall",),
     ),
+    OperatorEntry(
+        "L3.soft_refutation_bank", "L3_Emergent", "[Emergent Backend]", "SoftRefutationBank",
+        "`SoftRefutationBank` (`FixedShareOrganRouter` + Laplace L2 Warm Prior)",
+        "benchmarks/official_dmc_mujoco/pomdp_soft_refutation/occam_w44a_core.py", "benchmarks/pomdp_soft_refutation/occam_w44a_core.py", True,
+        r"Post-refutation 3-candidate bank (`W_pre`, Laplace-shrunk `W_shrunk`, zero-prior `W_fast`) routed in exact `Fraction` `FixedShareOrganRouter` (`19`b); cures `R4` gravity-shift (`242.1 vs 222.1`, $p=0.0391$) while keeping `128.7×` `R2` & `53.0×` `R3` wins (`54/54` zero regret viol)",
+        "`ORDERED.md`, `DEFERRAL.md` · `wave44/w44a`",
+        theory_files=("research/jepa/theory/ORDERED.md", "research/jepa/theory/DEFERRAL.md"),
+    ),
+    OperatorEntry(
+        "L3.recurrent_latent_organ", "L3_Emergent", "[Emergent Backend]", "RecurrentLatentOrgan",
+        "`RecurrentLatentOrgan` & `LatentBeliefGRU` & `OccamW44Agent`",
+        "benchmarks/official_dmc_mujoco/pomdp_soft_refutation/occam_w44a_core.py", "benchmarks/pomdp_soft_refutation/occam_w44a_core.py", True,
+        r"Compact frozen `int4` `GRUCell(11,6)` (`1,864`b inside Layer 1 `FlatBitPool`) gated by `solve_ripr + R + ContinuationAgeGate + IntervalAbstentionGuard`; `1.90×` blackout MSE cut on `cartpole` ($p=0.0024$), `117.9×` vs NoRIPr on `reacher`, `0/8` false GRU on uncontrollable control",
+        "`BURST.md`, `REVISION.md` · `wave44/w44a`",
+        theory_files=("research/jepa/theory/BURST.md", "research/jepa/theory/REVISION.md"),
+        extra_symbols=("LatentBeliefGRU", "OccamW44Agent"),
+    ),
 )
 
 

@@ -1,6 +1,6 @@
 # OCCAM-FLOW Theory-to-Operator Provenance Map
 
-> **Auto-generated & AST-verified** by [`operator_registry.py`](operator_registry.py) (`python -I -B operator_registry.py --check`, `35` operators · `43` AST-verified symbols · Layer 1 imports `['dataclasses', 'fractions', 'math']`).
+> **Auto-generated & AST-verified** by [`operator_registry.py`](operator_registry.py) (`python -I -B operator_registry.py --check`, `37` operators · `47` AST-verified symbols · Layer 1 imports `['dataclasses', 'fractions', 'math']`).
 
 This map explicitly separates **exact axiom/theorem operators** from **theory-motivated adaptive probes & developmental induction fields** and **emergent/engineering organ backends**, so every code primitive in `OCCAM-FLOW` traces unambiguously to its mathematical origin.
 
@@ -78,3 +78,5 @@ Grown strictly from 0 neurons / 0 payload bits inside Layers 1–2; all implemen
 | `MultiScaleGrowingNeuralOrgan` | `[Emergent Backend]` | Dynamic depth+width PyTorch residual block growth from `0` neurons up to `B_core` under primal-dual accuracy pressure | `wave43` (`benchmarks/primal_dual_scaling/primal_dual_scaler.py`) |
 | `OccamUnifiedPushTAgent` (`441` lines) | `[Emergent Backend]` | Compact readable unified engine for unmodified official `gym_pusht/PushT-v0` A/B proof (zero-GT AST audited) | `wave42/p1` (`benchmarks/official_gym_pusht/`) |
 | `OccamDMCAgent` & `OccamVisualFirewall` (`445` lines) | `[Emergent Backend]` | Compact readable unified engine for unmodified official `dm_control` MuJoCo closed-loop A/B proof (zero-`qpos/qvel` AST audited) | `wave42/p2` (`benchmarks/official_dmc_mujoco/`) |
+| `SoftRefutationBank` (`FixedShareOrganRouter` + Laplace L2 Warm Prior) | `[Emergent Backend]` | Post-refutation 3-candidate bank (`W_pre`, Laplace-shrunk `W_shrunk`, zero-prior `W_fast`) routed in exact `Fraction` `FixedShareOrganRouter` (`19`b); cures `R4` gravity-shift (`242.1 vs 222.1`, $p=0.0391$) while keeping `128.7×` `R2` & `53.0×` `R3` wins (`54/54` zero regret viol) | `ORDERED.md`, `DEFERRAL.md` · `wave44/w44a` |
+| `RecurrentLatentOrgan` & `LatentBeliefGRU` & `OccamW44Agent` | `[Emergent Backend]` | Compact frozen `int4` `GRUCell(11,6)` (`1,864`b inside Layer 1 `FlatBitPool`) gated by `solve_ripr + R + ContinuationAgeGate + IntervalAbstentionGuard`; `1.90×` blackout MSE cut on `cartpole` ($p=0.0024$), `117.9×` vs NoRIPr on `reacher`, `0/8` false GRU on uncontrollable control | `BURST.md`, `REVISION.md` · `wave44/w44a` |
