@@ -1,0 +1,262 @@
+{
+  "suite": "occam_v5_architecture_end_to_end",
+  "passed": true,
+  "total_wall_seconds": 11.2103,
+  "part_a_stdlib_5_primitives": {
+    "primitive_1_immutable_kernel": {
+      "passed": true,
+      "l1_imports": [
+        "dataclasses",
+        "fractions",
+        "math"
+      ],
+      "v5_core_modules_audited": [
+        "bootstrap_apoptosis.py",
+        "imagination_planner.py",
+        "immutable_kernel.py",
+        "lyapunov_ledger.py",
+        "port_bridge.py",
+        "quotient_cell.py"
+      ],
+      "write_locked_attrs_verified": [
+        "capacity_bits",
+        "pool",
+        "edits"
+      ],
+      "negative_trial_blocked": true,
+      "redlines_intact": true
+    },
+    "primitive_2_lyapunov_dag": {
+      "passed": true,
+      "ce1_lambda_star": "7/4",
+      "ce1_inversions": 0,
+      "ce1_admitted": [
+        "Critic",
+        "ObjectSlot"
+      ],
+      "c38_refusal_verified": true,
+      "dag_picard_net_value": 12.0,
+      "dag_lindahl_total_u": 26.0,
+      "dag_parasite_hall_deficit": 4.0,
+      "dag_encoder_cascade_evict_blocked": true,
+      "dag_cap_allocations": {
+        "10": {
+          "ideal": [],
+          "width": 0.0,
+          "net_value": 0.0
+        },
+        "12": {
+          "ideal": [
+            "Cell",
+            "Critic",
+            "Dynamics",
+            "Encoder"
+          ],
+          "width": 12.0,
+          "net_value": 4.0
+        },
+        "14": {
+          "ideal": [
+            "Cell",
+            "Critic",
+            "Dynamics",
+            "Encoder",
+            "Option"
+          ],
+          "width": 14.0,
+          "net_value": 12.0
+        },
+        "20": {
+          "ideal": [
+            "Cell",
+            "Critic",
+            "Dynamics",
+            "Encoder",
+            "Option"
+          ],
+          "width": 14.0,
+          "net_value": 12.0
+        }
+      }
+    },
+    "primitive_3_quotient_cell": {
+      "passed": true,
+      "causal_arrow_firewall": {
+        "space_bidir": true,
+        "time_causal": true,
+        "time_acausal_blocked": true
+      },
+      "residual_gate_transitions": [
+        "ADD",
+        "DROP",
+        "KEEP",
+        "EVICT"
+      ],
+      "dyadic_space_hysteresis": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "phases_verified": [
+        "PHASE_I_OBJECT_SLOT",
+        "PHASE_II_RG_FIELD",
+        "PHASE_III_MACRO_OPTION",
+        "PHASE_IV_SEM_DRES",
+        "PHASE_IV_RAW_EPISODIC"
+      ],
+      "critical_damping_beta_lock_verified": true
+    },
+    "primitive_4_imagination_planner": {
+      "passed": true,
+      "stage_modes": [
+        "PROBE",
+        "GROW",
+        "ACT",
+        "CONSOLIDATE_SLEEP"
+      ],
+      "deterministic_sleep_rejected": true,
+      "wealth_after_10_honest": 0.7506578947368421,
+      "wealth_after_2_contradictions": 40.70065789473684,
+      "interrupt_mode": "PROBE_DRES_INTERRUPT",
+      "interrupt_k_safe_effective": 0,
+      "post_reset_cleared": true
+    },
+    "primitive_5_port_bridge": {
+      "passed": true,
+      "schemes": {
+        "uniform_bulk": {
+          "scheme": "per_tensor_int4",
+          "bits": 264
+        },
+        "sparse_outlier": {
+          "scheme": "group_int4_G16",
+          "bits": 288,
+          "saving_vs_int8": 1.8056
+        },
+        "high_lipschitz": {
+          "scheme": "per_tensor_int8",
+          "bits": 520
+        }
+      },
+      "progressive_stacking": {
+        "stages": 212,
+        "frozen_params": 21200,
+        "monolithic_params": 1000,
+        "capacity_multiplier": 21.2,
+        "peak_used_bits": 95688,
+        "final_used_bits": 86496,
+        "overflow_attempts": 0,
+        "total_flush_ticks": 212
+      },
+      "gf16_mac_tamper_detection": "90/90"
+    },
+    "wall_seconds": 0.1154,
+    "passed": true
+  },
+  "part_b_live_world_model_proofs": {
+    "test1_premature_growth_and_noisy_tv": {
+      "passed": true,
+      "seeds": 4,
+      "pure_noise_bits_grown": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "undersampled_bits_grown": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "v5_mean_oos_mse": 0.01694,
+      "greedy_premature_mean_oos_mse": 0.2306,
+      "mse_improvement_ratio": 13.61,
+      "overflow_attempts": 0
+    },
+    "test2_sparse_goal_and_delayed_pomdp": {
+      "passed": true,
+      "sparse_goal_30": {
+        "v5_critic_success_rate": 0.95,
+        "nocritic_h8_success_rate": 0.0,
+        "eval_episodes": 40,
+        "critic_bits_billed": 148,
+        "overflow_attempts": 0
+      },
+      "delayed_pomdp_32": {
+        "billed_episodic_accuracy": 1.0,
+        "nomemory_accuracy": 0.48,
+        "eval_episodes": 100,
+        "peak_used_bits": 128,
+        "overflow_attempts": 0
+      }
+    },
+    "test3_irreversible_cliff_and_multimodal_lse": {
+      "passed": true,
+      "cliff_trap_c26": {
+        "episodes": 24,
+        "v5_trap_rate": 0.0,
+        "greedy_trap_rate": 1.0,
+        "v5_mean_return": 0.0,
+        "greedy_mean_return": -15.875
+      },
+      "multimodal_contact_i1": {
+        "h_w_bits": 1.0,
+        "dpi_safe_lse_bits": 1.0,
+        "naive_single_gaussian_nll_bits": 3.5531,
+        "i1_safe_passed": true,
+        "i1_naive_rejected_reason": "c26_dpi_ceiling_violated"
+      }
+    },
+    "test4_dag_cogrowth_int4_freeze_shift_interrupt": {
+      "passed": true,
+      "dag_cogrow_ideal": [
+        "Cell",
+        "Dynamics",
+        "Encoder"
+      ],
+      "organ0_frozen_bits": 784,
+      "organ0_peak_bits": 17280,
+      "organ0_i3_passed": true,
+      "task1_mse_post_int4": 0.00055,
+      "contradictions_to_shift_interrupt": 2,
+      "interrupt_mode": "PROBE_DRES_INTERRUPT",
+      "interrupt_k_safe_effective": 0,
+      "max_drift_vs_snapshot": 0.0,
+      "task2_mse_pre_shift": 0.20593,
+      "task2_mse_post_dres": 0.00248,
+      "task2_mse_drop_ratio": 82.97,
+      "peak_used_bits": 18064,
+      "final_used_bits": 1568,
+      "overflow_attempts": 0
+    },
+    "test5_real_dmc_rgb_pixel_bridge": {
+      "passed": true,
+      "ast_zero_gt_leak": true,
+      "clean_plus_noisy_tv": {
+        "n_pairs": 48,
+        "n_active_patches": 6,
+        "active_patch_indices": [
+          27,
+          28,
+          35,
+          36,
+          51,
+          52
+        ],
+        "decoy_patches_kept": 0,
+        "decoy_rejection_rate": 1.0,
+        "b_lambda_max_bits": 0.21461
+      },
+      "failure_f1_full_random_noise": {
+        "n_active_patches": 0,
+        "b_lambda_max_bits": 0.0,
+        "bits_grown": 0,
+        "grow_refused_reason": "c38_ripr_margin_refused"
+      }
+    },
+    "wall_seconds": 8.391,
+    "passed": true
+  }
+}
