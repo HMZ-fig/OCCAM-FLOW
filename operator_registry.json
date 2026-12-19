@@ -12,11 +12,11 @@
     "layer_counts": {
       "L1_Axiom": 5,
       "L2A_Theorem": 17,
-      "L2B_Adaptive": 11,
+      "L2B_Adaptive": 14,
       "L3_Emergent": 9
     },
-    "operators_total": 42,
-    "symbols_verified": 52,
+    "operators_total": 45,
+    "symbols_verified": 55,
     "theory_links_verified": 0
   },
   "author": "XiaontOVO",
@@ -491,10 +491,62 @@
       "status": "[Adaptive Realization]",
       "symbol": "CausalRateDistortionSelector",
       "theory_files": [
+        "research/jepa/theory/CAUSAL_RATE_DISTORTION.md",
         "research/jepa/theory/SHARED_MEMORY.md",
         "research/jepa/theory/FLOW_EQUIVALENCE_AND_DECOMPOSITION.md"
       ],
-      "theory_source": "`SHARED_MEMORY.md`, `FLOW_EQUIVALENCE_AND_DECOMPOSITION.md`"
+      "theory_source": "`CAUSAL_RATE_DISTORTION.md` (`C24`), `SHARED_MEMORY.md`, `FLOW_EQUIVALENCE_AND_DECOMPOSITION.md`"
+    },
+    {
+      "display_name": "`LearnableNoiseScaleGainMeter`",
+      "extra_symbols": [],
+      "law_or_role": "Learnable heteroscedastic log-variance $\\log\\sigma_i^2$ converting continuous neural residuals into `META_THEORY §1` calibrated bits $\\Delta I_i = (e_{\\rm old}^2-e_{\\rm new}^2)/(2\\sigma_i^2\\ln 2)$ across `100×` sensor scale gaps",
+      "layer": "L2B_Adaptive",
+      "main_path": "occam_flow/layer2b_induction/learnable_bridge.py",
+      "mutable_online": true,
+      "op_id": "L2B.learnable_noise_gain_meter",
+      "oss_path": "occam_v3/learnable_bridge.py",
+      "status": "[Adaptive Realization]",
+      "symbol": "LearnableNoiseScaleGainMeter",
+      "theory_files": [
+        "research/Meta/META_THEORY.md",
+        "research/jepa/theory/CAUSAL_RATE_DISTORTION.md"
+      ],
+      "theory_source": "`META_THEORY.md` (§1), `CAUSAL_RATE_DISTORTION.md` (`C24`)"
+    },
+    {
+      "display_name": "`SoftCutAdjacencyBridge`",
+      "extra_symbols": [],
+      "law_or_role": "Differentiable soft inter-organ coupling gate $G_{ij}=\\sigma(\\theta_{ij}/\\tau)$ with $\\lambda\\|G\\|_1$ cut-bandwidth penalty recovering sparse world-decomposition graphs, snapped for post-hoc Layer 2A `ThreeConditionCutAuditor` verification",
+      "layer": "L2B_Adaptive",
+      "main_path": "occam_flow/layer2b_induction/learnable_bridge.py",
+      "mutable_online": true,
+      "op_id": "L2B.soft_cut_adjacency_bridge",
+      "oss_path": "occam_v3/learnable_bridge.py",
+      "status": "[Adaptive Realization]",
+      "symbol": "SoftCutAdjacencyBridge",
+      "theory_files": [
+        "research/jepa/theory/FLOW_EQUIVALENCE_AND_DECOMPOSITION.md",
+        "research/jepa/theory/CAUSAL_RATE_DISTORTION.md"
+      ],
+      "theory_source": "`FLOW_EQUIVALENCE_AND_DECOMPOSITION.md` (Theorem 2), `CAUSAL_RATE_DISTORTION.md`"
+    },
+    {
+      "display_name": "`LearnableDampingPriceController`",
+      "extra_symbols": [],
+      "law_or_role": "Online self-learned bit price $\\lambda_t = c/w_t$ and continuous per-organ damping $b_k \\in [b_{\\min}, b_{\\max}]$ learned purely from reuse persistence (eliminating manual State/Parameter tier assignment)",
+      "layer": "L2B_Adaptive",
+      "main_path": "occam_flow/layer2b_induction/learnable_bridge.py",
+      "mutable_online": true,
+      "op_id": "L2B.learnable_damping_price_controller",
+      "oss_path": "occam_v3/learnable_bridge.py",
+      "status": "[Adaptive Realization]",
+      "symbol": "LearnableDampingPriceController",
+      "theory_files": [
+        "research/jepa/theory/SHARED_MEMORY.md",
+        "research/jepa/theory/FLOW_EQUIVALENCE_AND_DECOMPOSITION.md"
+      ],
+      "theory_source": "`SHARED_MEMORY.md`, `FLOW_EQUIVALENCE_AND_DECOMPOSITION.md` (Theorem 3)"
     },
     {
       "display_name": "`AutoMacroStepCalibrator` & `LocalSNRNormalizer`",

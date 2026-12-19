@@ -1,0 +1,19 @@
+{
+  "wall_seconds": 6.5,
+  "results": {
+    "test1_scale_heterogeneity": {
+      "mean_max_rel_sigma_err": 0.04159707005601376,
+      "mean_calibrated_bit_gain_ratio": 1.121372178196907,
+      "mean_raw_mse_imbalance_ratio": 9665.624633789062
+    },
+    "test2_soft_cut_decomposition": {
+      "mean_exact_edge_accuracy": 1.0,
+      "mean_true_edge_gate": 0.9965454712510109,
+      "mean_false_edge_gate": 0.00021219215523160528
+    },
+    "test3_learned_damping_separation": {
+      "mean_b_persistent_over_b_volatile": 36.69060605876643,
+      "min_ratio": 36.69060605876643
+    }
+  }
+}
