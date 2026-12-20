@@ -1,0 +1,212 @@
+{
+  "F1_HighDoF_SparseReward_Hard": {
+    "description": "Ultra-tight zero-pretraining online budget (~1,000 bits, ~700-1,000 warmup env steps) on 6-DoF moving-camera cheetah/run & tiny-target (r=0.015) reacher/hard vs 1M-step 10M-param DreamerV3/TD-MPC2 frontier.",
+    "reacher_hard": {
+      "n_seeds": 6,
+      "occam_on_mean": 276.0,
+      "occam_on_std": 276.0,
+      "occam_on_median": 275.0,
+      "occam_off_mean": 275.5,
+      "occam_off_std": 275.5,
+      "occam_off_median": 275.0,
+      "random_mean": 0.0,
+      "random_std": 0.0,
+      "wins_on_vs_off": 2,
+      "ties_on_vs_off": 4,
+      "wilcoxon_p_on_vs_off": 0.5,
+      "wilcoxon_p_on_vs_random": 0.25,
+      "occam_on_refute_rate": 0.3333,
+      "occam_on_mean_refutes": 0.33,
+      "occam_on_decoy_rate": 0.0,
+      "occam_off_decoy_rate": 0.0,
+      "occam_on_mean_bits": 88.0,
+      "occam_off_mean_bits": 88.0,
+      "target_occluded_seeds": [],
+      "per_seed": [
+        {
+          "seed": 4240,
+          "on": 0.0,
+          "off": 0.0,
+          "rand": 0.0,
+          "refs": 1,
+          "ref_steps": [
+            34
+          ],
+          "occl": false
+        },
+        {
+          "seed": 4241,
+          "on": 551.0,
+          "off": 550.0,
+          "rand": 0.0,
+          "refs": 0,
+          "ref_steps": [],
+          "occl": false
+        },
+        {
+          "seed": 4242,
+          "on": 0.0,
+          "off": 0.0,
+          "rand": 0.0,
+          "refs": 0,
+          "ref_steps": [],
+          "occl": false
+        },
+        {
+          "seed": 4243,
+          "on": 550.0,
+          "off": 550.0,
+          "rand": 0.0,
+          "refs": 0,
+          "ref_steps": [],
+          "occl": false
+        },
+        {
+          "seed": 4244,
+          "on": 0.0,
+          "off": 0.0,
+          "rand": 0.0,
+          "refs": 1,
+          "ref_steps": [
+            80
+          ],
+          "occl": false
+        },
+        {
+          "seed": 4245,
+          "on": 555.0,
+          "off": 553.0,
+          "rand": 0.0,
+          "refs": 0,
+          "ref_steps": [],
+          "occl": false
+        }
+      ]
+    },
+    "cheetah_run": {
+      "n_seeds": 6,
+      "occam_on_mean": 11.42,
+      "occam_on_std": 7.08,
+      "occam_on_median": 9.93,
+      "occam_off_mean": 9.01,
+      "occam_off_std": 3.82,
+      "occam_off_median": 8.19,
+      "random_mean": 10.65,
+      "random_std": 6.05,
+      "wins_on_vs_off": 2,
+      "ties_on_vs_off": 3,
+      "wilcoxon_p_on_vs_off": 0.5,
+      "wilcoxon_p_on_vs_random": 1.0,
+      "occam_on_refute_rate": 0.5,
+      "occam_on_mean_refutes": 0.83,
+      "occam_on_decoy_rate": 0.0,
+      "occam_off_decoy_rate": 0.0,
+      "occam_on_mean_bits": 72.0,
+      "occam_off_mean_bits": 64.0,
+      "target_occluded_seeds": [],
+      "per_seed": [
+        {
+          "seed": 4240,
+          "on": 5.344,
+          "off": 5.344,
+          "rand": 23.126,
+          "refs": 0,
+          "ref_steps": [],
+          "occl": false
+        },
+        {
+          "seed": 4241,
+          "on": 13.477,
+          "off": 7.883,
+          "rand": 6.168,
+          "refs": 1,
+          "ref_steps": [
+            13
+          ],
+          "occl": false
+        },
+        {
+          "seed": 4242,
+          "on": 25.573,
+          "off": 13.891,
+          "rand": 8.931,
+          "refs": 2,
+          "ref_steps": [
+            18,
+            133
+          ],
+          "occl": false
+        },
+        {
+          "seed": 4243,
+          "on": 8.496,
+          "off": 8.496,
+          "rand": 5.355,
+          "refs": 0,
+          "ref_steps": [],
+          "occl": false
+        },
+        {
+          "seed": 4244,
+          "on": 11.365,
+          "off": 14.166,
+          "rand": 7.677,
+          "refs": 2,
+          "ref_steps": [
+            16,
+            232
+          ],
+          "occl": false
+        },
+        {
+          "seed": 4245,
+          "on": 4.287,
+          "off": 4.287,
+          "rand": 12.65,
+          "refs": 0,
+          "ref_steps": [],
+          "occl": false
+        }
+      ]
+    },
+    "published_1M_step_frontier_context": {
+      "cheetah_run_dreamerv3_tdmpc2_1M": "700-850 / 1000",
+      "reacher_hard_dreamerv3_tdmpc2_1M": "800-950 / 1000"
+    }
+  },
+  "F2_FullFrameOcclusion_Noise": {
+    "description": "Full-frame i.i.d. Gaussian RGB sensor noise on cartpole/swingup breaks patch-level local SNR and induces graceful dormancy (0% false decoy admission, 0% spurious growth).",
+    "noise_sweep": {
+      "sigma_0": {
+        "wake_rate": 1.0,
+        "decoy_rate": 0.0
+      },
+      "sigma_20": {
+        "n_seeds": 6,
+        "macro_controllable_rate": 0.0,
+        "ripr_certified_rate": 1.0,
+        "decoy_admission_rate": 0.0
+      },
+      "sigma_45": {
+        "n_seeds": 6,
+        "macro_controllable_rate": 0.0,
+        "ripr_certified_rate": 0.0,
+        "decoy_admission_rate": 0.0
+      },
+      "sigma_80": {
+        "n_seeds": 6,
+        "macro_controllable_rate": 0.0,
+        "ripr_certified_rate": 0.0,
+        "decoy_admission_rate": 0.0
+      }
+    }
+  },
+  "F3_OpaqueDistractorTargetOcclusion_R2": {
+    "description": "In reacher/easy R2, any episode where the random target spawns directly beneath the opaque 24x24 RGB distractor [0:24, 40:64] suffers a zero-information physical occlusion wall regardless of firewall accuracy.",
+    "occluded_seeds": [
+      4250
+    ],
+    "n_occluded": 1,
+    "n_total": 12
+  }
+}

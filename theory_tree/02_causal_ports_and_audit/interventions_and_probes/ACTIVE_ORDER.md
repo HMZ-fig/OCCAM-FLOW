@@ -1,0 +1,114 @@
+# Can a single actor make a prediction that forces an interaction?
+
+[Three commitments](../../Meta/META_THEORY.md#21-three-axioms) · [Earlier decision obstruction](../../Meta/FINDINGS.md#when-does-an-interaction-change-the-required-action) · [Earlier placement test](../results/instruction/REPORT.md#what-does-the-old-rig-require)
+
+## The gap
+
+Moving a resting body in the evaluator let us ask four questions about one layout. The actor cannot do that. Even a perfect reply at the visited corner can be copied by an arbitrary history-dependent local law. If the next command is predictable to the world, such a law can reproduce every receipt inductively. A nontrivial test needs a choice the world cannot anticipate, an observable contrast, and sufficient access. None is guaranteed by the axioms. An actor which only compares existing candidates where they disagree can miss their common error.
+
+## An experiment the root can make
+
+**I. Port.** At a history h let the root compose two equal-length preparations with two equal-length continuations. All four words must be legal and fixed before the draw. Include any common positioning in h. Apply a single optical reader to the eventual frame. Let its vector be Y. Ignore the root's own predicted motion in this measurement. The observable law of interest is the order of the two continuations seen through a common linear read v of Y, after each preparation. The order may depend arbitrarily on h. A local explanation requires that one of the two continuations be weakly best in both rows. In deterministic dynamics this includes arbitrary monotone combinations of a scalar preparation vote and a scalar continuation vote, and all additive vector models. A different ordering after different preparations requires a conditional operation somewhere in that description. There can be an ordinary state update that implements it. This does not establish a primitive many-body force.
+
+**II. One record.** Ask which attainable *experiment* is hardest for all such local explanations. An internal draft supplies four uncertain predictions P. For row contrasts \(d_0=P_{00}-P_{01}\) and \(d_1=P_{11}-P_{10}\), the largest common strict separation is
+\[
+  2r=\max_{\|v\|\le1}\min_i v^\top d_i
+      =\min_{0\le w\le1}\|w d_0+(1-w)d_1\| .
+\]
+Every unit read is bounded by the length of the nearest point q on this segment. Projection optimality gives \(q^\top(d_i-q)\ge0\), so use \(v=q/\|q\|\) when nonzero. At zero the guaranteed separation is zero. Choose each row cut \(b_i=v^\top(P_{i0}+P_{i1})/2\). This is the largest common perturbation radius for those two comparisons. Under a simultaneous forecast error below r all four bits remain correct. This geometrical prediction has to face the real port. Maximize r over attainable experiments, including the choice of preparations, continuations and read. Neither a maximum alone nor a simulated missing corner is evidence.
+
+Seal the words, read and both cuts. Draw two independent private fair bits I,J and execute only word IJ. Write \(B={\bf1}\{v^\top Y>b_I\}\) and \(H={\bf1}\{B={\bf1}\{I=J\}\}\). If both rows prefer the same continuation, one of them cannot classify both cells correctly. Thus
+\[
+  E[H\mid h,\mathrm{design}]\le 3/4.
+\]
+The bound is sharp. With noise the null requires a shared order in crossing probability at the chosen cuts, e.g. stochastic dominance. An order only of the two conditional means is insufficient. A weaker experiment tests the class ignoring either factor even after refitting the other. For the suffix-only explanation the cuts must also coincide, so use the 1/2 bound only for the class ignoring the continuation given the preparation. These are port claims. A measurement nonlinearity, aliasing or noise dependence can also cause a reversal.
+
+**III. Evidence and edit.** At cap p, a fixed bet \(q>p\) multiplies evidence by \((q/p)^H((1-q)/(1-p))^{1-H}\). Conditional expectation is at most one by linearity in the true hit probability. Uniformly mix 16 accounts at midpoints in (p,1). Iteration and stopping at first crossing bound a false crossing of \(2^b\) by \(2^{-b}\). The design, visit time and abstention can depend on the entire past. They cannot depend on current private assignment or future replies. No IID scenes, common transition accuracy or resets enter the proof. Private coins in a computational run are reproducible pseudorandom draws, an implementation assumption. The trials do not overlap. The optimal fixed q at a stable hit rate above p earns the binary KL in bits per issued question. A likelihood surplus against a class is distinct from the storage paid by an implemented program.
+
+Start with six local orientation forecasts (the two constants and the two single-bit reads, with both polarities available). A scratch candidate learns a four-cell truth table from actual receipts. A proper checkerboard costs four payload bits under a fixed interpreter. A change requires both evidence against arbitrary monotone local orders and a separate check of the stored bit predictor on new actions. Account for the independent service of the visual instrument, proposal engine, decoder and working data. This is growth of a reusable answer to a self-chosen question. It is possible that all useful computation already resides in a transferred proposal engine. Compare that engine's direct answer as well.
+
+## Development contract
+
+Use the unchanged installed Push-T dynamics with one reset per run, no target rendering, no action marker, and uninterrupted control beyond goal flags. Only RGB and the actor's own commands are accessible. Use the project's fixed learned optical port and a transferred command model to propose interventions. Root command summaries limit candidates to the empirical support of earlier optical training. No privileged pose, contact, reward, reset, external target or changed simulator is available to the policy. Local CPU development seeds 900–902 may diagnose failures. Compare largest margin, random design and largest predicted optical variation at matched candidate and action counts on independent single trajectories. Variation, interaction and surprise need not agree. Mark changed designs before fresh runs. Retain negative outcomes. A failure to reject leaves the class open. No general visual control or planning benchmark claim follows from distinguishing bits.
+
+## Choosing what to prepare from responses alone
+
+The 900–902 development runs on continuous RGB failed. The three margin searches matched the selected bit 135, 126 and 136 times out of 256. The mean predicted half separation was substantially smaller than the realized vector error. This comparison of norms diagnoses a weak guarantee, without proving which component was wrong. Preserve the full records. No change to those cut levels, layouts or success criteria.
+
+An alternative to believing a four-branch forecast is to learn **where prospective evidence can grow**. Let two future commands at separation d have sign product S, and Y be a future observed bit, expressed as a sign. For any sign read F of the pre-command trace,
+\[
+ E[FSY\mid h]=\frac{F(h)}{4}\sum_{i,j}(-1)^{i+j} E[Y\mid h,{\rm do}(i,j)] .
+\]
+This is measured with a single random word. Internal nuisance letters have a shared preparation law. The mixed term is the only linear combination of a two by two table orthogonal to both arbitrary row and column effects, up to scale. Its use as a search direction does not assume the world contains a parity gate. A mixed contrast alone cannot rule out all monotone local votes. That needs a prospective challenge to the stronger 3/4 bound.
+
+Fit the optical destination, separation and two-tap orientation F by maximizing this empirical moment. Let H indicate a correct orientation. With q fixed above 3/4 let \(L_q(H)\) be the base-two log increment of the order test. For an earlier read X split into four cells, including a cell in a trigger G gains precisely its accumulated signed length. Search all tap pairs, retain positive cells. Earlier tap ages use only prior completed reactions.
+
+**One more step backwards.** Before G is known, issue preparation C. A proposed rule \(c(W)\) may depend only on readings W already present before C. On previous fair exploration with preparation C the exact one-step intervention value of a fixed trigger and preparation at these histories is
+\[
+ E[2\,{\bf1}\{C=c(W)\}G(X)L_q(H)] .
+\]
+Indeed conditional on the previous history the action probability cancels the factor two. No next-state estimate or reset is required. For each pair of older taps, summing the weighted observations separately by preparation and taking the larger total in each cell optimizes this expression over all 16 binary tables. The optimizing direction can change the next trigger or its quality. This is a local rate under the visited distribution. Selection on the same tape is optimistic. Deploying the rule changes later histories. Test only on subsequent physical interaction. Waiting for G without changing the world and buying every trial test the two steps separately.
+
+### Binary experiment
+
+Use the existing BitWorld under its built-in coupled regime, its ordinary single-drive regime, and disconnection. No change inside a run. Only the stream width, permuted observations and one actuator bit cross the cut. Assume the existing reciprocal-motion hypothesis for the visual read, a maximum lag of four and bounded truth-table search. The root starts empty. It acquires 4,096 independent command bits and observations. Fit on that tape, allowing overlapping windows **only for discovery**. Use separations one through three. The reading is the last transition of the selected optical channel. The orienting tap pair may read any of four prior transitions at all discovered channels. Use q=0.9 for nomination. Include the no-steering option. Five physical ticks per opportunity are one preparation, two test bits with any intervening fair bits, then unused fair ticks if needed. All bits are issued through one port, one after another. The second test bit is committed before the first reply. On idle opportunities keep drawing fair commands.
+
+After freezing the experiment, take 1,536 opportunities. Test all eligible questions, with adaptive preparation, passive waiting or always asking. Learn the four-cell candidate by majority of actual oriented readings on discovery, using only its eligible rows. Compare to the best of all 14 nonalternating tables. Require an alternating candidate, at least 16 log evidence bits at some prefix, and a strictly positive advantage in realized hits over the local reader at the end. The 16-bit threshold exceeds the five-bit extension charge (presence flag and literal table). It is an error budget and does not pay for acquiring the common instrument. Keep the cheaper program on failure. No retroactive reward. On 1,024 later opportunities require a fresh random desired physical reading, with the first test command still random and the second chosen in advance. Count eligible attempts, all attempts and misses. Compare to the same learned experiment with deployment forbidden. Run negative controls even if no latent direction is detectable. The estimate concerns the chosen read. Test independently whether it can be controlled. No claim that a table is an irreducible implementation in a different algebra.
+
+Use development seeds 903–905 before independent runs. Primary tests are order evidence per physical opportunity, actual admission, upcoming response control against the blocked deployment and erroneous admission on negatives. A steering benefit over waiting requires higher mean physical evidence on fresh seeds. An agent which merely waits can pass the order test. This is a distinct domain from the RGB pilot.
+
+### Locked check after 903–905
+
+Active preparation crossed on all three development runs, and the unconditional and disconnected controls never opened. Freeze this learner including its failed hypotheses. Use seeds 920 through 943 (24 new physical tapes per arm). Test steer, wait, all and blocked in the coupled case. In the other two regimes test steer and also force all 1,536 questions, since silence alone does not test false positives. Compare active minus waiting on final log evidence and count of nominated questions, and active minus blocked on subsequent controlled readings over **all** 1,024 opportunities. A win requires positive mean differences on all three comparisons, at least 18 admissions in the coupled arm and no negative admission. Give paired differences and count seed-wise wins including ties. Comparisons use common initialized worlds, with their own history after the policies diverge. Report failure to cross at the deadline when comparing times. A trial succeeds if the actually requested transition is delivered. No future targets enter search or selection.
+
+The old order tests use a fixed 16-bit threshold per attempted program. Over at most 192 fresh runs, a union bound under the respective conditional nulls gives at most 192/65,536 for any false crossing. This calculation does not assert coverage for an arbitrary future number of retries. The all arm has the same orientation and destination, no gate, no directional preparation and its own best table on the exploration tape. Blocked buys the identical discovery and audit and never enables the extra four-cell table. Each probe consumes the full slot, even when no gate opens.
+
+## Can the next visual question survive the previous one?
+
+The three margin runs 900–902 left only 0, 2 and 6 terminal external reads, in some order, below the 95th percentile of training norms. The camera remained available but the experiment moved its own input out of familiar support. Root feasibility alone did not protect the next opportunity. This diagnosis refers to optical codes, without a claim about true poses or loss of the physical object.
+
+Test one prospective change. Keep the same proposal engine, public words, test and unchanged Push-T world. Require all four forecasts and both five-step checkpoints of each to remain within a sublevel set of the previous external read. Let \(a(E)\) be the largest norm over them. If the forecast norm error is at most b, the sufficient safe radius for staying inside R is \(a(E)\le R-b\) by the triangle inequality. The simultaneous b is unknown. Use the training **median** norm as a provisional inner radius and retain the 95th percentile strictly as a measurement. If no root-eligible question is predicted to fit, minimize the excess among those questions. Within the feasible set select the original maximum margin. This gives the experiment a chance to remain repeatable. The visual forecast and the norm proxy can both fail.
+
+Lock six new seeds 906–911, with the same schedule of 256 questions of ten commands. Compare the original margin, the guarded margin and random selection with the same guard. Charge all 100 imagined words at every step. Measure the fraction of actual terminal reads under the outer radius, reversal bits, matches and maximum log evidence. Keep all failures. Require higher mean coverage than unguarded for a coverage benefit. A successful visual order discovery still requires 16 log bits on a path. No redefinition to a weaker gate. End this diagnostics block here.
+
+## When the experiment itself needs a larger program
+
+Post-run inspection of the old evaluator suggests a bottleneck in preparing a useful state. This section was developed after 920–943. It makes a separate prediction. Keep the field, learner, tap discovery, receiver, screening and control objective intact. The 27 visual records are closed.
+
+**An explanation that the actor never sees.** Denote the controlled turn by R, two autonomous turns by P and Q, and independent flip noise by N, with rate 1/32. From the [unchanged generator](../benchmarks/bit_world.py), for commands I and J at t and t+1,
+\[
+ R_{t+1}=J\oplus P_{t-1}\oplus N_{t+1}\oplus
+ Q_{t-2}(I\oplus P_{t-2}\oplus Q_{t-3}R_{t-1}\oplus N_t).
+\]
+When \(Q_{t-2}=1\) and \(R_{t-1}=0\), the new mixed response is exposed after removing the two P terms. The ideal hit probability there is \(1-2(1/32)(31/32)=481/512\). A fair preparation gives this opportunity with probability 1/4. The preceding turn obeys
+\[
+ R_{t-1}=C\oplus P_{t-3}\oplus Q_{t-4}R_{t-2}\oplus N_{t-1}.
+\]
+For independent fair P, Q and previous turn at this cut, any two of these three inputs leave minimum error 1/4 before noise. Missing P gives error 1/2. Missing either factor leaves a fair bit half the time. If other available taps give no extra information about that missing input, this gives an opportunity rate of \((1/2)(3/4-1/64)=47/128\) after noise. The full preparation can attain \(31/64\). Independence and irrelevance of other taps are additional assumptions. In particular this is no bound on a recurrent controller. Across the initial seeded runs these are stochastic predictions, not identities of one realized record.
+
+**A generic second use of the test.** For any learned trigger G compute whether its value can still change as the next unread lines vary. A trigger constant over all completions at this cut cannot be steered by the imminent command. Skip such opportunities for comparing preparation rules. With fair C in discovery define \(T=C\) when G fires, \(T=1-C\) otherwise. Then for any frozen preparation c,
+\[
+ 2\Pr(c(W)=T\mid W)-1
+ =P(G=1\mid W,{\rm do}(c(W)))-P(G=1\mid W,{\rm do}(1-c(W))).
+\]
+Maximizing agreement in each cell proposes the best measured steering table. Fit an eight-cell draft over all triples of available previous readings, using the same exploration tape and only the trigger as the consequence. A richer proposal can be wrong. On future steerable disputes draw C fairly between the incumbent and draft. Count a hit for reaching G under the draft or missing G under the incumbent. Under conditional non-improvement this probability is at most 1/2, even if the contexts change. Apply the same prospective mixture with this cap. Install for subsequent preparations only when it covers the entire new table, three addresses and a flag. The original order audit keeps running because G is known before drawing I and J. Extra preparation does not license a new physical response rule.
+
+**Frozen follow-up.** Fresh seeds 944–959, one stream each with and without this option, same coupled field. Keep 4,096 discovery ticks, 1,536 five-tick audit slots and 1,024 five-tick requests. No further fitting after discovery. Require mean increases in opportunities, final order evidence and all-request deliveries. Report first crossing, every rejection, active response accuracy, times and total added logical payload. A 28-tap candidate costs 24 bits. Earlier fields remain resident. Risk of any false preparation approval under its null is at most \(16/2^{24}\) over this follow-up. These tests can fail if getting the opportunity destroys usefulness on that occasion. The new trigger optimizer has no labels for R, P, Q, the noise or the logic of the test world.
+
+## Conditions for carrying this test to a new port
+
+The following refinements incorporate the Gemini worktree analyses p3, r1–r3, r5 and m3. [Finite checks](../checks/clock_report.py) cover the failure cases. The [visual clock](CONTACT_ORDER.md) presents the new measurement and its limits.
+
+**What the three-quarter ceiling tests.** Let the four conditional early probabilities be \(p_{ij}\). With the diagonal predicting early, the permissive hit probability is
+\[
+ \frac12+\frac{(p_{00}-p_{01})-(p_{10}-p_{11})}{4}.
+\]
+Common order of those probabilities gives the cap. If some assignments are less likely, a local table can miss just the least frequent corner and reach \(1-\min_{ij}\pi_{ij}\). This equals 3/4 only for uniform assignment. The relevant distribution is conditional on all information available to the competing law before the draw. Each such ideal pair uses two fresh private bits. A short pseudorandom seed does not realize arbitrarily many information-theoretically independent bits in a closed reversible system.
+
+Common order of **means** with symmetric noise of different scales permits 7/8. If the first mean is the larger in both rows, at any fixed row cut either the first mean reaches the cut or the second is below it. For strict upper events handle equality by putting a first mean exactly on the cut into the second case. Symmetry then bounds the reverse difference by 1/2. The other difference is at most one. For the event score > 0 use scores 1 and −1 in row zero, −1 and a fair mixture of −5 and 1 in row one. The first mean is higher in both rows, yet the hit probability is 7/8. A law about noisy means alone cannot underwrite this experiment.
+
+**Price of a live opportunity.** A single perfect bet gains at most \(\log_2(4/3)\) bits against the common-order null. Even an ideal bettor needs 39 questions for 16 bits, and the actual mixture first gets there at 48 uninterrupted hits. Suppose a question earns expected log increment g while active and survives to the next question with constant conditional probability s, with no further reward after exit. Then the expected N-step sum is \(g\sum_{i=0}^{N-1}s^i\) by conditioning on survival. If the last failing question receives a different score, g must include its conditional price. A trial triggering more frequently can still have less cumulative value. For a fixed 0.9 bet, solving \(p\log(0.9/0.75)+(1-p)\log(0.1/0.25)>0\) yields \(p>\log(5/2)/\log3\). A separate 16-account mixture cannot be priced as that fixed bet.
+
+**Nested choices.** Suppose a preparation factor A has conditional expectation at most one before preparation and a later response factor B has that property after preparation but before the two command bits. Then \(E[AB\mid\text{past}]\le E[A\mid\text{past}]\le1\) under the joint null. The later test remains valid under its own null after a preparation upgrade. Two separate licenses still need two error allocations. The first binary upgrade experiment charged at most \(16(2^{-24}+2^{-16})=257/2^{20}\) over 16 seeds under the respective nulls. Post hoc deletion of missed responses is invalid. A predictable gate can instead set its next factor to one.
+
+**Preserve the declared estimand.** An effect residual R with zero conditional mean need not stay centered after clipping. For fair arms take errors \(1\pm2\) with equal probabilities on the positive arm and 1 on the negative arm. For \(R=2B e_B\), \(E R=0\), yet clipping R to [−1,1] gives mean −1/2. A minus-sign unit bet would have expectation 3/2. Bound the observation or a predictable envelope before comparing. The online signed comparison and meter already require a bounded observable in their respective protocols. An independently adapted threshold or alignment requires fresh future evidence.

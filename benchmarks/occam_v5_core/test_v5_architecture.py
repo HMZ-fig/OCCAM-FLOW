@@ -60,7 +60,7 @@ def _bootstrap_stdlib_occam_namespace() -> None:
 
 
 def _audit_primitive_1_immutable_kernel() -> dict:
-    from occam_v5.immutable_kernel import ImmutableKernel, PortTick
+    from occam_flow.v5.immutable_kernel import ImmutableKernel, PortTick
 
     audit = ImmutableKernel.verify_kernel_immutability()
     assert audit["passed"] is True, audit
@@ -118,7 +118,7 @@ def _audit_primitive_1_immutable_kernel() -> dict:
 
 
 def _audit_primitive_2_lyapunov_and_dag() -> dict:
-    from occam_v5.lyapunov_ledger import (
+    from occam_flow.v5.lyapunov_ledger import (
         DAGOrganNode,
         LedgerPrices,
         ModuleCandidate,
@@ -254,7 +254,7 @@ def _audit_primitive_2_lyapunov_and_dag() -> dict:
 
 
 def _audit_primitive_3_quotient_cell() -> dict:
-    from occam_v5.quotient_cell import CausalQuotientCell
+    from occam_flow.v5.quotient_cell import CausalQuotientCell
 
     # Causal arrow firewall (Axiom I / C43 CE-1)
     assert CausalQuotientCell.enforce_causal_direction("space", [-1, 0, 1]) is True
@@ -327,7 +327,7 @@ def _audit_primitive_3_quotient_cell() -> dict:
 
 
 def _audit_primitive_4_imagination_planner() -> dict:
-    from occam_v5.imagination_planner import (
+    from occam_flow.v5.imagination_planner import (
         CertifiedImaginationPlanner,
         FourWayTickArbiter,
         SchedulerState,
@@ -435,8 +435,8 @@ def _audit_primitive_4_imagination_planner() -> dict:
 
 
 def _audit_primitive_5_port_bridge() -> dict:
-    from occam_v5.immutable_kernel import ImmutableKernel
-    from occam_v5.port_bridge import NeuralInt4ContractAuditor, PortBridge
+    from occam_flow.v5.immutable_kernel import ImmutableKernel
+    from occam_flow.v5.port_bridge import NeuralInt4ContractAuditor, PortBridge
 
     # 3-regime min-bit scheme selection (C45 Thm 1)
     r_unif = NeuralInt4ContractAuditor.select_min_bit_scheme(
@@ -561,7 +561,7 @@ def _test1_premature_growth_and_noisy_tv() -> dict:
     """Test 1: C44 + C38 Premature Over-Growth & Noisy-TV Cure (4 seeds)."""
     import torch
     import torch.nn.functional as F
-    from occam_v5.world_model_v5 import DissipativeInt4Organ, OccamV5WorldModel
+    from occam_flow.v5.world_model_v5 import DissipativeInt4Organ, OccamV5WorldModel
 
     def true_clean_delta(obs: torch.Tensor, act: torch.Tensor) -> torch.Tensor:
         d0 = 0.45 * torch.tanh(0.4 * obs[:, 0] + 1.2 * act[:, 0]) - 0.15 * obs[:, 1]
@@ -666,7 +666,7 @@ def _test1_premature_growth_and_noisy_tv() -> dict:
 
 def _test2_sparse_goal_and_delayed_pomdp() -> dict:
     """Test 2: 30-Step Sparse Goal (BilledTDLambdaCritic vs H=8 NoCritic) + 32-Step Delayed POMDP."""
-    from occam_v5.world_model_v5 import (
+    from occam_flow.v5.world_model_v5 import (
         BilledEpisodicCell,
         BilledTDLambdaCritic,
         OccamV5WorldModel,
@@ -837,8 +837,8 @@ def _test2_sparse_goal_and_delayed_pomdp() -> dict:
 def _test3_irreversible_cliff_and_multimodal_lse() -> dict:
     """Test 3: C26 Irreversible Cliff-Trap Guard & I1 DPI-Safe Multimodal Contact LSE."""
     import torch
-    from occam_v5.imagination_planner import CertifiedImaginationPlanner
-    from occam_v5.port_bridge import NeuralInt4ContractAuditor
+    from occam_flow.v5.imagination_planner import CertifiedImaginationPlanner
+    from occam_flow.v5.port_bridge import NeuralInt4ContractAuditor
 
     # --- Subtest 3A: H=20 risky-shortcut vs safe-corridor MDP (24 episodes) ---
     horizon_h = 20
@@ -970,9 +970,9 @@ def _test4_dag_cogrowth_int4_freeze_and_shift_interrupt() -> dict:
     """Test 4: Organ DAG Co-Growth, Progressive int4 Freeze (I3/I4) & Shift-Interrupt Zero-Forgetting."""
     import torch
     import torch.nn.functional as F
-    from occam_v5.imagination_planner import SchedulerState
-    from occam_v5.lyapunov_ledger import DAGOrganNode, OrganDAGLedger
-    from occam_v5.world_model_v5 import OccamV5WorldModel
+    from occam_flow.v5.imagination_planner import SchedulerState
+    from occam_flow.v5.lyapunov_ledger import DAGOrganNode, OrganDAGLedger
+    from occam_flow.v5.world_model_v5 import OccamV5WorldModel
 
     # Step 0: OrganDAGLedger dependency-closed CO_GROW approval before growing Organ 0
     dag = OrganDAGLedger(
@@ -1113,10 +1113,10 @@ def _test5_real_dmc_rgb_pixel_bridge() -> dict:
     import numpy as np
     import torch
     from dm_control import suite
-    from occam_v5.world_model_v5 import OccamV5WorldModel, VisualPatchRIPrFirewall
+    from occam_flow.v5.world_model_v5 import OccamV5WorldModel, VisualPatchRIPrFirewall
 
     # 5A. AST Zero-GT Leak Check on occam_flow/v5/world_model_v5.py
-    wm_path = REPO_ROOT / "occam_v5" / "world_model_v5.py"
+    wm_path = REPO_ROOT / "occam_flow" / "v5" / "world_model_v5.py"
     tree = ast.parse(wm_path.read_text(encoding="utf-8"))
     banned_imports = {"dm_control", "mujoco", "gym", "gymnasium"}
     banned_symbols = {"qpos", "qvel", "mjData", "mjModel"}

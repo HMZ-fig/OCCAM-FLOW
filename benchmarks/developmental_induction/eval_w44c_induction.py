@@ -25,7 +25,7 @@ HERE = Path(__file__).resolve().parent
 REPO_ROOT = HERE.parents[1]
 sys.path.insert(0, str(REPO_ROOT))
 
-from occam_v3.developmental_induction import (  # noqa: E402
+from occam_flow.layer2b_induction.developmental_induction import (  # noqa: E402
     ActionGroupSwitchbackInducer,
     DampingSpectrumPool,
     HorizonDemandSpectrum,
@@ -39,14 +39,14 @@ def audit_zero_gt_and_layer1() -> dict:
     """AST-audit zero qpos/qvel/xpos/state leakage in w44c + Layer 1 stdlib-only integrity."""
     forbidden = {"qpos", "qvel", "xpos", "xquat", "xmat", "subtree_com", "get_state"}
     violations: list[str] = []
-    dev_path = REPO_ROOT / "occam_v3" / "developmental_induction.py"
+    dev_path = REPO_ROOT / "occam_flow" / "layer2b_induction" / "developmental_induction.py"
     for fpath in (dev_path, HERE / "eval_w44c_induction.py"):
         tree = ast.parse(fpath.read_text(encoding="utf-8"))
         for node in ast.walk(tree):
             if isinstance(node, ast.Attribute) and node.attr in forbidden:
                 violations.append(f"{fpath.name}:{node.lineno}:.{node.attr}")
     # Verify Layer 1 axiom_core.py untouched stdlib-only
-    l1_path = REPO_ROOT / "occam_v3" / "axiom_core.py"
+    l1_path = REPO_ROOT / "occam_flow" / "layer1_axiom" / "axiom_core.py"
     l1_tree = ast.parse(l1_path.read_text(encoding="utf-8"))
     l1_mods = sorted({
         (n.module.split(".")[0] if isinstance(n, ast.ImportFrom) and n.module else a.name.split(".")[0])

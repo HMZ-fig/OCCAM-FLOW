@@ -1,0 +1,50 @@
+[
+  {
+    "id": "F1_pressure_oscillation_without_hysteresis",
+    "broken_condition": "delta_hyst=0.0, aggressive eta_w=120.0, weak LedgerJ damping b_act=0.05",
+    "stage1_base_mse": 0.253523,
+    "stage3_base_mse": 0.108066,
+    "eps_target": 0.120066,
+    "undamped_aggressive": {
+      "stage_flips_thrashing": 12,
+      "mean_online_mse": 0.122358,
+      "w_min_seen": 0.4722,
+      "w_max_seen": 33.965
+    },
+    "damped_hysteresis": {
+      "stage_flips_thrashing": 0,
+      "mean_online_mse": 0.11339,
+      "w_min_seen": 6.2896,
+      "w_max_seen": 7.0755
+    },
+    "mse_degradation_ratio": 1.079,
+    "verified_failure": true
+  },
+  {
+    "id": "F2_hard_bcore_ceiling_saturation",
+    "broken_condition": "Tight FlatBitPool B_core = 4,096 bits on W3_HardMultiTask_DMC",
+    "tight_b_core": 4096,
+    "tight_used_bits": 1368,
+    "tight_overflow": 0,
+    "tight_hit_ceiling": true,
+    "tight_stage": 1,
+    "tight_val_mse": 0.501951,
+    "full_b_core": 512000,
+    "full_used_bits": 99192,
+    "full_stage": 4,
+    "full_val_mse": 0.188193,
+    "verified_failure": true
+  },
+  {
+    "id": "F3_unclamped_noise_pressure_windup",
+    "broken_condition": "clamp_w_max=False over 120 ticks on irreducible Noisy-TV channel",
+    "irreducible_noise_mse": 1.001279,
+    "ticks": 120,
+    "w_clamped_final": 64.0,
+    "w_unclamped_final": 3187.2166,
+    "windup_ratio_unclamped_over_wmax": 49.8,
+    "ripr_b_lambda_certified_on_noise": 0.0,
+    "utility_with_ripr_even_under_unclamped_w": 0.0,
+    "verified_failure": true
+  }
+]

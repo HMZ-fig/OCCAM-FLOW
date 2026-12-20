@@ -38,9 +38,9 @@ for _p in (str(REPO_ROOT), str(REPO_ROOT / "benchmarks" / "primal_dual_scaling")
     if _p not in sys.path:
         sys.path.insert(0, _p)
 
-from occam_v3.axiom_core import FlatBitPool, FlowRecord, int4_packed_bits  # noqa: E402
-from occam_v3.carriage_deferral_gates import FactoredRefutationTicketGate  # noqa: E402
-from occam_v3.developmental_induction import (  # noqa: E402
+from occam_flow.layer1_axiom.axiom_core import FlatBitPool, FlowRecord, int4_packed_bits  # noqa: E402
+from occam_flow.layer2a_firewall.carriage_deferral import FactoredRefutationTicketGate  # noqa: E402
+from occam_flow.layer2b_induction.developmental_induction import (  # noqa: E402
     ActionGroupSwitchbackInducer,
     HorizonDemandSpectrum,
     PairedInteractionEscrowProber,

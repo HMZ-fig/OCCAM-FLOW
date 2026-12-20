@@ -1,0 +1,1655 @@
+{
+  "wave": "wave42-p2-official-dmc-closed-loop",
+  "smoke_mode": false,
+  "elapsed_sec": 173.63,
+  "architecture_audit": {
+    "occam_dmc_core_lines": 445,
+    "line_cap_450_ok": true,
+    "zero_qpos_qvel_physics_leak": true,
+    "banned_ast_hits": [],
+    "layer1_axiom_core_imports": [
+      "dataclasses",
+      "fractions",
+      "math"
+    ],
+    "layer1_stdlib_only_ok": true,
+    "wired_frozen_occam_symbols": [
+      "AtomicEdits",
+      "AutoMacroStepCalibrator",
+      "FlatBitPool",
+      "FlowRecord",
+      "Int4QuantizedDynamics",
+      "Layer2AdaptiveConfig",
+      "LedgerJ",
+      "LocalSNRNormalizer",
+      "RestartSupermartingaleR",
+      "assert_redlines_intact",
+      "int4_packed_bits",
+      "snapshot_redlines",
+      "solve_ripr"
+    ]
+  },
+  "proof_a_real_mujoco_cartpole_awakening": {
+    "n_seeds": 12,
+    "seeds": [
+      4240,
+      4241,
+      4242,
+      4243,
+      4244,
+      4245,
+      4246,
+      4247,
+      4248,
+      4249,
+      4250,
+      4251
+    ],
+    "legacy_1step_mse": {
+      "wake_rate": 0.0,
+      "mean_bits": 0.0,
+      "mean_k1_active_disp": 44.3665,
+      "mean_k1_local_snr": 0.2684,
+      "mean_H8_active_rgb_mse": 1235.118
+    },
+    "naive_no_ripr": {
+      "decoy_admission_rate": 1.0,
+      "mean_H8_active_rgb_mse": 1235.118
+    },
+    "occam_v3_macro_snr": {
+      "wake_rate": 1.0,
+      "selected_k_counts": {
+        "1": 0,
+        "2": 0,
+        "4": 4,
+        "8": 8
+      },
+      "decoy_admission_rate": 0.0,
+      "mean_used_bits": 784.0,
+      "mean_dyn_bits": 760.0,
+      "saccade_frozen_rate": 1.0,
+      "residual_d_res_intact_rate": 1.0,
+      "mean_H8_active_rgb_mse": 260.436,
+      "mse_reduction_vs_legacy": 4.743,
+      "mse_reduction_vs_naive": 4.743,
+      "wins_vs_legacy": 12,
+      "wilcoxon_p_vs_legacy": 0.000488,
+      "wilcoxon_p_vs_naive": 0.000488
+    },
+    "uncontrollable_negative_control": {
+      "n_seeds": 12,
+      "false_wake_count": 0,
+      "false_macro_count": 0,
+      "max_used_bits": 0,
+      "decoy_admission_rate": 0.0
+    },
+    "per_seed_connected": [
+      {
+        "seed": 4240,
+        "connected": true,
+        "noise_sigma": 0.0,
+        "legacy_1step_woke": false,
+        "legacy_1step_bits": 0,
+        "k1_active_disp": 0.3281,
+        "k1_local_snr": 0.2891,
+        "occam_controllable": true,
+        "occam_selected_k": 4,
+        "occam_cert_patches": [
+          27,
+          28,
+          35,
+          36,
+          43,
+          51,
+          52
+        ],
+        "occam_decoy_admitted": false,
+        "naive_decoy_admitted": true,
+        "occam_grown": true,
+        "occam_used_bits": 784,
+        "occam_dyn_bits": 760,
+        "occam_saccade_frozen": true,
+        "occam_residual_intact": true,
+        "h8_legacy_active_mse": 1252.803,
+        "h8_naive_active_mse": 1252.803,
+        "h8_occam_active_mse": 363.126
+      },
+      {
+        "seed": 4241,
+        "connected": true,
+        "noise_sigma": 0.0,
+        "legacy_1step_woke": false,
+        "legacy_1step_bits": 0,
+        "k1_active_disp": 0.6609,
+        "k1_local_snr": 0.3446,
+        "occam_controllable": true,
+        "occam_selected_k": 4,
+        "occam_cert_patches": [
+          27,
+          28,
+          35,
+          36,
+          43,
+          51,
+          52
+        ],
+        "occam_decoy_admitted": false,
+        "naive_decoy_admitted": true,
+        "occam_grown": true,
+        "occam_used_bits": 784,
+        "occam_dyn_bits": 760,
+        "occam_saccade_frozen": true,
+        "occam_residual_intact": true,
+        "h8_legacy_active_mse": 1236.262,
+        "h8_naive_active_mse": 1236.262,
+        "h8_occam_active_mse": 373.145
+      },
+      {
+        "seed": 4242,
+        "connected": true,
+        "noise_sigma": 0.0,
+        "legacy_1step_woke": false,
+        "legacy_1step_bits": 0,
+        "k1_active_disp": 0.6234,
+        "k1_local_snr": 0.3056,
+        "occam_controllable": true,
+        "occam_selected_k": 4,
+        "occam_cert_patches": [
+          27,
+          28,
+          35,
+          36,
+          43,
+          51,
+          52
+        ],
+        "occam_decoy_admitted": false,
+        "naive_decoy_admitted": true,
+        "occam_grown": true,
+        "occam_used_bits": 784,
+        "occam_dyn_bits": 760,
+        "occam_saccade_frozen": true,
+        "occam_residual_intact": true,
+        "h8_legacy_active_mse": 1243.463,
+        "h8_naive_active_mse": 1243.463,
+        "h8_occam_active_mse": 325.525
+      },
+      {
+        "seed": 4243,
+        "connected": true,
+        "noise_sigma": 0.0,
+        "legacy_1step_woke": false,
+        "legacy_1step_bits": 0,
+        "k1_active_disp": 0.6172,
+        "k1_local_snr": 0.3094,
+        "occam_controllable": true,
+        "occam_selected_k": 4,
+        "occam_cert_patches": [
+          27,
+          28,
+          35,
+          36,
+          43,
+          51,
+          52
+        ],
+        "occam_decoy_admitted": false,
+        "naive_decoy_admitted": true,
+        "occam_grown": true,
+        "occam_used_bits": 784,
+        "occam_dyn_bits": 760,
+        "occam_saccade_frozen": true,
+        "occam_residual_intact": true,
+        "h8_legacy_active_mse": 1238.687,
+        "h8_naive_active_mse": 1238.687,
+        "h8_occam_active_mse": 350.889
+      },
+      {
+        "seed": 4244,
+        "connected": true,
+        "noise_sigma": 0.0,
+        "legacy_1step_woke": false,
+        "legacy_1step_bits": 0,
+        "k1_active_disp": 0.6302,
+        "k1_local_snr": 0.2643,
+        "occam_controllable": true,
+        "occam_selected_k": 8,
+        "occam_cert_patches": [
+          27,
+          28,
+          35,
+          36,
+          43,
+          44,
+          51,
+          52,
+          59,
+          60
+        ],
+        "occam_decoy_admitted": false,
+        "naive_decoy_admitted": true,
+        "occam_grown": true,
+        "occam_used_bits": 784,
+        "occam_dyn_bits": 760,
+        "occam_saccade_frozen": true,
+        "occam_residual_intact": true,
+        "h8_legacy_active_mse": 1231.452,
+        "h8_naive_active_mse": 1231.452,
+        "h8_occam_active_mse": 236.821
+      },
+      {
+        "seed": 4245,
+        "connected": true,
+        "noise_sigma": 0.0,
+        "legacy_1step_woke": false,
+        "legacy_1step_bits": 0,
+        "k1_active_disp": 102.0,
+        "k1_local_snr": 0.2667,
+        "occam_controllable": true,
+        "occam_selected_k": 8,
+        "occam_cert_patches": [
+          27,
+          28,
+          35,
+          36,
+          43,
+          44,
+          51,
+          52,
+          59,
+          60
+        ],
+        "occam_decoy_admitted": false,
+        "naive_decoy_admitted": true,
+        "occam_grown": true,
+        "occam_used_bits": 784,
+        "occam_dyn_bits": 760,
+        "occam_saccade_frozen": true,
+        "occam_residual_intact": true,
+        "h8_legacy_active_mse": 1225.347,
+        "h8_naive_active_mse": 1225.347,
+        "h8_occam_active_mse": 171.52
+      },
+      {
+        "seed": 4246,
+        "connected": true,
+        "noise_sigma": 0.0,
+        "legacy_1step_woke": false,
+        "legacy_1step_bits": 0,
+        "k1_active_disp": 102.0,
+        "k1_local_snr": 0.2837,
+        "occam_controllable": true,
+        "occam_selected_k": 8,
+        "occam_cert_patches": [
+          27,
+          28,
+          35,
+          36,
+          43,
+          44,
+          51,
+          52,
+          59,
+          60
+        ],
+        "occam_decoy_admitted": false,
+        "naive_decoy_admitted": true,
+        "occam_grown": true,
+        "occam_used_bits": 784,
+        "occam_dyn_bits": 760,
+        "occam_saccade_frozen": true,
+        "occam_residual_intact": true,
+        "h8_legacy_active_mse": 1235.102,
+        "h8_naive_active_mse": 1235.102,
+        "h8_occam_active_mse": 228.661
+      },
+      {
+        "seed": 4247,
+        "connected": true,
+        "noise_sigma": 0.0,
+        "legacy_1step_woke": false,
+        "legacy_1step_bits": 0,
+        "k1_active_disp": 102.0,
+        "k1_local_snr": 0.2424,
+        "occam_controllable": true,
+        "occam_selected_k": 8,
+        "occam_cert_patches": [
+          27,
+          28,
+          35,
+          36,
+          43,
+          44,
+          51,
+          52,
+          59,
+          60
+        ],
+        "occam_decoy_admitted": false,
+        "naive_decoy_admitted": true,
+        "occam_grown": true,
+        "occam_used_bits": 784,
+        "occam_dyn_bits": 760,
+        "occam_saccade_frozen": true,
+        "occam_residual_intact": true,
+        "h8_legacy_active_mse": 1240.095,
+        "h8_naive_active_mse": 1240.095,
+        "h8_occam_active_mse": 256.586
+      },
+      {
+        "seed": 4248,
+        "connected": true,
+        "noise_sigma": 0.0,
+        "legacy_1step_woke": false,
+        "legacy_1step_bits": 0,
+        "k1_active_disp": 40.0078,
+        "k1_local_snr": 0.212,
+        "occam_controllable": true,
+        "occam_selected_k": 8,
+        "occam_cert_patches": [
+          27,
+          28,
+          35,
+          36,
+          43,
+          44,
+          51,
+          52,
+          59,
+          60
+        ],
+        "occam_decoy_admitted": false,
+        "naive_decoy_admitted": true,
+        "occam_grown": true,
+        "occam_used_bits": 784,
+        "occam_dyn_bits": 760,
+        "occam_saccade_frozen": true,
+        "occam_residual_intact": true,
+        "h8_legacy_active_mse": 1229.372,
+        "h8_naive_active_mse": 1229.372,
+        "h8_occam_active_mse": 191.819
+      },
+      {
+        "seed": 4249,
+        "connected": true,
+        "noise_sigma": 0.0,
+        "legacy_1step_woke": false,
+        "legacy_1step_bits": 0,
+        "k1_active_disp": 41.6276,
+        "k1_local_snr": 0.2256,
+        "occam_controllable": true,
+        "occam_selected_k": 8,
+        "occam_cert_patches": [
+          27,
+          28,
+          35,
+          36,
+          43,
+          44,
+          51,
+          52,
+          59,
+          60
+        ],
+        "occam_decoy_admitted": false,
+        "naive_decoy_admitted": true,
+        "occam_grown": true,
+        "occam_used_bits": 784,
+        "occam_dyn_bits": 760,
+        "occam_saccade_frozen": true,
+        "occam_residual_intact": true,
+        "h8_legacy_active_mse": 1223.508,
+        "h8_naive_active_mse": 1223.508,
+        "h8_occam_active_mse": 231.773
+      },
+      {
+        "seed": 4250,
+        "connected": true,
+        "noise_sigma": 0.0,
+        "legacy_1step_woke": false,
+        "legacy_1step_bits": 0,
+        "k1_active_disp": 102.0,
+        "k1_local_snr": 0.2614,
+        "occam_controllable": true,
+        "occam_selected_k": 8,
+        "occam_cert_patches": [
+          27,
+          28,
+          35,
+          36,
+          43,
+          44,
+          51,
+          52,
+          59,
+          60
+        ],
+        "occam_decoy_admitted": false,
+        "naive_decoy_admitted": true,
+        "occam_grown": true,
+        "occam_used_bits": 784,
+        "occam_dyn_bits": 760,
+        "occam_saccade_frozen": true,
+        "occam_residual_intact": true,
+        "h8_legacy_active_mse": 1228.86,
+        "h8_naive_active_mse": 1228.86,
+        "h8_occam_active_mse": 169.258
+      },
+      {
+        "seed": 4251,
+        "connected": true,
+        "noise_sigma": 0.0,
+        "legacy_1step_woke": false,
+        "legacy_1step_bits": 0,
+        "k1_active_disp": 39.9024,
+        "k1_local_snr": 0.2163,
+        "occam_controllable": true,
+        "occam_selected_k": 8,
+        "occam_cert_patches": [
+          27,
+          28,
+          35,
+          36,
+          43,
+          44,
+          51,
+          52,
+          59,
+          60
+        ],
+        "occam_decoy_admitted": false,
+        "naive_decoy_admitted": true,
+        "occam_grown": true,
+        "occam_used_bits": 784,
+        "occam_dyn_bits": 760,
+        "occam_saccade_frozen": true,
+        "occam_residual_intact": true,
+        "h8_legacy_active_mse": 1236.468,
+        "h8_naive_active_mse": 1236.468,
+        "h8_occam_active_mse": 226.108
+      }
+    ]
+  },
+  "proof_b_official_dmc_closed_loop_mpc": {
+    "reacher/easy": {
+      "R1_Clean": {
+        "n_seeds": 12,
+        "occam_on_mean": 406.67,
+        "occam_on_std": 223.04,
+        "occam_on_median": 543.0,
+        "occam_off_mean": 388.75,
+        "occam_off_std": 240.06,
+        "occam_off_median": 550.5,
+        "random_mean": 9.08,
+        "random_std": 20.31,
+        "wins_on_vs_off": 2,
+        "ties_on_vs_off": 5,
+        "wilcoxon_p_on_vs_off": 0.890625,
+        "wilcoxon_p_on_vs_random": 0.001953,
+        "occam_on_refute_rate": 0.1667,
+        "occam_on_mean_refutes": 0.17,
+        "occam_on_decoy_rate": 0.0,
+        "occam_off_decoy_rate": 0.0,
+        "occam_on_mean_bits": 88.0,
+        "occam_off_mean_bits": 88.0,
+        "target_occluded_seeds": [],
+        "per_seed": [
+          {
+            "seed": 4240,
+            "on": 88.0,
+            "off": 0.0,
+            "rand": 0.0,
+            "refs": 1,
+            "ref_steps": [
+              42
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4241,
+            "on": 547.0,
+            "off": 552.0,
+            "rand": 0.0,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4242,
+            "on": 484.0,
+            "off": 500.0,
+            "rand": 0.0,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4243,
+            "on": 551.0,
+            "off": 552.0,
+            "rand": 55.0,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4244,
+            "on": 564.0,
+            "off": 569.0,
+            "rand": 0.0,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4245,
+            "on": 563.0,
+            "off": 563.0,
+            "rand": 54.0,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4246,
+            "on": 410.0,
+            "off": 246.0,
+            "rand": 0.0,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4247,
+            "on": 0.0,
+            "off": 0.0,
+            "rand": 0.0,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4248,
+            "on": 539.0,
+            "off": 549.0,
+            "rand": 0.0,
+            "refs": 1,
+            "ref_steps": [
+              63
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4249,
+            "on": 0.0,
+            "off": 0.0,
+            "rand": 0.0,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4250,
+            "on": 571.0,
+            "off": 571.0,
+            "rand": 0.0,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4251,
+            "on": 563.0,
+            "off": 563.0,
+            "rand": 0.0,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          }
+        ]
+      },
+      "R2_NoisyTV_SwitchingMirror": {
+        "n_seeds": 12,
+        "occam_on_mean": 409.83,
+        "occam_on_std": 226.89,
+        "occam_on_median": 551.0,
+        "occam_off_mean": 3.17,
+        "occam_off_std": 4.43,
+        "occam_off_median": 0.0,
+        "random_mean": 9.08,
+        "random_std": 20.31,
+        "wins_on_vs_off": 11,
+        "ties_on_vs_off": 1,
+        "wilcoxon_p_on_vs_off": 0.000977,
+        "wilcoxon_p_on_vs_random": 0.000977,
+        "occam_on_refute_rate": 0.1667,
+        "occam_on_mean_refutes": 0.17,
+        "occam_on_decoy_rate": 0.0,
+        "occam_off_decoy_rate": 1.0,
+        "occam_on_mean_bits": 88.0,
+        "occam_off_mean_bits": 88.0,
+        "target_occluded_seeds": [
+          4250
+        ],
+        "per_seed": [
+          {
+            "seed": 4240,
+            "on": 30.0,
+            "off": 0.0,
+            "rand": 0.0,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4241,
+            "on": 556.0,
+            "off": 0.0,
+            "rand": 0.0,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4242,
+            "on": 476.0,
+            "off": 0.0,
+            "rand": 0.0,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4243,
+            "on": 554.0,
+            "off": 0.0,
+            "rand": 55.0,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4244,
+            "on": 567.0,
+            "off": 4.0,
+            "rand": 0.0,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4245,
+            "on": 562.0,
+            "off": 9.0,
+            "rand": 54.0,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4246,
+            "on": 456.0,
+            "off": 0.0,
+            "rand": 0.0,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4247,
+            "on": 35.0,
+            "off": 0.0,
+            "rand": 0.0,
+            "refs": 1,
+            "ref_steps": [
+              24
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4248,
+            "on": 548.0,
+            "off": 13.0,
+            "rand": 0.0,
+            "refs": 1,
+            "ref_steps": [
+              62
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4249,
+            "on": 0.0,
+            "off": 0.0,
+            "rand": 0.0,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4250,
+            "on": 571.0,
+            "off": 9.0,
+            "rand": 0.0,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": true
+          },
+          {
+            "seed": 4251,
+            "on": 563.0,
+            "off": 3.0,
+            "rand": 0.0,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          }
+        ]
+      },
+      "R3_ActionGaugeFlip": {
+        "n_seeds": 12,
+        "occam_on_mean": 238.17,
+        "occam_on_std": 210.22,
+        "occam_on_median": 218.5,
+        "occam_off_mean": 4.5,
+        "occam_off_std": 13.76,
+        "occam_off_median": 0.0,
+        "random_mean": 11.67,
+        "random_std": 19.51,
+        "wins_on_vs_off": 10,
+        "ties_on_vs_off": 2,
+        "wilcoxon_p_on_vs_off": 0.001953,
+        "wilcoxon_p_on_vs_random": 0.001953,
+        "occam_on_refute_rate": 1.0,
+        "occam_on_mean_refutes": 1.08,
+        "occam_on_decoy_rate": 0.0,
+        "occam_off_decoy_rate": 0.0,
+        "occam_on_mean_bits": 88.0,
+        "occam_off_mean_bits": 88.0,
+        "target_occluded_seeds": [],
+        "per_seed": [
+          {
+            "seed": 4240,
+            "on": 32.0,
+            "off": 0.0,
+            "rand": 0.0,
+            "refs": 2,
+            "ref_steps": [
+              17,
+              210
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4241,
+            "on": 27.0,
+            "off": 0.0,
+            "rand": 26.0,
+            "refs": 1,
+            "ref_steps": [
+              19
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4242,
+            "on": 466.0,
+            "off": 0.0,
+            "rand": 49.0,
+            "refs": 1,
+            "ref_steps": [
+              18
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4243,
+            "on": 514.0,
+            "off": 0.0,
+            "rand": 0.0,
+            "refs": 1,
+            "ref_steps": [
+              17
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4244,
+            "on": 433.0,
+            "off": 0.0,
+            "rand": 0.0,
+            "refs": 1,
+            "ref_steps": [
+              19
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4245,
+            "on": 457.0,
+            "off": 4.0,
+            "rand": 0.0,
+            "refs": 1,
+            "ref_steps": [
+              17
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4246,
+            "on": 343.0,
+            "off": 50.0,
+            "rand": 0.0,
+            "refs": 1,
+            "ref_steps": [
+              17
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4247,
+            "on": 0.0,
+            "off": 0.0,
+            "rand": 0.0,
+            "refs": 1,
+            "ref_steps": [
+              17
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4248,
+            "on": 41.0,
+            "off": 0.0,
+            "rand": 0.0,
+            "refs": 1,
+            "ref_steps": [
+              17
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4249,
+            "on": 0.0,
+            "off": 0.0,
+            "rand": 0.0,
+            "refs": 1,
+            "ref_steps": [
+              17
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4250,
+            "on": 94.0,
+            "off": 0.0,
+            "rand": 10.0,
+            "refs": 1,
+            "ref_steps": [
+              17
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4251,
+            "on": 451.0,
+            "off": 0.0,
+            "rand": 55.0,
+            "refs": 1,
+            "ref_steps": [
+              18
+            ],
+            "occl": false
+          }
+        ]
+      },
+      "R4_MidEpisodeGravityShift": {
+        "n_seeds": 12,
+        "occam_on_mean": 306.08,
+        "occam_on_std": 180.2,
+        "occam_on_median": 379.5,
+        "occam_off_mean": 332.17,
+        "occam_off_std": 205.41,
+        "occam_off_median": 413.0,
+        "random_mean": 3.42,
+        "random_std": 6.21,
+        "wins_on_vs_off": 6,
+        "ties_on_vs_off": 1,
+        "wilcoxon_p_on_vs_off": 0.764648,
+        "wilcoxon_p_on_vs_random": 0.000977,
+        "occam_on_refute_rate": 0.8333,
+        "occam_on_mean_refutes": 0.83,
+        "occam_on_decoy_rate": 0.0,
+        "occam_off_decoy_rate": 0.0,
+        "occam_on_mean_bits": 88.0,
+        "occam_off_mean_bits": 88.0,
+        "target_occluded_seeds": [],
+        "per_seed": [
+          {
+            "seed": 4240,
+            "on": 395.0,
+            "off": 394.0,
+            "rand": 0.0,
+            "refs": 1,
+            "ref_steps": [
+              42
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4241,
+            "on": 555.0,
+            "off": 552.0,
+            "rand": 13.0,
+            "refs": 1,
+            "ref_steps": [
+              128
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4242,
+            "on": 504.0,
+            "off": 510.0,
+            "rand": 0.0,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4243,
+            "on": 388.0,
+            "off": 485.0,
+            "rand": 0.0,
+            "refs": 1,
+            "ref_steps": [
+              107
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4244,
+            "on": 175.0,
+            "off": 179.0,
+            "rand": 0.0,
+            "refs": 1,
+            "ref_steps": [
+              109
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4245,
+            "on": 476.0,
+            "off": 432.0,
+            "rand": 20.0,
+            "refs": 1,
+            "ref_steps": [
+              113
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4246,
+            "on": 116.0,
+            "off": 24.0,
+            "rand": 0.0,
+            "refs": 1,
+            "ref_steps": [
+              115
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4247,
+            "on": 0.0,
+            "off": 0.0,
+            "rand": 0.0,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4248,
+            "on": 449.0,
+            "off": 438.0,
+            "rand": 3.0,
+            "refs": 1,
+            "ref_steps": [
+              63
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4249,
+            "on": 69.0,
+            "off": 27.0,
+            "rand": 0.0,
+            "refs": 1,
+            "ref_steps": [
+              112
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4250,
+            "on": 371.0,
+            "off": 564.0,
+            "rand": 0.0,
+            "refs": 1,
+            "ref_steps": [
+              114
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4251,
+            "on": 175.0,
+            "off": 381.0,
+            "rand": 5.0,
+            "refs": 1,
+            "ref_steps": [
+              116
+            ],
+            "occl": false
+          }
+        ]
+      }
+    },
+    "cartpole/swingup": {
+      "R1_Clean": {
+        "n_seeds": 12,
+        "occam_on_mean": 427.34,
+        "occam_on_std": 227.11,
+        "occam_on_median": 497.13,
+        "occam_off_mean": 455.07,
+        "occam_off_std": 198.31,
+        "occam_off_median": 497.13,
+        "random_mean": 75.76,
+        "random_std": 58.4,
+        "wins_on_vs_off": 0,
+        "ties_on_vs_off": 9,
+        "wilcoxon_p_on_vs_off": 0.25,
+        "wilcoxon_p_on_vs_random": 0.002441,
+        "occam_on_refute_rate": 0.25,
+        "occam_on_mean_refutes": 0.33,
+        "occam_on_decoy_rate": 0.0,
+        "occam_off_decoy_rate": 0.0,
+        "occam_on_mean_bits": 72.0,
+        "occam_off_mean_bits": 64.0,
+        "target_occluded_seeds": [],
+        "per_seed": [
+          {
+            "seed": 4240,
+            "on": 616.037,
+            "off": 616.037,
+            "rand": 98.434,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4241,
+            "on": 600.271,
+            "off": 600.271,
+            "rand": 19.341,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4242,
+            "on": 506.556,
+            "off": 506.556,
+            "rand": 83.265,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4243,
+            "on": 508.657,
+            "off": 508.657,
+            "rand": 39.961,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4244,
+            "on": 764.191,
+            "off": 764.191,
+            "rand": 21.762,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4245,
+            "on": 204.109,
+            "off": 204.109,
+            "rand": 25.812,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4246,
+            "on": 487.711,
+            "off": 487.711,
+            "rand": 57.171,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4247,
+            "on": 755.467,
+            "off": 755.467,
+            "rand": 44.004,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4248,
+            "on": 201.68,
+            "off": 277.507,
+            "rand": 77.126,
+            "refs": 1,
+            "ref_steps": [
+              143
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4249,
+            "on": 185.222,
+            "off": 298.308,
+            "rand": 193.525,
+            "refs": 2,
+            "ref_steps": [
+              61,
+              193
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4250,
+            "on": 176.842,
+            "off": 176.842,
+            "rand": 51.828,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4251,
+            "on": 121.356,
+            "off": 265.216,
+            "rand": 196.931,
+            "refs": 1,
+            "ref_steps": [
+              21
+            ],
+            "occl": false
+          }
+        ]
+      },
+      "R2_NoisyTV_SwitchingMirror": {
+        "n_seeds": 12,
+        "occam_on_mean": 326.12,
+        "occam_on_std": 136.08,
+        "occam_on_median": 322.14,
+        "occam_off_mean": 74.45,
+        "occam_off_std": 71.76,
+        "occam_off_median": 58.73,
+        "random_mean": 75.76,
+        "random_std": 58.4,
+        "wins_on_vs_off": 11,
+        "ties_on_vs_off": 0,
+        "wilcoxon_p_on_vs_off": 0.000977,
+        "wilcoxon_p_on_vs_random": 0.000488,
+        "occam_on_refute_rate": 0.5,
+        "occam_on_mean_refutes": 0.58,
+        "occam_on_decoy_rate": 0.0,
+        "occam_off_decoy_rate": 1.0,
+        "occam_on_mean_bits": 61.3,
+        "occam_off_mean_bits": 64.0,
+        "target_occluded_seeds": [],
+        "per_seed": [
+          {
+            "seed": 4240,
+            "on": 261.286,
+            "off": 0.564,
+            "rand": 98.434,
+            "refs": 1,
+            "ref_steps": [
+              109
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4241,
+            "on": 301.726,
+            "off": 166.973,
+            "rand": 19.341,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4242,
+            "on": 385.367,
+            "off": 0.672,
+            "rand": 83.265,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4243,
+            "on": 454.954,
+            "off": 1.925,
+            "rand": 39.961,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4244,
+            "on": 673.974,
+            "off": 37.757,
+            "rand": 21.762,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4245,
+            "on": 244.202,
+            "off": 3.895,
+            "rand": 25.812,
+            "refs": 2,
+            "ref_steps": [
+              45,
+              208
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4246,
+            "on": 342.564,
+            "off": 2.001,
+            "rand": 57.171,
+            "refs": 1,
+            "ref_steps": [
+              244
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4247,
+            "on": 346.741,
+            "off": 170.287,
+            "rand": 44.004,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4248,
+            "on": 208.243,
+            "off": 79.713,
+            "rand": 77.126,
+            "refs": 1,
+            "ref_steps": [
+              93
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4249,
+            "on": 221.426,
+            "off": 105.705,
+            "rand": 193.525,
+            "refs": 1,
+            "ref_steps": [
+              120
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4250,
+            "on": 118.19,
+            "off": 161.279,
+            "rand": 51.828,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4251,
+            "on": 354.807,
+            "off": 162.631,
+            "rand": 196.931,
+            "refs": 1,
+            "ref_steps": [
+              21
+            ],
+            "occl": false
+          }
+        ]
+      },
+      "R3_ActionGaugeFlip": {
+        "n_seeds": 12,
+        "occam_on_mean": 182.07,
+        "occam_on_std": 81.73,
+        "occam_on_median": 160.7,
+        "occam_off_mean": 78.06,
+        "occam_off_std": 31.49,
+        "occam_off_median": 73.88,
+        "random_mean": 76.29,
+        "random_std": 56.49,
+        "wins_on_vs_off": 10,
+        "ties_on_vs_off": 2,
+        "wilcoxon_p_on_vs_off": 0.001953,
+        "wilcoxon_p_on_vs_random": 0.002441,
+        "occam_on_refute_rate": 0.8333,
+        "occam_on_mean_refutes": 0.92,
+        "occam_on_decoy_rate": 0.0,
+        "occam_off_decoy_rate": 0.0,
+        "occam_on_mean_bits": 72.0,
+        "occam_off_mean_bits": 64.0,
+        "target_occluded_seeds": [],
+        "per_seed": [
+          {
+            "seed": 4240,
+            "on": 237.808,
+            "off": 39.463,
+            "rand": 78.56,
+            "refs": 1,
+            "ref_steps": [
+              7
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4241,
+            "on": 291.463,
+            "off": 45.769,
+            "rand": 44.66,
+            "refs": 1,
+            "ref_steps": [
+              7
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4242,
+            "on": 165.248,
+            "off": 65.03,
+            "rand": 82.726,
+            "refs": 1,
+            "ref_steps": [
+              7
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4243,
+            "on": 215.292,
+            "off": 114.636,
+            "rand": 35.342,
+            "refs": 1,
+            "ref_steps": [
+              7
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4244,
+            "on": 244.179,
+            "off": 106.376,
+            "rand": 19.072,
+            "refs": 1,
+            "ref_steps": [
+              7
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4245,
+            "on": 30.263,
+            "off": 30.263,
+            "rand": 26.44,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4246,
+            "on": 156.161,
+            "off": 51.554,
+            "rand": 59.442,
+            "refs": 1,
+            "ref_steps": [
+              6
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4247,
+            "on": 155.279,
+            "off": 102.502,
+            "rand": 48.325,
+            "refs": 1,
+            "ref_steps": [
+              7
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4248,
+            "on": 132.314,
+            "off": 131.677,
+            "rand": 85.241,
+            "refs": 2,
+            "ref_steps": [
+              7,
+              135
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4249,
+            "on": 326.337,
+            "off": 72.38,
+            "rand": 189.573,
+            "refs": 1,
+            "ref_steps": [
+              7
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4250,
+            "on": 75.374,
+            "off": 75.374,
+            "rand": 47.394,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4251,
+            "on": 155.093,
+            "off": 101.675,
+            "rand": 198.748,
+            "refs": 1,
+            "ref_steps": [
+              10
+            ],
+            "occl": false
+          }
+        ]
+      },
+      "R4_MidEpisodeGravityShift": {
+        "n_seeds": 12,
+        "occam_on_mean": 222.06,
+        "occam_on_std": 80.84,
+        "occam_on_median": 193.01,
+        "occam_off_mean": 259.27,
+        "occam_off_std": 84.32,
+        "occam_off_median": 236.66,
+        "random_mean": 36.18,
+        "random_std": 14.06,
+        "wins_on_vs_off": 1,
+        "ties_on_vs_off": 3,
+        "wilcoxon_p_on_vs_off": 0.007812,
+        "wilcoxon_p_on_vs_random": 0.000488,
+        "occam_on_refute_rate": 0.75,
+        "occam_on_mean_refutes": 0.75,
+        "occam_on_decoy_rate": 0.0,
+        "occam_off_decoy_rate": 0.0,
+        "occam_on_mean_bits": 66.7,
+        "occam_off_mean_bits": 64.0,
+        "target_occluded_seeds": [],
+        "per_seed": [
+          {
+            "seed": 4240,
+            "on": 222.281,
+            "off": 236.913,
+            "rand": 25.461,
+            "refs": 1,
+            "ref_steps": [
+              174
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4241,
+            "on": 216.357,
+            "off": 263.642,
+            "rand": 26.91,
+            "refs": 1,
+            "ref_steps": [
+              151
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4242,
+            "on": 184.976,
+            "off": 184.976,
+            "rand": 36.348,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4243,
+            "on": 295.719,
+            "off": 292.815,
+            "rand": 62.043,
+            "refs": 1,
+            "ref_steps": [
+              204
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4244,
+            "on": 338.236,
+            "off": 342.515,
+            "rand": 47.042,
+            "refs": 1,
+            "ref_steps": [
+              202
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4245,
+            "on": 160.049,
+            "off": 236.401,
+            "rand": 18.882,
+            "refs": 1,
+            "ref_steps": [
+              103
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4246,
+            "on": 181.505,
+            "off": 181.505,
+            "rand": 39.011,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4247,
+            "on": 413.344,
+            "off": 469.3,
+            "rand": 28.296,
+            "refs": 1,
+            "ref_steps": [
+              197
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4248,
+            "on": 201.05,
+            "off": 224.377,
+            "rand": 37.861,
+            "refs": 1,
+            "ref_steps": [
+              139
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4249,
+            "on": 140.849,
+            "off": 201.282,
+            "rand": 49.976,
+            "refs": 1,
+            "ref_steps": [
+              61
+            ],
+            "occl": false
+          },
+          {
+            "seed": 4250,
+            "on": 151.811,
+            "off": 151.811,
+            "rand": 11.538,
+            "refs": 0,
+            "ref_steps": [],
+            "occl": false
+          },
+          {
+            "seed": 4251,
+            "on": 158.506,
+            "off": 325.709,
+            "rand": 50.823,
+            "refs": 1,
+            "ref_steps": [
+              21
+            ],
+            "occl": false
+          }
+        ]
+      }
+    }
+  },
+  "failures_preview": {
+    "F1_reacher_hard_on_mean": 276.0,
+    "F1_cheetah_run_on_mean": 11.42,
+    "F2_sigma80_ripr_cert_rate": 0.0,
+    "F3_reacher_r2_occluded_count": 1
+  }
+}

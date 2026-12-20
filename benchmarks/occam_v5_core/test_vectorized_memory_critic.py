@@ -30,12 +30,12 @@ REPO_ROOT = HERE.parents[1]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
-from occam_v5.immutable_kernel import ImmutableKernel  # noqa: E402
-from occam_v5.vectorized_memory_critic import (  # noqa: E402
+from occam_flow.v5.immutable_kernel import ImmutableKernel  # noqa: E402
+from occam_flow.v5.vectorized_memory_critic import (  # noqa: E402
     VectorizedEpisodicArena,
     VectorizedTDLambdaCritic,
 )
-from occam_v5.world_model_v5 import BilledEpisodicCell  # noqa: E402
+from occam_flow.v5.world_model_v5 import BilledEpisodicCell  # noqa: E402
 
 
 # =============================================================================

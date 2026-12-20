@@ -11,7 +11,7 @@ import sys
 import numpy as np
 from scipy.ndimage import binary_dilation, label
 
-_W40 = Path(__file__).resolve().parents[2]
+_W40 = Path(__file__).resolve().parents[2] / "wave40-modular-occam-v3"
 if str(_W40) not in sys.path:
     sys.path.insert(0, str(_W40))
 

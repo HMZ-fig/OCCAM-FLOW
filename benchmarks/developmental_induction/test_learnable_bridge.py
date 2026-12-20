@@ -27,7 +27,7 @@ HERE = Path(__file__).resolve().parent
 REPO_ROOT = HERE.parents[1]
 sys.path.insert(0, str(REPO_ROOT))
 
-from occam_v3.learnable_bridge import (  # noqa: E402
+from occam_flow.layer2b_induction.learnable_bridge import (  # noqa: E402
     LearnableDampingPriceController,
     LearnableNoiseScaleGainMeter,
     SoftCutAdjacencyBridge,

@@ -1,0 +1,265 @@
+{
+  "track": "g3-meta-maintained-theory-tower-kernel",
+  "failures": [
+    {
+      "id": "F1_meta_referee_unbounded_self_edit",
+      "mechanism": "Breaking Proposer/Referee separation by letting Meta relax Referee thresholds/rivals on high-raw-MI decoys triggers immediate runaway self-deception.",
+      "n_seeds": 64,
+      "overall_decoy_admission_rate": {
+        "mean": 0.962402,
+        "ci95": 0.019504
+      },
+      "post_collapse_decoy_admission_rate": {
+        "mean": 0.976364,
+        "ci95": 0.016676
+      },
+      "true_causal_discovery_rate": {
+        "mean": 0.030518,
+        "ci95": 0.014809
+      },
+      "mean_round_of_collapse": 0.984375,
+      "threshold_only_relaxation_false_rate": {
+        "mean": 0.523682,
+        "ci95": 0.061655
+      },
+      "threshold_only_relaxation_decoy_rate": {
+        "mean": 0.043701,
+        "ci95": 0.028988
+      },
+      "locked_referee_baseline_decoy_rate": 0.0
+    },
+    {
+      "id": "F2_meta_overhead_on_trivial_stationary_world",
+      "mechanism": "On a trivial stationary 1-level world, Meta bit-rent (48b->24b + tower overhead) and single-path fork warmup create a strict break-even horizon T* below which static 1-level law beats Meta (and permanent negative delta vs an oracle-matched 6b L0 law).",
+      "exact_analytical_T_star_vs_static_L1": 56,
+      "exact_steady_saving_per_tick_vs_static_L1": "121/625",
+      "exact_warmup_overhead_vs_static_L1": "53963/10000",
+      "empirical_first_positive_horizon_T": 56,
+      "oracle_L0_permanent_rent_penalty_per_tick": "261/2500",
+      "horizon_curve": {
+        "4": {
+          "delta_vs_static_L1_mean": -0.357588,
+          "delta_vs_static_L1_ci95": 0.017352,
+          "delta_vs_oracle_static_L0_mean": -1.549588,
+          "delta_vs_oracle_static_L0_ci95": 0.017352
+        },
+        "8": {
+          "delta_vs_static_L1_mean": -0.568488,
+          "delta_vs_static_L1_ci95": 0.083732,
+          "delta_vs_oracle_static_L0_mean": -2.952488,
+          "delta_vs_oracle_static_L0_ci95": 0.083732
+        },
+        "12": {
+          "delta_vs_static_L1_mean": -0.719263,
+          "delta_vs_static_L1_ci95": 0.135327,
+          "delta_vs_oracle_static_L0_mean": -4.295262,
+          "delta_vs_oracle_static_L0_ci95": 0.135327
+        },
+        "16": {
+          "delta_vs_static_L1_mean": -1.2856,
+          "delta_vs_static_L1_ci95": 0.331025,
+          "delta_vs_oracle_static_L0_mean": -6.0536,
+          "delta_vs_oracle_static_L0_ci95": 0.331025
+        },
+        "20": {
+          "delta_vs_static_L1_mean": -2.761325,
+          "delta_vs_static_L1_ci95": 0.448025,
+          "delta_vs_oracle_static_L0_mean": -8.721325,
+          "delta_vs_oracle_static_L0_ci95": 0.448025
+        },
+        "24": {
+          "delta_vs_static_L1_mean": -3.49085,
+          "delta_vs_static_L1_ci95": 0.430611,
+          "delta_vs_oracle_static_L0_mean": -10.64285,
+          "delta_vs_oracle_static_L0_ci95": 0.430611
+        },
+        "32": {
+          "delta_vs_static_L1_mean": -4.5808,
+          "delta_vs_static_L1_ci95": 0.479398,
+          "delta_vs_oracle_static_L0_mean": -14.1168,
+          "delta_vs_oracle_static_L0_ci95": 0.479398
+        },
+        "40": {
+          "delta_vs_static_L1_mean": -3.168388,
+          "delta_vs_static_L1_ci95": 0.701888,
+          "delta_vs_oracle_static_L0_mean": -15.088387,
+          "delta_vs_oracle_static_L0_ci95": 0.701888
+        },
+        "56": {
+          "delta_vs_static_L1_mean": 0.153163,
+          "delta_vs_static_L1_ci95": 0.518645,
+          "delta_vs_oracle_static_L0_mean": -16.534837,
+          "delta_vs_oracle_static_L0_ci95": 0.518645
+        },
+        "72": {
+          "delta_vs_static_L1_mean": 3.077775,
+          "delta_vs_static_L1_ci95": 0.726261,
+          "delta_vs_oracle_static_L0_mean": -18.378225,
+          "delta_vs_oracle_static_L0_ci95": 0.726261
+        },
+        "100": {
+          "delta_vs_static_L1_mean": 8.777138,
+          "delta_vs_static_L1_ci95": 0.652906,
+          "delta_vs_oracle_static_L0_mean": -21.022862,
+          "delta_vs_oracle_static_L0_ci95": 0.652906
+        }
+      }
+    },
+    {
+      "id": "F3_cascading_tower_misdispatch_under_adversarial_flicker",
+      "mechanism": "Adversarial domain flicker with half-period P <= R-guard revocation + wake-up window induces anti-phase misdispatch, degrading Meta strictly below a static safe multi-scale baseline on both accuracy and net payoff.",
+      "exact_r_guard_window_fresh_ticks": 2,
+      "exact_r_guard_window_mature_ticks": 4,
+      "flicker_payoff_crossover_P_star": 36,
+      "flicker_acc_recovery_P_star": null,
+      "horizon_ticks": 192,
+      "n_seeds": 64,
+      "period_sweep": {
+        "2": {
+          "delta_payoff_vs_static": {
+            "mean": -62.786525,
+            "ci95": 4.604399
+          },
+          "delta_acc_vs_static": {
+            "mean": -0.243978,
+            "ci95": 0.008741
+          },
+          "occam_acc": 0.70638,
+          "static_acc": 0.950358
+        },
+        "3": {
+          "delta_payoff_vs_static": {
+            "mean": -54.262875,
+            "ci95": 4.348306
+          },
+          "delta_acc_vs_static": {
+            "mean": -0.226725,
+            "ci95": 0.008169
+          },
+          "occam_acc": 0.728516,
+          "static_acc": 0.955241
+        },
+        "4": {
+          "delta_payoff_vs_static": {
+            "mean": -54.502737,
+            "ci95": 3.996175
+          },
+          "delta_acc_vs_static": {
+            "mean": -0.228109,
+            "ci95": 0.007599
+          },
+          "occam_acc": 0.7229,
+          "static_acc": 0.951009
+        },
+        "5": {
+          "delta_payoff_vs_static": {
+            "mean": -54.756275,
+            "ci95": 4.268854
+          },
+          "delta_acc_vs_static": {
+            "mean": -0.228353,
+            "ci95": 0.008039
+          },
+          "occam_acc": 0.722087,
+          "static_acc": 0.950439
+        },
+        "6": {
+          "delta_payoff_vs_static": {
+            "mean": -59.6544,
+            "ci95": 4.936382
+          },
+          "delta_acc_vs_static": {
+            "mean": -0.236979,
+            "ci95": 0.009366
+          },
+          "occam_acc": 0.713623,
+          "static_acc": 0.950602
+        },
+        "8": {
+          "delta_payoff_vs_static": {
+            "mean": -58.604025,
+            "ci95": 4.106469
+          },
+          "delta_acc_vs_static": {
+            "mean": -0.234212,
+            "ci95": 0.00776
+          },
+          "occam_acc": 0.714844,
+          "static_acc": 0.949056
+        },
+        "10": {
+          "delta_payoff_vs_static": {
+            "mean": -61.703037,
+            "ci95": 3.673744
+          },
+          "delta_acc_vs_static": {
+            "mean": -0.240153,
+            "ci95": 0.00707
+          },
+          "occam_acc": 0.712158,
+          "static_acc": 0.952311
+        },
+        "12": {
+          "delta_payoff_vs_static": {
+            "mean": -51.65505,
+            "ci95": 3.453643
+          },
+          "delta_acc_vs_static": {
+            "mean": -0.220703,
+            "ci95": 0.006785
+          },
+          "occam_acc": 0.729411,
+          "static_acc": 0.950114
+        },
+        "16": {
+          "delta_payoff_vs_static": {
+            "mean": -33.9055,
+            "ci95": 2.944912
+          },
+          "delta_acc_vs_static": {
+            "mean": -0.186523,
+            "ci95": 0.005827
+          },
+          "occam_acc": 0.764079,
+          "static_acc": 0.950602
+        },
+        "24": {
+          "delta_payoff_vs_static": {
+            "mean": -10.43915,
+            "ci95": 1.910984
+          },
+          "delta_acc_vs_static": {
+            "mean": -0.141602,
+            "ci95": 0.003957
+          },
+          "occam_acc": 0.809896,
+          "static_acc": 0.951497
+        },
+        "36": {
+          "delta_payoff_vs_static": {
+            "mean": 8.095663,
+            "ci95": 1.900437
+          },
+          "delta_acc_vs_static": {
+            "mean": -0.106038,
+            "ci95": 0.003934
+          },
+          "occam_acc": 0.845052,
+          "static_acc": 0.95109
+        },
+        "48": {
+          "delta_payoff_vs_static": {
+            "mean": 29.919888,
+            "ci95": 1.800853
+          },
+          "delta_acc_vs_static": {
+            "mean": -0.062907,
+            "ci95": 0.003752
+          },
+          "occam_acc": 0.88623,
+          "static_acc": 0.949137
+        }
+      }
+    }
+  ]
+}

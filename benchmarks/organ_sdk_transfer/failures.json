@@ -1,0 +1,190 @@
+{
+  "sdk_version": "OCCAM-FLOW v3.1 Organ SDK",
+  "F1_nonlinear_gauge_warp": {
+    "failure_id": "F1_nonlinear_gauge_warp",
+    "description": "Thin invertible linear/permutation GaugeBinding cannot absorb nonlinear polar/radial coordinate warps (r' = r*(1+k*r^2)/(1+0.35*k*r^2), th' = th+b*r). Layer 2A cleanly rejects invalid bindings and escalates to on-demand fallback.",
+    "n_seeds_per_level": 8,
+    "sweep": [
+      {
+        "warp_kappa": 0.0,
+        "twist_beta": 0.0,
+        "thin_bind_accept_rate": 1.0,
+        "peel_back_rate": 0.0,
+        "forced_thin_bound_mse_mean": 0.01451,
+        "safe_fallback_mse_mean": 0.01279,
+        "total_probe_ticks_mean": 32.0
+      },
+      {
+        "warp_kappa": 0.25,
+        "twist_beta": 0.1875,
+        "thin_bind_accept_rate": 0.875,
+        "peel_back_rate": 0.0,
+        "forced_thin_bound_mse_mean": 0.1058,
+        "safe_fallback_mse_mean": 0.09544,
+        "total_probe_ticks_mean": 40.0
+      },
+      {
+        "warp_kappa": 0.6,
+        "twist_beta": 0.45,
+        "thin_bind_accept_rate": 0.375,
+        "peel_back_rate": 0.25,
+        "forced_thin_bound_mse_mean": 0.44922,
+        "safe_fallback_mse_mean": 0.67368,
+        "total_probe_ticks_mean": 60.5
+      },
+      {
+        "warp_kappa": 1.2,
+        "twist_beta": 0.9,
+        "thin_bind_accept_rate": 0.125,
+        "peel_back_rate": 0.375,
+        "forced_thin_bound_mse_mean": 1.91295,
+        "safe_fallback_mse_mean": 1.41854,
+        "total_probe_ticks_mean": 139.0
+      },
+      {
+        "warp_kappa": 2.5,
+        "twist_beta": 1.875,
+        "thin_bind_accept_rate": 0.0,
+        "peel_back_rate": 0.25,
+        "forced_thin_bound_mse_mean": 8.96914,
+        "safe_fallback_mse_mean": 5.29079,
+        "total_probe_ticks_mean": 77.0
+      }
+    ]
+  },
+  "F2_bank_bloat_retrieval_overhead": {
+    "failure_id": "F2_bank_bloat_retrieval_overhead",
+    "description": "Naive linear OrganBank scan incurs O(M * verify_ticks) online Layer 2A verification and O(M) compute/bit-tick overhead when M irrelevant organs precede a match, crossing from-scratch growth cost at break-even bank size M* (motivating indexed retrieval in v3.2).",
+    "from_scratch_probe_ticks": 56,
+    "from_scratch_bit_ticks": 214784,
+    "breakeven_M_probe_ticks": 4,
+    "breakeven_M_bit_ticks": 64,
+    "sweep": [
+      {
+        "n_irrelevant_organs_M": 1,
+        "peel_backs": 1,
+        "branch": "full_certified_reuse",
+        "probe_ticks_linear_scan": 32,
+        "probe_ticks_from_scratch": 56,
+        "exceeds_from_scratch_ticks": false,
+        "bit_ticks_linear_scan": 7296,
+        "bit_ticks_from_scratch": 214784,
+        "exceeds_from_scratch_bits": false,
+        "wall_time_ms": 266.67
+      },
+      {
+        "n_irrelevant_organs_M": 4,
+        "peel_backs": 4,
+        "branch": "partial_takeover_d_res_patch",
+        "probe_ticks_linear_scan": 114,
+        "probe_ticks_from_scratch": 56,
+        "exceeds_from_scratch_ticks": true,
+        "bit_ticks_linear_scan": 57152,
+        "bit_ticks_from_scratch": 214784,
+        "exceeds_from_scratch_bits": false,
+        "wall_time_ms": 592.06
+      },
+      {
+        "n_irrelevant_organs_M": 8,
+        "peel_backs": 8,
+        "branch": "full_certified_reuse",
+        "probe_ticks_linear_scan": 74,
+        "probe_ticks_from_scratch": 56,
+        "exceeds_from_scratch_ticks": true,
+        "bit_ticks_linear_scan": 32832,
+        "bit_ticks_from_scratch": 214784,
+        "exceeds_from_scratch_bits": false,
+        "wall_time_ms": 1040.31
+      },
+      {
+        "n_irrelevant_organs_M": 16,
+        "peel_backs": 16,
+        "branch": "partial_takeover_d_res_patch",
+        "probe_ticks_linear_scan": 186,
+        "probe_ticks_from_scratch": 56,
+        "exceeds_from_scratch_ticks": true,
+        "bit_ticks_linear_scan": 100928,
+        "bit_ticks_from_scratch": 214784,
+        "exceeds_from_scratch_bits": false,
+        "wall_time_ms": 1909.57
+      },
+      {
+        "n_irrelevant_organs_M": 32,
+        "peel_backs": 32,
+        "branch": "partial_takeover_d_res_patch",
+        "probe_ticks_linear_scan": 282,
+        "probe_ticks_from_scratch": 56,
+        "exceeds_from_scratch_ticks": true,
+        "bit_ticks_linear_scan": 159296,
+        "bit_ticks_from_scratch": 214784,
+        "exceeds_from_scratch_bits": false,
+        "wall_time_ms": 3858.07
+      },
+      {
+        "n_irrelevant_organs_M": 64,
+        "peel_backs": 64,
+        "branch": "full_certified_reuse",
+        "probe_ticks_linear_scan": 410,
+        "probe_ticks_from_scratch": 56,
+        "exceeds_from_scratch_ticks": true,
+        "bit_ticks_linear_scan": 237120,
+        "bit_ticks_from_scratch": 214784,
+        "exceeds_from_scratch_bits": true,
+        "wall_time_ms": 6826.94
+      }
+    ]
+  },
+  "F3_slow_drift_r_guard_lag": {
+    "failure_id": "F3_slow_drift_r_guard_lag",
+    "description": "Under slow adiabatic physics drift (force angle rotating by delta rad/tick), Ville-safe RestartSupermartingaleR + Page-CUSUM AttachedRGuard exhibits an irreducible detection lag scaling inversely with drift speed, accruing transient drift MSE before peel-back/re-bind.",
+    "n_seeds_per_rate": 8,
+    "drift_start_tick": 20,
+    "horizon_ticks": 260,
+    "sweep": [
+      {
+        "drift_rad_per_tick": 0.002,
+        "drift_deg_per_tick": 0.115,
+        "warmup_false_alarms": 1,
+        "detected_within_horizon": "6/8",
+        "mean_detection_lag_ticks": 130.0,
+        "mean_drift_angle_at_detection_deg": 14.9,
+        "mean_cumulative_transient_mse": 3.3876,
+        "mean_pre_rebind_mse": 0.03807,
+        "mean_post_rebind_mse": 0.01619
+      },
+      {
+        "drift_rad_per_tick": 0.005,
+        "drift_deg_per_tick": 0.286,
+        "warmup_false_alarms": 1,
+        "detected_within_horizon": "7/8",
+        "mean_detection_lag_ticks": 83.71,
+        "mean_drift_angle_at_detection_deg": 23.98,
+        "mean_cumulative_transient_mse": 5.3177,
+        "mean_pre_rebind_mse": 0.09436,
+        "mean_post_rebind_mse": 0.02152
+      },
+      {
+        "drift_rad_per_tick": 0.01,
+        "drift_deg_per_tick": 0.573,
+        "warmup_false_alarms": 1,
+        "detected_within_horizon": "7/8",
+        "mean_detection_lag_ticks": 49.0,
+        "mean_drift_angle_at_detection_deg": 28.07,
+        "mean_cumulative_transient_mse": 3.1345,
+        "mean_pre_rebind_mse": 0.09055,
+        "mean_post_rebind_mse": 0.03028
+      },
+      {
+        "drift_rad_per_tick": 0.025,
+        "drift_deg_per_tick": 1.432,
+        "warmup_false_alarms": 1,
+        "detected_within_horizon": "7/8",
+        "mean_detection_lag_ticks": 19.86,
+        "mean_drift_angle_at_detection_deg": 28.44,
+        "mean_cumulative_transient_mse": 1.4504,
+        "mean_pre_rebind_mse": 0.09864,
+        "mean_post_rebind_mse": 0.06319
+      }
+    ]
+  }
+}

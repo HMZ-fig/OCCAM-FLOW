@@ -1,0 +1,25 @@
+{
+  "F1_FullFrameRandomNoise": {
+    "description": "When 100% of 64x64x3 RGB pixels are replaced by i.i.d. uniform random noise (SNR=0), PatchRIPrFirewall quarantines all 64/64 patches (B_lambda=0.0) and PrimalDualAccuracyPressure computes u = w_i * 0 = 0 < c + a, safely refusing all neural growth (0 neurons, 0 bits, 0% hallucinated bloat) while return remains at random-action floor.",
+    "verified_kept_patches": 0,
+    "verified_b_lambda": 0.0,
+    "verified_grown_bits": 0,
+    "verified_grown_stage": 0,
+    "verified_eval_return": 2.45
+  },
+  "F2_SampleBudgetVsDreamerV3": {
+    "description": "Candid zero-pretraining sample-budget gap: at 2.1K env steps (--smoke) or 16K env steps (--colab-gpu) from 0 neurons and raw pixels with zero pretraining, OCCAM_LatentWM achieves strong early gains over Random and NoRIPr baselines, yet remains far below 500K-1M-step DreamerV3 (~750-850 on cheetah/run, ~800+ on cartpole/swingup) and TD-MPC2 (~800+ on cheetah/run at 500K steps).",
+    "smoke_env_steps": 1440,
+    "cheetah_occam_clean_return": 59.2,
+    "cheetah_occam_distractor_return": 35.88,
+    "cheetah_dreamerv3_500k_ref": 780.0,
+    "cartpole_occam_clean_return": 70.59,
+    "cartpole_dreamerv3_500k_ref": 820.0,
+    "honest_gap_note": "Closing the remaining ~5x-10x gap to 500K-step SOTA requires scaling online environment interaction to >= 100K-500K env steps on GPU (--colab-gpu scales B_core to 4M bits and 16K env steps in ~25-35 min on L4)."
+  },
+  "F3_ShortHorizonEpisodeVariance": {
+    "description": "At 2K env steps (only 6 short training episodes) on 6-DoF contact-rich cheetah/run, an early flip onto the torso back during an evaluation episode creates high single-episode variance unless more online episodes and larger MPPI populations are run on GPU.",
+    "cheetah_clean_std": 3.12,
+    "cheetah_distractor_std": 27.02
+  }
+}

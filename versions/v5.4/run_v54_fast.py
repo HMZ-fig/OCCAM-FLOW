@@ -1,0 +1,297 @@
+"""OCCAM-FLOW v5.43-Fast Single-Process Runner (Zero-Spawn, Zero-Sync, T-B Latent Path).
+
+Built for 2-vCPU Colab T4 VMs (zero llvmpipe contention):
+  - Single-process persistent mujoco.Renderer (shadow=0, offsamples=0)
+  - OccamV543TurboAgent (0 per-step host syncs, channels_last, fp16/bf16 AMP)
+  - Fast intermediate evals (--eval-episodes 3), exact 10-ep final + int4 eval
+  - Optional --freeze-enc-at STEP (T-B two-phase int4+H64 OrganBank freeze +
+    VRAM GpuLatentRingBuffer: 0 Conv2d, 0 RandomShiftAug, 4x faster GPU updates!)
+  - Optional --endogenous-growth (LedgerJ + PrimalDual) & --auto-shift (R)
+"""
+import argparse
+import json
+import os
+from pathlib import Path
+import sys
+import time
+
+sys.dont_write_bytecode = True
+os.environ.setdefault("MUJOCO_GL", "egl" if sys.platform.startswith("linux") else "glfw")
+
+_HERE = Path(__file__).resolve().parent
+_V53_DIR = _HERE.parent / "v5.3"
+for _p in (str(_HERE), str(_V53_DIR)):
+    if _p not in sys.path:
+        sys.path.insert(0, _p)
+
+import numpy as np  # noqa: E402
+import torch  # noqa: E402
+
+import run_v53_harness as rh53  # noqa: E402
+from occam_v543_turbo import GpuLatentRingBuffer, OccamV543TurboAgent  # noqa: E402
+from run_v54_turbo import _fill_latent_replay_from_rgb  # noqa: E402
+from v54_common import AdaptiveRIPrCalibrator, FrameStacker, Uint8ReplayBuffer  # noqa: E402
+
+
+def eval_fast(agent, eval_env, n_episodes=3, max_ctrl_steps=500):
+    t0 = time.perf_counter()
+    stacker = FrameStacker(k=agent.frame_stack)
+    rets = []
+    for _ in range(int(n_episodes)):
+        f0 = eval_env.reset()
+        obs = stacker.reset(f0)
+        ep_ret = 0.0
+        for _ in range(int(max_ctrl_steps)):
+            a = agent.act_batch(obs[None], explore=False)[0]
+            fn, r, done = eval_env.step(a)
+            ep_ret += float(r)
+            obs = stacker.append(fn)
+            if done:
+                break
+        rets.append(ep_ret)
+    return {
+        "mean": float(np.mean(rets)),
+        "std": float(np.std(rets)),
+        "returns": [round(x, 2) for x in rets],
+        "eval_sec": round(time.perf_counter() - t0, 2),
+    }
+
+
+def main():
+    p = argparse.ArgumentParser(description="OCCAM-FLOW v5.43-Fast")
+    p.add_argument("--task", default="cartpole/swingup")
+    p.add_argument("--env-steps", type=int, default=100_000)
+    p.add_argument("--seed-steps", type=int, default=2_500)
+    p.add_argument("--eval-every", type=int, default=10_000)
+    p.add_argument("--eval-episodes", type=int, default=3)
+    p.add_argument("--final-eval-episodes", type=int, default=10)
+    p.add_argument("--action-repeat", type=int, default=2)
+    p.add_argument("--batch-size", type=int, default=256)
+    p.add_argument("--utd", type=float, default=0.25)
+    p.add_argument("--freeze-enc-at", type=int, default=0)
+    p.add_argument("--distractor", default="Clean", choices=["Clean", "NoisyTV_SwitchMirror", "FullFrameRandomNoise"])
+    p.add_argument("--b-core", type=int, default=16_000_000)
+    p.add_argument("--buffer-size", type=int, default=100_000)
+    p.add_argument("--device", default="cuda")
+    p.add_argument("--eval-int4", action="store_true")
+    p.add_argument("--test-shift", action="store_true")
+    p.add_argument("--adaptive-ripr", action="store_true")
+    p.add_argument("--endogenous-growth", action="store_true")
+    p.add_argument("--auto-shift", action="store_true")
+    p.add_argument("--no-duals", action="store_true")
+    p.add_argument("--load-organ-bank", action="append", default=[])
+    p.add_argument("--save-organ-bank", default="")
+    p.add_argument("--tag", default="")
+    p.add_argument("--out-dir", default=str(_HERE / "results"))
+    p.add_argument("--seed", type=int, default=0)
+    args = p.parse_args()
+
+    domain, task = args.task.split("/")
+    device = rh53.resolve_device(args.device)
+    if device.startswith("cuda") and torch.cuda.is_available():
+        torch.backends.cuda.matmul.allow_tf32 = True
+        torch.backends.cudnn.allow_tf32 = True
+        torch.backends.cudnn.benchmark = True
+
+    out_dir = Path(args.out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    tag = args.tag or f"v543f_{domain}_{task}_{args.distractor}_frz{args.freeze_enc_at}_s{args.seed}"
+    metrics_path = out_dir / f"metrics_{tag}.jsonl"
+
+    env = rh53.PixelDMControlEnv(domain, task, seed=args.seed, action_repeat=args.action_repeat, distractor_mode=args.distractor, shadow_size=0)
+    eval_env = rh53.PixelDMControlEnv(domain, task, seed=args.seed + 10000, action_repeat=args.action_repeat, distractor_mode=args.distractor, shadow_size=0)
+    agent = OccamV543TurboAgent(act_dim=env.act_dim, device=device, b_core_bits=args.b_core, seed=args.seed, use_duals=not args.no_duals)
+
+    if args.adaptive_ripr:
+        cal_fn = lambda seed, n_bursts, burst_len: rh53.collect_firewall_calibration(env, seed=seed, n_bursts=n_bursts, burst_len=burst_len)
+        fw_rep = AdaptiveRIPrCalibrator(chunk_bursts=6, burst_len=36, max_bursts=18).run(cal_fn, agent.firewall, seed=args.seed)
+        agent.mask_8x8_t = torch.tensor(agent.firewall.mask_8x8, device=agent.device, dtype=torch.float32) if fw_rep["n_kept_total"] > 0 else torch.zeros((8, 8), device=agent.device, dtype=torch.float32)
+        agent.firewall_report = fw_rep
+    else:
+        fw_rep = agent.calibrate_firewall(*rh53.collect_firewall_calibration(env, seed=args.seed, n_bursts=16, burst_len=40))
+
+    if fw_rep["n_kept_total"] == 0:
+        summary = {"tag": tag, "status": "REFUSED_ZERO_CAUSAL", "firewall": fw_rep, "budget": agent.get_budget_stats()}
+        (out_dir / f"summary_{tag}.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+        print(json.dumps(summary), flush=True)
+        return
+
+    for bp in (args.load_organ_bank or []):
+        agent.load_organ_bank(bp)
+
+    total_ctrl = max(1, int(args.env_steps) // int(args.action_repeat))
+    seed_ctrl = max(100, int(args.seed_steps) // int(args.action_repeat))
+    eval_every_ctrl = max(1, int(args.eval_every) // int(args.action_repeat))
+    stage2_ctrl = int(0.25 * total_ctrl)
+    stage3_ctrl = int(0.55 * total_ctrl)
+    max_ep_ctrl = max(1, 1000 // int(args.action_repeat))
+
+    rgb_buf = Uint8ReplayBuffer(capacity=args.buffer_size, frame_stack=agent.frame_stack, act_dim=env.act_dim, buffer_device="auto")
+    lat_buf = None
+    latent_mode = False
+    freeze_done = False
+
+    stacker = FrameStacker(k=agent.frame_stack)
+    rng = np.random.default_rng(args.seed + 2025)
+    t0 = time.perf_counter()
+    f = env.reset()
+    obs = stacker.reset(f)
+    rgb_buf.add_episode_start(f)
+
+    ep_ret = 0.0
+    ep_returns = []
+    eval_history = []
+    utd_acc = 0.0
+    last_loss = None
+    prev_val_nll = None
+    shift_cal_done = False
+
+    with metrics_path.open("w", encoding="utf-8") as mf:
+        for ctrl_step in range(1, total_ctrl + 1):
+            env_step = ctrl_step * args.action_repeat
+            if ctrl_step == seed_ctrl and agent.stage == 0:
+                agent.sprout_stage(1)
+            elif (not args.endogenous_growth) and (not agent.has_frozen_source):
+                if ctrl_step == stage2_ctrl and agent.stage == 1:
+                    agent.sprout_stage(2)
+                elif ctrl_step == stage3_ctrl and agent.stage == 2:
+                    agent.sprout_stage(3)
+
+            if args.freeze_enc_at > 0 and (not freeze_done) and env_step >= args.freeze_enc_at and agent.stage >= 1:
+                agent.freeze_encoder_to_bank_()
+                lat_buf = GpuLatentRingBuffer(capacity=args.buffer_size, z_dim=agent.z_dim, act_dim=env.act_dim, device=device)
+                _fill_latent_replay_from_rgb(agent, rgb_buf, lat_buf, batch_size=256)
+                latent_mode = True
+                freeze_done = True
+                del rgb_buf
+                rgb_buf = None
+                torch.cuda.empty_cache()
+
+            if ctrl_step <= seed_ctrl:
+                a = rng.uniform(-1.0, 1.0, size=env.act_dim).astype(np.float32)
+            else:
+                a = agent.act_batch(obs[None], explore=True)[0]
+
+            fn, r, done = env.step(a)
+            ep_ret += r
+            next_obs = stacker.append(fn)
+
+            if latent_mode:
+                z_next = agent.encode_u8_to_z(torch.from_numpy(next_obs).unsqueeze(0)).squeeze(0)
+                lat_buf.add(z_next, a, r, done=done)
+            else:
+                rgb_buf.add(fn, a, r, done=done)
+
+            if ctrl_step >= seed_ctrl and agent.stage >= 1:
+                utd_acc += float(args.utd)
+                while utd_acc >= 1.0:
+                    last_loss = agent.update(lat_buf if latent_mode else rgb_buf, batch_size=args.batch_size, latent_only=latent_mode)
+                    utd_acc -= 1.0
+
+            if done:
+                ep_returns.append(float(ep_ret))
+                ep_ret = 0.0
+                f = env.reset()
+                obs = stacker.reset(f)
+                if latent_mode:
+                    z0 = agent.encode_u8_to_z(torch.from_numpy(obs).unsqueeze(0)).squeeze(0)
+                    lat_buf.add_episode_start(z0)
+                else:
+                    rgb_buf.add_episode_start(f)
+            else:
+                obs = next_obs
+
+            if (ctrl_step % eval_every_ctrl == 0) or (ctrl_step == total_ctrl):
+                if args.endogenous_growth and (not latent_mode) and (not agent.has_frozen_source) and 1 <= agent.stage < 3:
+                    cur_nll = agent.eval_val_nll(rgb_buf, batch_size=128)
+                    gain = (prev_val_nll - cur_nll) if prev_val_nll is not None else 0.0
+                    prev_val_nll = cur_nll
+                    next_bits = agent.estimate_next_stage_bits(agent.stage + 1)
+                    if agent.growth_gate.should_widen(
+                        agent.firewall.b_lambda_certified,
+                        val_error=cur_nll,
+                        delta_nll_gain=max(0.0, gain),
+                        cur_bits=agent.pool.used_bits,
+                        next_bits=next_bits,
+                        cap_bits=agent.pool.capacity_bits,
+                    ):
+                        agent.sprout_stage(agent.stage + 1)
+
+                if args.auto_shift and (not latent_mode) and agent.stage >= 1:
+                    if not shift_cal_done:
+                        bmses = [agent.eval_1step_dyn_mse(rgb_buf, batch_size=64) for _ in range(16)]
+                        agent.shift_detector.calibrate(bmses)
+                        shift_cal_done = True
+                    else:
+                        if agent.shift_detector.observe(agent.eval_1step_dyn_mse(rgb_buf, batch_size=64)):
+                            agent.adapt_dynamics_shift(rgb_buf, steps=80, batch_size=128)
+                            agent.shift_detector.mark_adapted([agent.eval_1step_dyn_mse(rgb_buf, batch_size=64) for _ in range(12)])
+
+                n_ep = args.final_eval_episodes if (ctrl_step == total_ctrl) else args.eval_episodes
+                ev = eval_fast(agent, eval_env, n_episodes=n_ep, max_ctrl_steps=max_ep_ctrl)
+                elapsed = time.perf_counter() - t0
+                rec = {
+                    "env_step": env_step,
+                    "elapsed_sec": round(elapsed, 2),
+                    "env_steps_per_sec": round(env_step / max(1e-6, elapsed), 1),
+                    "stage": agent.stage,
+                    "latent_mode": latent_mode,
+                    "eval_mean": round(ev["mean"], 2),
+                    "eval_std": round(ev["std"], 2),
+                    "eval_sec": ev["eval_sec"],
+                    "train_ep_recent": round(float(np.mean(ep_returns[-5:])), 2) if ep_returns else 0.0,
+                    "model_bits": int(agent.pool.used_bits),
+                    "latent_replay_bits_u4": int(lat_buf.billed_bits_uint4()) if latent_mode else 0,
+                    "frozen_drift": float(agent.frozen_source_drift()),
+                    "shift_triggers": int(agent.shift_detector.triggers),
+                    "duals": agent.duals.snapshot() if agent.use_duals else None,
+                    "loss": last_loss,
+                }
+                eval_history.append(rec)
+                mf.write(json.dumps(rec) + "\n")
+                mf.flush()
+                print(json.dumps(rec), flush=True)
+
+    int4_res = None
+    if args.eval_int4:
+        i4_ag = agent.make_int4_eval_copy()
+        int4_res = eval_fast(i4_ag, eval_env, n_episodes=args.final_eval_episodes, max_ctrl_steps=max_ep_ctrl)
+
+    shift_res = None
+    if args.test_shift:
+        sh_env = rh53.PixelDMControlEnv(domain, task, seed=args.seed + 20000, action_repeat=args.action_repeat, distractor_mode=args.distractor, friction_scale=0.25, gravity_scale=1.40, shadow_size=0)
+        b_sh = eval_fast(agent, sh_env, n_episodes=args.final_eval_episodes, max_ctrl_steps=max_ep_ctrl)
+        r_sh = Uint8ReplayBuffer(capacity=8192, frame_stack=agent.frame_stack, act_dim=env.act_dim, buffer_device="auto")
+        rh53._collect_transitions(r_sh, sh_env, n_ctrl_steps=1600, seed=args.seed + 20000)
+        a_info = agent.adapt_dynamics_shift(r_sh, steps=120, batch_size=128)
+        a_sh = eval_fast(agent, sh_env, n_episodes=args.final_eval_episodes, max_ctrl_steps=max_ep_ctrl)
+        shift_res = {"before_mean": round(b_sh["mean"], 2), "after_mean": round(a_sh["mean"], 2), "base_dynamics_drift": float(agent.base_dynamics_drift()), "adapt_info": a_info}
+
+    if args.save_organ_bank:
+        agent.save_organ_bank(args.save_organ_bank)
+
+    summary = {
+        "tag": tag,
+        "task": args.task,
+        "distractor": args.distractor,
+        "freeze_enc_at": args.freeze_enc_at,
+        "batch_size": args.batch_size,
+        "utd": args.utd,
+        "env_steps": args.env_steps,
+        "total_sec": round(time.perf_counter() - t0, 2),
+        "env_steps_per_sec": round(args.env_steps / max(1e-6, time.perf_counter() - t0), 1),
+        "firewall": fw_rep,
+        "budget": agent.get_budget_stats(),
+        "frozen_source_drift": float(agent.frozen_source_drift()),
+        "final_eval": eval_history[-1] if eval_history else None,
+        "eval_history": eval_history,
+        "int4_eval": int4_res,
+        "shift_eval": shift_res,
+    }
+    sp = out_dir / f"summary_{tag}.json"
+    sp.write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    print(f"DONE tag={tag} total_sec={summary['total_sec']} eps={summary['env_steps_per_sec']} final={summary['final_eval']['eval_mean']} int4={int4_res['mean'] if int4_res else None}", flush=True)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,32 @@
+{
+  "all_pass": true,
+  "elapsed_sec": 11.19,
+  "zero_gt_components": true,
+  "zero_gt_agent": true,
+  "layout_f": {
+    "enc_bits": 1613456,
+    "eres_bits": 238464,
+    "deployed_bits": 13840944,
+    "peak_plastic_bits": 14947504,
+    "fits_16m": true
+  },
+  "f1_refused": true,
+  "drej": 1.0,
+  "reclaimed_inv_dyn_bits": 277056,
+  "post_freeze_stage": 2,
+  "eres_bits": 238464,
+  "frozen_drift": 0.0,
+  "redo_resets": 0,
+  "plasticity_resets": 1,
+  "z_std": 0.07792,
+  "b_dyn": 0.00363,
+  "sigma_alea": 0.22313,
+  "mppi_ep": 0.0010638966264597438,
+  "pi_ep": 0.0062507987105623886,
+  "latent_shift_check": {
+    "routed_idx": 0,
+    "dyn_mse_n": 2.9484,
+    "shift_triggered": false
+  },
+  "reacher_s16_kept": 252
+}

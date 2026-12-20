@@ -1,0 +1,64 @@
+{
+  "featurize": {
+    "max_abs_diff": 3.725290298461914e-07,
+    "v50_ms": 2.5817,
+    "v51_ms": 1.8852,
+    "speedup": 1.369
+  },
+  "step_latent": {
+    "max_abs_diff": 0.0,
+    "grad_max_abs_diff": 0.0
+  },
+  "plan_action": {
+    "act_max_abs_diff": 2.6226043701171875e-06,
+    "h_max_abs_diff": 1.4007091522216797e-06,
+    "mppi_mu_max_abs_diff": 5.7220458984375e-06,
+    "v50_ms": 46.372,
+    "v51_ms": 45.506,
+    "speedup": 1.019
+  },
+  "eval_multistep_rollout_error": {
+    "v50_value": 0.71837617,
+    "v51_value": 0.71837615,
+    "abs_diff": 1.2520531611492913e-08,
+    "v50_ms": 81.089,
+    "v51_ms": 6.365,
+    "speedup": 12.74
+  },
+  "rebuild_latent_memory": {
+    "mem_z_max_abs_diff": 0.0,
+    "mem_chunks_max_abs_diff": 0.0
+  },
+  "train_steps": {
+    "loss_max_abs_diff": 4.172325134277344e-07,
+    "param_max_abs_diff_after_3_grads": 3.0328752472996712e-05,
+    "v50_ms_per_grad": 63.825,
+    "v51_ms_per_grad": 58.773,
+    "speedup": 1.086
+  },
+  "env_render": {
+    "raw_vs_dmcontrol_pixel_max_abs_diff": 0.0,
+    "raw_render_ms": 1.45,
+    "dmcontrol_render_ms": 3.457,
+    "render_speedup": 2.384,
+    "random_baseline_return_diff_render_vs_renderfree": 0.0,
+    "ast_zero_leak_audit": {
+      "passed": true,
+      "ast_hits": [],
+      "text_hits": []
+    },
+    "cuda_device_audit": {
+      "passed": true,
+      "unplaced_allocs": []
+    }
+  },
+  "tiny_end_to_end": {
+    "structurally_identical": true,
+    "v50_eval_return": 18.15,
+    "v51_eval_return": 31.63,
+    "v50_wall_s": 3.09,
+    "v51_wall_s": 1.998,
+    "wall_speedup": 1.547
+  },
+  "total_suite_wall_s": 12.42
+}

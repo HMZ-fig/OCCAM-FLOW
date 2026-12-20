@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "title": "OCCAM-FLOW v3: A Strictly Layered, Self-Refuting World Model Architecture from Zero Neurons and Zero Priors",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "version": "1.0.0-restricted",
+    "access_right": "restricted",
+    "access_conditions": "Restricted-access preprint v1 for priority timestamping, peer review, and authorized academic verification. Access requests will be granted to verified researchers and reviewers upon brief statement of review or reproducibility purpose.",
+    "creators": [
+      {
+        "name": "XiaontOVO"
+      }
+    ],
+    "description": "OCCAM-FLOW v3 is a strictly three-layer modular world-model architecture that grows sensory topology, frozen 8-bit execution reflexes, on-demand int4 neural dynamics preserving discontinuous residuals D_res, and closed-loop control skills online from 0 neurons, 0 payload bits, and a single scalar root W^(0), observing only raw port bytes, own actions u_t, and delayed binary outcomes h_t. Layer 1 (axiom_core.py, permanently frozen, pure Python stdlib only) instantiates a zero-prior causal port, a single untyped FlatBitPool(B_core, D_out) with hierarchical finite damping 0 < b_act << b_topo < infinity, and the unified evolution ledger J(C; D) with four atomic edits. Layer 2 (referee_probe.py) enforces a write-locked firewall between immutable mathematical red-lines (Layer 2A: convex-hull RIPr, exact-integer Ville-safe active refutation R, outward-rounded integer dyadic switchback PaidReferee, 31-32 B 8-price width tracking, separate memory-edit vs. policy evaluation, and a non-i.i.d. EarlyHandbackExposureCap <= 49/1024) and safe self-adaptive probes (Layer 2B). Layer 3 (emergent_organs.py) grows all organs strictly from Layers 1-2. Cold-verified zero-pretraining, zero-GT benchmarks include: 59/60 (98.33%) standard RGB Push-T at IoU >= 0.85 (beating fixed nominal oracle pose 54/60 = 90.0%), 58/60 (96.7%) fresh 4-regime adversarial Push-T (0/15 ghost hijacks, paired p = 5.72e-6), a 318-line pure-stdlib meta_tower.py kernel winning 12/12 paired comparator tests (p <= 1.13e-16), 100.0% scrambled-camera topology recovery (2D R^2 = 0.9130, 0/7,680 decoys), 6.51x H=8 MSE reduction on thin-pole scenes (24/24 wins, 80 bits, 0% decoys), and an explicit Honest Failure & Impossibility Atlas. AI-Assistance Disclosure: GPT-6.3 (via Codex) assisted in companion formal theoretical derivations, finite mathematical proofs, and META_THEORY.md / pb_gcfa verification checks; Gemini 4 Neon (via Antigravity) assisted in architectural implementation, experimental prototyping, automated code verification, figure generation, and manuscript drafting. Human author (XiaontOVO) retains full attribution, verification ownership, and scientific responsibility.",
+    "keywords": [
+      "World Models",
+      "Active Refutation",
+      "Reverse Information Projection",
+      "Finite Bit Budgets",
+      "Emergent Sensory Topology",
+      "Meta-Maintained Theory Tower",
+      "Zero Pretraining",
+      "Push-T",
+      "Supermartingale Testing",
+      "Quantized Neural Grafting"
+    ],
+    "language": "eng",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/HMZ-fig/OCCAM-FLOW",
+        "relation": "isSupplementedBy",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "notes": "Plain uncompressed release directory containing OCCAM_FLOW_v3_Preprint.pdf, OCCAM_FLOW_v3_Preprint.md, standalone 3-engine LaTeX sources (tex-source/), and cold-verified reproducibility bundle (repro_bundle/). Companion code repository: https://github.com/HMZ-fig/OCCAM-FLOW."
+  }
+}

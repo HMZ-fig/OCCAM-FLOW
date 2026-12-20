@@ -31,7 +31,7 @@ HERE = Path(__file__).resolve().parent
 REPO_ROOT = HERE.parents[1]
 sys.path.insert(0, str(REPO_ROOT))
 
-from occam_v3.wave4_constraint_guards import (  # noqa: E402
+from occam_flow.layer2a_firewall.wave4_constraint_guards import (  # noqa: E402
     EcologicalCascadeAndInheritanceGuard,
     ExternalMemoryAndToolViabilityGate,
     FiniteSampleMarginAndInterferenceGuard,

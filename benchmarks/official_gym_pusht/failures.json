@@ -1,0 +1,447 @@
+{
+  "track": "wave42-p1-official-gym-pusht",
+  "elapsed_sec": 141.2,
+  "breaking_points": {
+    "F1_Official_HeavyNoise_Sigma30": {
+      "mechanism": "Additive Gaussian sensor noise (sigma=30 per RGB channel) lifts background MAD threshold past Goal/Block RGB contrast, shattering unsupervised palette segmentation and template tracking.",
+      "summary": {
+        "n_seeds": 8,
+        "max_cov_mean": 0.0808,
+        "max_cov_median": 0.0906,
+        "max_cov_std": 0.0523,
+        "final_cov_mean": 0.0311,
+        "final_cov_median": 0.0,
+        "ge_070_count": 0,
+        "ge_070_rate": 0.0,
+        "ge_085_count": 0,
+        "ge_085_rate": 0.0,
+        "official_is_success_count": 0,
+        "official_is_success_rate": 0.0,
+        "mean_steps": 300.0,
+        "mean_ripr_bits": 0.0,
+        "mean_a3_persistence": 0.0,
+        "mean_rejected_noisy_cells": 574.12,
+        "mean_rejected_ghost_clusters": 0.0,
+        "mean_refutations": 0.0,
+        "mean_rebinds": 0.0,
+        "max_used_bits": 0
+      },
+      "per_seed": [
+        {
+          "regime": "F1_Official_HeavyNoise_Sigma30",
+          "arm": "OCCAM_ON",
+          "seed": 4300,
+          "max_coverage": 0.11985,
+          "final_coverage": 0.0,
+          "is_success": false,
+          "ge_085": false,
+          "ge_070": false,
+          "fin_ge_085": false,
+          "fin_ge_070": false,
+          "steps": 300,
+          "diag": {
+            "ripr_bits": 0.0,
+            "a3_persistence": 0.0,
+            "rejected_noisy_cells": 573,
+            "rejected_ghost_clusters": 0,
+            "refutations": 0,
+            "rebinds": 0,
+            "max_used_bits": 0,
+            "bind_ok": false
+          }
+        },
+        {
+          "regime": "F1_Official_HeavyNoise_Sigma30",
+          "arm": "OCCAM_ON",
+          "seed": 4301,
+          "max_coverage": 0.0,
+          "final_coverage": 0.0,
+          "is_success": false,
+          "ge_085": false,
+          "ge_070": false,
+          "fin_ge_085": false,
+          "fin_ge_070": false,
+          "steps": 300,
+          "diag": {
+            "ripr_bits": 0.0,
+            "a3_persistence": 0.0,
+            "rejected_noisy_cells": 575,
+            "rejected_ghost_clusters": 0,
+            "refutations": 0,
+            "rebinds": 0,
+            "max_used_bits": 0,
+            "bind_ok": false
+          }
+        },
+        {
+          "regime": "F1_Official_HeavyNoise_Sigma30",
+          "arm": "OCCAM_ON",
+          "seed": 4302,
+          "max_coverage": 0.0,
+          "final_coverage": 0.0,
+          "is_success": false,
+          "ge_085": false,
+          "ge_070": false,
+          "fin_ge_085": false,
+          "fin_ge_070": false,
+          "steps": 300,
+          "diag": {
+            "ripr_bits": 0.0,
+            "a3_persistence": 0.0,
+            "rejected_noisy_cells": 575,
+            "rejected_ghost_clusters": 0,
+            "refutations": 0,
+            "rebinds": 0,
+            "max_used_bits": 0,
+            "bind_ok": false
+          }
+        },
+        {
+          "regime": "F1_Official_HeavyNoise_Sigma30",
+          "arm": "OCCAM_ON",
+          "seed": 4303,
+          "max_coverage": 0.072756,
+          "final_coverage": 0.0,
+          "is_success": false,
+          "ge_085": false,
+          "ge_070": false,
+          "fin_ge_085": false,
+          "fin_ge_070": false,
+          "steps": 300,
+          "diag": {
+            "ripr_bits": 0.0,
+            "a3_persistence": 0.0,
+            "rejected_noisy_cells": 574,
+            "rejected_ghost_clusters": 0,
+            "refutations": 0,
+            "rebinds": 0,
+            "max_used_bits": 0,
+            "bind_ok": false
+          }
+        },
+        {
+          "regime": "F1_Official_HeavyNoise_Sigma30",
+          "arm": "OCCAM_ON",
+          "seed": 4304,
+          "max_coverage": 0.070629,
+          "final_coverage": 0.056147,
+          "is_success": false,
+          "ge_085": false,
+          "ge_070": false,
+          "fin_ge_085": false,
+          "fin_ge_070": false,
+          "steps": 300,
+          "diag": {
+            "ripr_bits": 0.0,
+            "a3_persistence": 0.0,
+            "rejected_noisy_cells": 576,
+            "rejected_ghost_clusters": 0,
+            "refutations": 0,
+            "rebinds": 0,
+            "max_used_bits": 0,
+            "bind_ok": false
+          }
+        },
+        {
+          "regime": "F1_Official_HeavyNoise_Sigma30",
+          "arm": "OCCAM_ON",
+          "seed": 4305,
+          "max_coverage": 0.137573,
+          "final_coverage": 0.095061,
+          "is_success": false,
+          "ge_085": false,
+          "ge_070": false,
+          "fin_ge_085": false,
+          "fin_ge_070": false,
+          "steps": 300,
+          "diag": {
+            "ripr_bits": 0.0,
+            "a3_persistence": 0.0,
+            "rejected_noisy_cells": 573,
+            "rejected_ghost_clusters": 0,
+            "refutations": 0,
+            "rebinds": 0,
+            "max_used_bits": 0,
+            "bind_ok": false
+          }
+        },
+        {
+          "regime": "F1_Official_HeavyNoise_Sigma30",
+          "arm": "OCCAM_ON",
+          "seed": 4306,
+          "max_coverage": 0.108411,
+          "final_coverage": 0.097484,
+          "is_success": false,
+          "ge_085": false,
+          "ge_070": false,
+          "fin_ge_085": false,
+          "fin_ge_070": false,
+          "steps": 300,
+          "diag": {
+            "ripr_bits": 0.0,
+            "a3_persistence": 0.0,
+            "rejected_noisy_cells": 573,
+            "rejected_ghost_clusters": 0,
+            "refutations": 0,
+            "rebinds": 0,
+            "max_used_bits": 0,
+            "bind_ok": false
+          }
+        },
+        {
+          "regime": "F1_Official_HeavyNoise_Sigma30",
+          "arm": "OCCAM_ON",
+          "seed": 4307,
+          "max_coverage": 0.137086,
+          "final_coverage": 0.0,
+          "is_success": false,
+          "ge_085": false,
+          "ge_070": false,
+          "fin_ge_085": false,
+          "fin_ge_070": false,
+          "steps": 300,
+          "diag": {
+            "ripr_bits": 0.0,
+            "a3_persistence": 0.0,
+            "rejected_noisy_cells": 574,
+            "rejected_ghost_clusters": 0,
+            "refutations": 0,
+            "rebinds": 0,
+            "max_used_bits": 0,
+            "bind_ok": false
+          }
+        }
+      ]
+    },
+    "F2_Official_ShortHorizon_60Steps": {
+      "mechanism": "Causal BIND (18 steps) + active contact IDENTIFY (~6-14 steps) consume ~40-53% of a 60-step episode before pushing begins, proving an irreducible causal identification horizon floor.",
+      "summary": {
+        "n_seeds": 8,
+        "max_cov_mean": 0.1859,
+        "max_cov_median": 0.1684,
+        "max_cov_std": 0.1105,
+        "final_cov_mean": 0.1377,
+        "final_cov_median": 0.1259,
+        "ge_070_count": 0,
+        "ge_070_rate": 0.0,
+        "ge_085_count": 0,
+        "ge_085_rate": 0.0,
+        "official_is_success_count": 0,
+        "official_is_success_rate": 0.0,
+        "mean_steps": 60.0,
+        "mean_ripr_bits": 0.9026,
+        "mean_a3_persistence": 1.0,
+        "mean_rejected_noisy_cells": 0.0,
+        "mean_rejected_ghost_clusters": 0.38,
+        "mean_refutations": 0.0,
+        "mean_rebinds": 0.0,
+        "max_used_bits": 88
+      },
+      "per_seed": [
+        {
+          "regime": "F2_Official_ShortHorizon_60Steps",
+          "arm": "OCCAM_ON",
+          "seed": 4300,
+          "max_coverage": 0.11985,
+          "final_coverage": 0.0,
+          "is_success": false,
+          "ge_085": false,
+          "ge_070": false,
+          "fin_ge_085": false,
+          "fin_ge_070": false,
+          "steps": 60,
+          "diag": {
+            "ripr_bits": 1.0066,
+            "a3_persistence": 1.0,
+            "rejected_noisy_cells": 0,
+            "rejected_ghost_clusters": 1,
+            "refutations": 0,
+            "rebinds": 0,
+            "max_used_bits": 88,
+            "bind_ok": true
+          }
+        },
+        {
+          "regime": "F2_Official_ShortHorizon_60Steps",
+          "arm": "OCCAM_ON",
+          "seed": 4301,
+          "max_coverage": 0.267099,
+          "final_coverage": 0.262223,
+          "is_success": false,
+          "ge_085": false,
+          "ge_070": false,
+          "fin_ge_085": false,
+          "fin_ge_070": false,
+          "steps": 60,
+          "diag": {
+            "ripr_bits": 0.8593,
+            "a3_persistence": 1.0,
+            "rejected_noisy_cells": 0,
+            "rejected_ghost_clusters": 0,
+            "refutations": 0,
+            "rebinds": 0,
+            "max_used_bits": 88,
+            "bind_ok": true
+          }
+        },
+        {
+          "regime": "F2_Official_ShortHorizon_60Steps",
+          "arm": "OCCAM_ON",
+          "seed": 4302,
+          "max_coverage": 0.0,
+          "final_coverage": 0.0,
+          "is_success": false,
+          "ge_085": false,
+          "ge_070": false,
+          "fin_ge_085": false,
+          "fin_ge_070": false,
+          "steps": 60,
+          "diag": {
+            "ripr_bits": 1.0066,
+            "a3_persistence": 1.0,
+            "rejected_noisy_cells": 0,
+            "rejected_ghost_clusters": 0,
+            "refutations": 0,
+            "rebinds": 0,
+            "max_used_bits": 88,
+            "bind_ok": true
+          }
+        },
+        {
+          "regime": "F2_Official_ShortHorizon_60Steps",
+          "arm": "OCCAM_ON",
+          "seed": 4303,
+          "max_coverage": 0.199687,
+          "final_coverage": 0.199687,
+          "is_success": false,
+          "ge_085": false,
+          "ge_070": false,
+          "fin_ge_085": false,
+          "fin_ge_070": false,
+          "steps": 60,
+          "diag": {
+            "ripr_bits": 1.0066,
+            "a3_persistence": 1.0,
+            "rejected_noisy_cells": 0,
+            "rejected_ghost_clusters": 0,
+            "refutations": 0,
+            "rebinds": 0,
+            "max_used_bits": 88,
+            "bind_ok": true
+          }
+        },
+        {
+          "regime": "F2_Official_ShortHorizon_60Steps",
+          "arm": "OCCAM_ON",
+          "seed": 4304,
+          "max_coverage": 0.101482,
+          "final_coverage": 0.101482,
+          "is_success": false,
+          "ge_085": false,
+          "ge_070": false,
+          "fin_ge_085": false,
+          "fin_ge_070": false,
+          "steps": 60,
+          "diag": {
+            "ripr_bits": 0.7784,
+            "a3_persistence": 1.0,
+            "rejected_noisy_cells": 0,
+            "rejected_ghost_clusters": 0,
+            "refutations": 0,
+            "rebinds": 0,
+            "max_used_bits": 88,
+            "bind_ok": true
+          }
+        },
+        {
+          "regime": "F2_Official_ShortHorizon_60Steps",
+          "arm": "OCCAM_ON",
+          "seed": 4305,
+          "max_coverage": 0.317024,
+          "final_coverage": 0.150403,
+          "is_success": false,
+          "ge_085": false,
+          "ge_070": false,
+          "fin_ge_085": false,
+          "fin_ge_070": false,
+          "steps": 60,
+          "diag": {
+            "ripr_bits": 0.7784,
+            "a3_persistence": 1.0,
+            "rejected_noisy_cells": 0,
+            "rejected_ghost_clusters": 1,
+            "refutations": 0,
+            "rebinds": 0,
+            "max_used_bits": 88,
+            "bind_ok": true
+          }
+        },
+        {
+          "regime": "F2_Official_ShortHorizon_60Steps",
+          "arm": "OCCAM_ON",
+          "seed": 4306,
+          "max_coverage": 0.344744,
+          "final_coverage": 0.344744,
+          "is_success": false,
+          "ge_085": false,
+          "ge_070": false,
+          "fin_ge_085": false,
+          "fin_ge_070": false,
+          "steps": 60,
+          "diag": {
+            "ripr_bits": 1.0066,
+            "a3_persistence": 1.0,
+            "rejected_noisy_cells": 0,
+            "rejected_ghost_clusters": 1,
+            "refutations": 0,
+            "rebinds": 0,
+            "max_used_bits": 88,
+            "bind_ok": true
+          }
+        },
+        {
+          "regime": "F2_Official_ShortHorizon_60Steps",
+          "arm": "OCCAM_ON",
+          "seed": 4307,
+          "max_coverage": 0.137086,
+          "final_coverage": 0.043217,
+          "is_success": false,
+          "ge_085": false,
+          "ge_070": false,
+          "fin_ge_085": false,
+          "fin_ge_070": false,
+          "steps": 60,
+          "diag": {
+            "ripr_bits": 0.7784,
+            "a3_persistence": 1.0,
+            "rejected_noisy_cells": 0,
+            "rejected_ghost_clusters": 0,
+            "refutations": 0,
+            "rebinds": 0,
+            "max_used_bits": 88,
+            "bind_ok": true
+          }
+        }
+      ]
+    },
+    "F3_Official_ZeroPrior_vs_Pretrained": {
+      "mechanism": "Candid comparison vs published pretrained visuomotor/world-model baselines on unmodified 300-step gym_pusht/PushT-v0: Diffusion Policy / LeWM achieve ~85%-95% official success (>=0.95) after offline pretraining on ~200+ expert human demonstrations and GPU training, whereas our zero-pretraining, zero-demonstration, <=450-line online OCCAM agent starts tabula rasa every episode from raw pixels.",
+      "occam_on_r1_clean": {
+        "max_cov_mean": 0.8181,
+        "max_cov_median": 0.952,
+        "ge_070_rate": 0.8333,
+        "ge_085_rate": 0.8333,
+        "official_is_success_rate": 0.5417
+      },
+      "published_pretrained_reference_band": {
+        "diffusion_policy_official_success_band": [
+          0.85,
+          0.95
+        ],
+        "pretraining_demos_required": "200+ expert human trajectories (offline GPU training)",
+        "occam_pretraining_demos_required": 0,
+        "honest_gap_note": "Zero-prior online OCCAM trails pretrained imitation/world models on strict 0.95 final-precision success rate due to single-episode causal BIND/IDENTIFY overhead, discrete 96x96 pixel quantization (~5.3 wu/px), and simplified 2-parameter online limit-surface physics without offline visuomotor fine-motor demonstrations."
+      }
+    }
+  }
+}

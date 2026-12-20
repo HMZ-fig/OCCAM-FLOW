@@ -9,3 +9,16 @@ __pycache__/
 .venv/
 venv/
 _tmp_*/
+
+# Local environments and non-public research artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+.ipynb_checkpoints/
+pip-build-tracker-*/
+pip-ephem-wheel-cache-*/
+pip-install-*/
+pip-unpack-*/
+/research/jepa/runs/
+/archive/

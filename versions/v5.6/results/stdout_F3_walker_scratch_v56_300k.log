@@ -1,0 +1,50 @@
+HABITABILITY: {"status": "HABITABLE", "habitable": true, "act_dim": 6, "action_repeat": 4, "gamma_phys": 0.9801, "b_lambda_certified": 0.2282, "n_kept": 56, "grid_size": 8, "early_reward_nz_frac": 1.0}
+{"env_step": 25000, "elapsed_sec": 382.29, "env_steps_per_sec": 65.4, "stage": 1, "latent_mode": false, "eval_mean": 90.35, "eval_std": 51.82, "train_ep_recent": 89.48, "ema_nz": 1.0, "model_bits": 5202112, "apop_reclaimed_bits": 0, "latent_replay_bits_u4": 0, "frozen_drift": 0.0, "shift_triggers": 0, "redo_resets": 0, "duals": {"lam_dyn": 1.46463, "lam_rew": 1.46463, "lam_inv": 1.02074, "alpha_ent": 0.01309, "lam_bits": 0.0}, "loss": {"total": 4.3441, "q": 1.1366, "jepa_n": 0.5079, "rew_kl": 0.6999, "inv_n": 0.6727, "var": 0.0, "pi": -2.3083, "ent": 1.831, "z_std": 0.18378, "a_std": 0.6216, "q_std": 1.5151, "b_dyn": 0.0, "alpha_eres": 1.0, "sigma_alea": 0.0}, "shift_check": null}
+{"env_step": 50000, "elapsed_sec": 806.3, "env_steps_per_sec": 62.0, "stage": 1, "latent_mode": false, "eval_mean": 142.45, "eval_std": 4.21, "train_ep_recent": 108.18, "ema_nz": 1.0, "model_bits": 5202112, "apop_reclaimed_bits": 0, "latent_replay_bits_u4": 0, "frozen_drift": 0.0, "shift_triggers": 0, "redo_resets": 0, "duals": {"lam_dyn": 2.30528, "lam_rew": 2.30528, "lam_inv": 0.88781, "alpha_ent": 0.00791, "lam_bits": 0.0}, "loss": {"total": 5.6249, "q": 1.0294, "jepa_n": 0.4725, "rew_kl": 0.7661, "inv_n": 0.6809, "var": 0.0, "pi": -3.1286, "ent": 0.353, "z_std": 0.18268, "a_std": 0.7088, "q_std": 1.8596, "b_dyn": 0.0, "alpha_eres": 1.0, "sigma_alea": 0.0}, "shift_check": {"routed_idx": 0, "dyn_mse_n": 0.462, "shift_triggered": false}}
+FREEZE_TRIGGERED reason=schedule env_step=60000 used_bits=4922336 apop_reclaimed=279776
+{"env_step": 75000, "elapsed_sec": 1234.42, "env_steps_per_sec": 60.8, "stage": 1, "latent_mode": true, "eval_mean": 189.59, "eval_std": 118.0, "train_ep_recent": 201.5, "ema_nz": 1.0, "model_bits": 4922336, "apop_reclaimed_bits": 279776, "latent_replay_bits_u4": 21085120, "frozen_drift": 0.0, "shift_triggers": 0, "redo_resets": 0, "duals": {"lam_dyn": 3.0, "lam_rew": 2.5, "lam_inv": 0.85327, "alpha_ent": 0.00503, "lam_bits": 0.0}, "loss": {"total": 5.0135, "q": 1.0476, "jepa_n": 0.3893, "rew_kl": 0.6003, "inv_n": 0.0, "var": 0.0, "pi": -2.0787, "ent": -1.036, "z_std": 0.18457, "a_std": 0.7385, "q_std": 3.3066, "b_dyn": 0.0, "alpha_eres": 1.0, "sigma_alea": 0.0}, "shift_check": null}
+{"env_step": 100000, "elapsed_sec": 1654.51, "env_steps_per_sec": 60.4, "stage": 2, "latent_mode": true, "eval_mean": 252.97, "eval_std": 92.84, "train_ep_recent": 220.69, "ema_nz": 1.0, "model_bits": 6569840, "apop_reclaimed_bits": 279776, "latent_replay_bits_u4": 28113120, "frozen_drift": 0.0, "shift_triggers": 0, "redo_resets": 0, "duals": {"lam_dyn": 3.0, "lam_rew": 2.5, "lam_inv": 0.85327, "alpha_ent": 0.0049, "lam_bits": 0.0}, "loss": {"total": 5.1135, "q": 1.0466, "jepa_n": 0.4256, "rew_kl": 0.6012, "inv_n": 0.0, "var": 0.0, "pi": -1.7999, "ent": -1.705, "z_std": 0.18686, "a_std": 0.7474, "q_std": 6.5346, "b_dyn": 0.0, "alpha_eres": 1.0, "sigma_alea": 0.0}, "shift_check": {"routed_idx": 0, "dyn_mse_n": 0.4492, "shift_triggered": false}}
+{"env_step": 125000, "elapsed_sec": 2077.26, "env_steps_per_sec": 60.2, "stage": 2, "latent_mode": true, "eval_mean": 224.52, "eval_std": 102.67, "train_ep_recent": 308.21, "ema_nz": 1.0, "model_bits": 6569840, "apop_reclaimed_bits": 279776, "latent_replay_bits_u4": 35141120, "frozen_drift": 0.0, "shift_triggers": 0, "redo_resets": 0, "duals": {"lam_dyn": 3.0, "lam_rew": 2.5, "lam_inv": 0.85327, "alpha_ent": 0.00472, "lam_bits": 0.0}, "loss": {"total": 4.9472, "q": 1.0183, "jepa_n": 0.4293, "rew_kl": 0.5618, "inv_n": 0.0, "var": 0.0, "pi": -1.6425, "ent": -2.055, "z_std": 0.18897, "a_std": 0.7337, "q_std": 7.5409, "b_dyn": 0.0, "alpha_eres": 1.0, "sigma_alea": 0.0}, "shift_check": {"routed_idx": 0, "dyn_mse_n": 0.4069, "shift_triggered": false}}
+{"env_step": 150000, "elapsed_sec": 2505.77, "env_steps_per_sec": 59.9, "stage": 2, "latent_mode": true, "eval_mean": 368.02, "eval_std": 32.48, "train_ep_recent": 258.6, "ema_nz": 1.0, "model_bits": 6569840, "apop_reclaimed_bits": 279776, "latent_replay_bits_u4": 42169120, "frozen_drift": 0.0, "shift_triggers": 0, "redo_resets": 0, "duals": {"lam_dyn": 3.0, "lam_rew": 2.5, "lam_inv": 0.85327, "alpha_ent": 0.00494, "lam_bits": 0.0}, "loss": {"total": 5.1652, "q": 1.0528, "jepa_n": 0.4241, "rew_kl": 0.6325, "inv_n": 0.0, "var": 0.0, "pi": -1.5897, "ent": -1.714, "z_std": 0.19118, "a_std": 0.7373, "q_std": 8.1073, "b_dyn": 0.0, "alpha_eres": 1.0, "sigma_alea": 0.0}, "shift_check": {"routed_idx": 0, "dyn_mse_n": 0.3958, "shift_triggered": false}}
+Traceback (most recent call last):
+  File "/content/occam_v53/benchmarks/official_dmc_mujoco/latent_wm_6dof_v56/run_v56_fast.py", line 514, in <module>
+    main()
+    ~~~~^^
+  File "/content/occam_v53/benchmarks/official_dmc_mujoco/latent_wm_6dof_v56/run_v56_fast.py", line 510, in main
+    run_smoke(a) if a.smoke else run_full(a)
+                                 ~~~~~~~~^^^
+  File "/content/occam_v53/benchmarks/official_dmc_mujoco/latent_wm_6dof_v56/run_v56_fast.py", line 384, in run_full
+    sh_info = agent.step_router_and_shift(cur_buf, latent_mode=latent_mode, recent_n=2048, batch_size=64)
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/content/occam_v53/benchmarks/official_dmc_mujoco/latent_wm_6dof_v56/occam_v56_unified.py", line 1105, in step_router_and_shift
+    self.adapt_dynamics_shift_any(buf, latent_mode=latent_mode, steps=80, batch_size=128)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/occam_v53/benchmarks/official_dmc_mujoco/latent_wm_6dof_v56/occam_v56_unified.py", line 1132, in adapt_dynamics_shift_any
+    loss.backward()
+    ~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/_tensor.py", line 623, in backward
+    torch.autograd.backward(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        self, gradient, retain_graph, create_graph, inputs=inputs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/torch/autograd/__init__.py", line 395, in backward
+    _engine_run_backward(
+    ~~~~~~~~~~~~~~~~~~~~^
+        tensors,
+        ^^^^^^^^
+    ...<5 lines>...
+        accumulate_grad=True,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py", line 1072, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        t_outputs, *args, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )  # Calls into the C++ engine to run the backward pass
+    ^
+RuntimeError: element 0 of tensors does not require grad and does not have a grad_fn

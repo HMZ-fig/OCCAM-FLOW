@@ -32,15 +32,15 @@ REPO_ROOT = HERE.parents[1]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
-from occam_v5.immutable_kernel import ImmutableKernel
-from occam_v5.packed_int4_arena import (
+from occam_flow.v5.immutable_kernel import ImmutableKernel
+from occam_flow.v5.packed_int4_arena import (
     BINARY_MAGIC,
     INT4_OFFSET,
     PackedOrganArena,
     pack_int4_tensor,
     unpack_int4_tensor,
 )
-from occam_v5.world_model_v5 import DissipativeInt4Organ, _quantize_tensor_int4_symmetric
+from occam_flow.v5.world_model_v5 import DissipativeInt4Organ, _quantize_tensor_int4_symmetric
 
 
 def _logical_symmetric_int4_ref(t: torch.Tensor, group_size: int | None = None) -> torch.Tensor:
@@ -66,7 +66,7 @@ def _test_ast_and_hygiene() -> dict:
     audit = ImmutableKernel.verify_kernel_immutability()
     assert audit["passed"] is True, audit
 
-    arena_src_path = REPO_ROOT / "occam_v5" / "packed_int4_arena.py"
+    arena_src_path = REPO_ROOT / "occam_flow" / "v5" / "packed_int4_arena.py"
     test_src_path = Path(__file__).resolve()
     arena_text = arena_src_path.read_text(encoding="utf-8")
     test_text = test_src_path.read_text(encoding="utf-8")

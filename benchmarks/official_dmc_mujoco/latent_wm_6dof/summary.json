@@ -1,0 +1,241 @@
+{
+  "track": "w44b-latent-imagination-wm-highdof",
+  "mode": "smoke_cpu",
+  "device": "cpu",
+  "b_core": 512000,
+  "tasks": [
+    "cheetah/run",
+    "cartpole/swingup"
+  ],
+  "seeds": [
+    0,
+    1
+  ],
+  "ast_zero_leak_audit": {
+    "passed": true,
+    "ast_hits": [],
+    "text_hits": []
+  },
+  "cuda_device_audit": {
+    "passed": true,
+    "unplaced_allocs": []
+  },
+  "firewall_4task_audit": {
+    "cheetah/run": {
+      "real_kept": 46,
+      "real_total": 46,
+      "real_keep_rate": 1.0,
+      "decoy_kept": 0,
+      "decoy_total": 18,
+      "decoy_reject_rate": 1.0,
+      "b_lambda_certified": 0.3195,
+      "redlines_verified": true
+    },
+    "walker/walk": {
+      "real_kept": 41,
+      "real_total": 46,
+      "real_keep_rate": 0.8913,
+      "decoy_kept": 0,
+      "decoy_total": 18,
+      "decoy_reject_rate": 1.0,
+      "n_certified_active": 36,
+      "b_lambda_certified": 0.2388,
+      "redlines_verified": true
+    },
+    "cartpole/swingup": {
+      "real_kept": 44,
+      "real_total": 46,
+      "real_keep_rate": 0.9565,
+      "decoy_kept": 0,
+      "decoy_total": 18,
+      "decoy_reject_rate": 1.0,
+      "b_lambda_certified": 0.2657,
+      "redlines_verified": true
+    },
+    "reacher/hard": {
+      "real_kept": 44,
+      "real_total": 46,
+      "real_keep_rate": 0.9565,
+      "decoy_kept": 0,
+      "decoy_total": 18,
+      "decoy_reject_rate": 1.0,
+      "n_certified_active": 1,
+      "b_lambda_certified": 0.4688,
+      "redlines_verified": true
+    }
+  },
+  "aggregates": {
+    "cheetah/run": {
+      "Random_Action": {
+        "n_seeds": 2,
+        "mean_return": 14.45,
+        "std_return": 4.57
+      },
+      "Clean": {
+        "OCCAM_LatentWM": {
+          "n_seeds": 2,
+          "mean_return": 59.2,
+          "std_return": 3.12,
+          "mean_bits": 338302,
+          "mean_stage": 3.0,
+          "mean_rollout_err": 0.0491,
+          "mean_decoy_reject_rate": 1.0,
+          "mean_real_keep_rate": 1.0,
+          "total_overflows": 0
+        }
+      },
+      "NoisyTV_SwitchMirror": {
+        "OCCAM_LatentWM": {
+          "n_seeds": 2,
+          "mean_return": 35.88,
+          "std_return": 27.02,
+          "mean_bits": 338302,
+          "mean_stage": 3.0,
+          "mean_rollout_err": 0.0562,
+          "mean_decoy_reject_rate": 1.0,
+          "mean_real_keep_rate": 1.0,
+          "total_overflows": 0
+        },
+        "LatentWM_OFF_NoRIPr": {
+          "n_seeds": 2,
+          "mean_return": 10.07,
+          "std_return": 7.3,
+          "mean_bits": 338302,
+          "mean_stage": 3.0,
+          "mean_rollout_err": 0.0923,
+          "mean_decoy_reject_rate": 0.0,
+          "mean_real_keep_rate": 1.0,
+          "total_overflows": 0
+        }
+      }
+    },
+    "cartpole/swingup": {
+      "Random_Action": {
+        "n_seeds": 2,
+        "mean_return": 21.48,
+        "std_return": 0.59
+      },
+      "Clean": {
+        "OCCAM_LatentWM": {
+          "n_seeds": 2,
+          "mean_return": 70.59,
+          "std_return": 0.25,
+          "mean_bits": 123208,
+          "mean_stage": 1.0,
+          "mean_rollout_err": 0.0454,
+          "mean_decoy_reject_rate": 1.0,
+          "mean_real_keep_rate": 0.9219,
+          "total_overflows": 0
+        }
+      },
+      "NoisyTV_SwitchMirror": {
+        "OCCAM_LatentWM": {
+          "n_seeds": 2,
+          "mean_return": 68.7,
+          "std_return": 1.66,
+          "mean_bits": 222316,
+          "mean_stage": 2.0,
+          "mean_rollout_err": 0.0421,
+          "mean_decoy_reject_rate": 1.0,
+          "mean_real_keep_rate": 0.8913,
+          "total_overflows": 0
+        },
+        "LatentWM_OFF_NoRIPr": {
+          "n_seeds": 2,
+          "mean_return": 71.16,
+          "std_return": 0.3,
+          "mean_bits": 123208,
+          "mean_stage": 1.0,
+          "mean_rollout_err": 0.0366,
+          "mean_decoy_reject_rate": 0.0,
+          "mean_real_keep_rate": 1.0,
+          "total_overflows": 0
+        }
+      }
+    }
+  },
+  "cross_shift_transfer": {
+    "task": "cheetah/run",
+    "friction_scale": 0.25,
+    "gravity_scale": 1.4,
+    "freeze_int4_info": {
+      "frozen": true,
+      "reason": "ok",
+      "bits": 227024,
+      "pool_used_bits": 227024,
+      "pool_free_bits": 284976
+    },
+    "pre_shift_err_baseline": {
+      "mu": 0.058907767626993575,
+      "sd": 0.036821700859998356
+    },
+    "r_shift_detected": true,
+    "r_detect_step": 50,
+    "r_max_refute_log2": 19.908,
+    "sprout_info": {
+      "sprouted": true,
+      "organ1_bits": 18700,
+      "router_state_bits": 8,
+      "pool_used_bits": 245724,
+      "pool_capacity_bits": 512000
+    },
+    "shift_train_info": {
+      "trained": true,
+      "shift_loss": 1.2100375890731812
+    },
+    "pre_shift_int4_return": 84.75,
+    "post_shift_frozen_noadapt_return": 75.3,
+    "post_shift_soft_adapt_return": 35.05,
+    "post_shift_scratch_wipe_return": 16.18,
+    "post_shift_err_organ0": 0.1178,
+    "post_shift_err_organ1": 0.0666,
+    "router_weights_post_shift": [
+      0.0168,
+      0.9832
+    ],
+    "router_weights_reverted": [
+      0.0042,
+      0.9958
+    ],
+    "pool_used_bits": 245724,
+    "pool_capacity_bits": 512000,
+    "overflows": 0,
+    "wall_s": 34.96
+  },
+  "cross_task_transfer": null,
+  "failure_f1_full_noise": {
+    "task": "cheetah/run",
+    "distractor": "FullFrameRandomNoise",
+    "method": "OCCAM_LatentWM",
+    "seed": 0,
+    "env_steps": 320,
+    "eval_return": 2.45,
+    "eval_eps": [
+      2.45
+    ],
+    "train_curve": [
+      76.33,
+      6.36
+    ],
+    "bits_curve": [
+      0,
+      0,
+      0
+    ],
+    "final_stage": 0,
+    "final_neurons": 0,
+    "final_bits": 0,
+    "b_core": 512000,
+    "overflows": 0,
+    "final_rollout_err": 0.5,
+    "final_w_pressure": 22.428,
+    "b_lambda_certified": 0.0,
+    "decoy_kept": 0,
+    "decoy_reject_rate": 1.0,
+    "real_keep_rate": 0.0,
+    "wall_s": 3.63
+  },
+  "total_pool_overflows": 0,
+  "total_wall_s": 230.65,
+  "estimated_colab_l4_min": 26.5
+}

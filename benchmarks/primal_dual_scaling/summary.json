@@ -1,0 +1,385 @@
+{
+  "wave": "wave43-primal-dual-scaling",
+  "config": {
+    "seeds": 12,
+    "device": "cpu",
+    "colab_scale": false,
+    "b_core_bits": 512000
+  },
+  "timings_sec": {
+    "bench_a": 195.89,
+    "bench_b1_ordered": 3.132,
+    "bench_b2_revision": 0.701,
+    "failures": 4.221,
+    "total": 203.989
+  },
+  "zero_gt_ast_audit": {
+    "ast_zero_gt_passed": true,
+    "checked_file": "primal_dual_scaler.py",
+    "violations": 0
+  },
+  "bench_a_scaling": {
+    "n_seeds": 12,
+    "b_core": 512000,
+    "worlds": {
+      "W1_SimpleLinear": {
+        "OCCAM_PrimalDual_Pressure": {
+          "bits_mean": 552,
+          "bits_std": 0.0,
+          "val_mse_mean": 0.04952,
+          "val_mse_std": 0.016031,
+          "bit_efficiency_vs_dense": 430.507,
+          "total_overflows": 0,
+          "stage_mean": 1,
+          "stage_std": 0.0,
+          "depth_mean": 1,
+          "depth_std": 0.0,
+          "width_mean": 0,
+          "width_std": 0.0,
+          "neurons_mean": 8,
+          "neurons_std": 0.0
+        },
+        "OCCAM_NoPressure_FixedW": {
+          "bits_mean": 552,
+          "bits_std": 0.0,
+          "val_mse_mean": 0.04952,
+          "val_mse_std": 0.016031,
+          "bit_efficiency_vs_dense": 430.507,
+          "total_overflows": 0,
+          "stage_mean": 1,
+          "stage_std": 0.0,
+          "depth_mean": 1,
+          "depth_std": 0.0,
+          "width_mean": 0,
+          "width_std": 0.0,
+          "neurons_mean": 8,
+          "neurons_std": 0.0
+        },
+        "Naive_Pressure_NoRIPr": {
+          "bits_mean": 552,
+          "bits_std": 0.0,
+          "val_mse_mean": 0.04952,
+          "val_mse_std": 0.016031,
+          "bit_efficiency_vs_dense": 430.507,
+          "total_overflows": 0,
+          "stage_mean": 1,
+          "stage_std": 0.0,
+          "depth_mean": 1,
+          "depth_std": 0.0,
+          "width_mean": 0,
+          "width_std": 0.0,
+          "neurons_mean": 8,
+          "neurons_std": 0.0
+        },
+        "Fixed_Dense_Baseline": {
+          "bits_mean": 237640,
+          "bits_std": 0.0,
+          "val_mse_mean": 0.015423,
+          "val_mse_std": 0.002533,
+          "bit_efficiency_vs_dense": 1.0,
+          "total_overflows": 0,
+          "stage_mean": 5,
+          "stage_std": 0.0,
+          "depth_mean": 5,
+          "depth_std": 0.0,
+          "width_mean": 96,
+          "width_std": 0.0,
+          "neurons_mean": 392,
+          "neurons_std": 0.0
+        }
+      },
+      "W2_MediumNonlinear": {
+        "OCCAM_PrimalDual_Pressure": {
+          "bits_mean": 59158.666667,
+          "bits_std": 63796.717324,
+          "val_mse_mean": 0.091008,
+          "val_mse_std": 0.013711,
+          "bit_efficiency_vs_dense": 4.003,
+          "total_overflows": 0,
+          "stage_mean": 3.416667,
+          "stage_std": 0.668558,
+          "depth_mean": 3.416667,
+          "depth_std": 0.668558,
+          "width_mean": 58,
+          "width_std": 16.04539,
+          "neurons_mean": 158,
+          "neurons_std": 91.030464
+        },
+        "OCCAM_NoPressure_FixedW": {
+          "bits_mean": 665.333333,
+          "bits_std": 614.300686,
+          "val_mse_mean": 0.269524,
+          "val_mse_std": 0.056155,
+          "bit_efficiency_vs_dense": 355.924,
+          "total_overflows": 0,
+          "stage_mean": 1.083333,
+          "stage_std": 0.288675,
+          "depth_mean": 1.083333,
+          "depth_std": 0.288675,
+          "width_mean": 2,
+          "width_std": 6.928203,
+          "neurons_mean": 10,
+          "neurons_std": 6.928203
+        },
+        "Naive_Pressure_NoRIPr": {
+          "bits_mean": 59158.666667,
+          "bits_std": 63796.717324,
+          "val_mse_mean": 0.091008,
+          "val_mse_std": 0.013711,
+          "bit_efficiency_vs_dense": 4.003,
+          "total_overflows": 0,
+          "stage_mean": 3.416667,
+          "stage_std": 0.668558,
+          "depth_mean": 3.416667,
+          "depth_std": 0.668558,
+          "width_mean": 58,
+          "width_std": 16.04539,
+          "neurons_mean": 158,
+          "neurons_std": 91.030464
+        },
+        "Fixed_Dense_Baseline": {
+          "bits_mean": 236808,
+          "bits_std": 0.0,
+          "val_mse_mean": 0.086415,
+          "val_mse_std": 0.016709,
+          "bit_efficiency_vs_dense": 1.0,
+          "total_overflows": 0,
+          "stage_mean": 5,
+          "stage_std": 0.0,
+          "depth_mean": 5,
+          "depth_std": 0.0,
+          "width_mean": 96,
+          "width_std": 0.0,
+          "neurons_mean": 392,
+          "neurons_std": 0.0
+        }
+      },
+      "W3_HardMultiTask_DMC": {
+        "OCCAM_PrimalDual_Pressure": {
+          "bits_mean": 171920,
+          "bits_std": 75961.918574,
+          "val_mse_mean": 0.18559,
+          "val_mse_std": 0.023964,
+          "bit_efficiency_vs_dense": 1.423,
+          "total_overflows": 0,
+          "stage_mean": 4.5,
+          "stage_std": 0.522233,
+          "depth_mean": 4.5,
+          "depth_std": 0.522233,
+          "width_mean": 84,
+          "width_std": 12.533591,
+          "neurons_mean": 312,
+          "neurons_std": 87.735139
+        },
+        "OCCAM_NoPressure_FixedW": {
+          "bits_mean": 1368,
+          "bits_std": 0.0,
+          "val_mse_mean": 0.515586,
+          "val_mse_std": 0.041208,
+          "bit_efficiency_vs_dense": 178.836,
+          "total_overflows": 0,
+          "stage_mean": 1,
+          "stage_std": 0.0,
+          "depth_mean": 1,
+          "depth_std": 0.0,
+          "width_mean": 0,
+          "width_std": 0.0,
+          "neurons_mean": 12,
+          "neurons_std": 0.0
+        },
+        "Naive_Pressure_NoRIPr": {
+          "bits_mean": 171920,
+          "bits_std": 75961.918574,
+          "val_mse_mean": 0.18559,
+          "val_mse_std": 0.023964,
+          "bit_efficiency_vs_dense": 1.423,
+          "total_overflows": 0,
+          "stage_mean": 4.5,
+          "stage_std": 0.522233,
+          "depth_mean": 4.5,
+          "depth_std": 0.522233,
+          "width_mean": 84,
+          "width_std": 12.533591,
+          "neurons_mean": 312,
+          "neurons_std": 87.735139
+        },
+        "Fixed_Dense_Baseline": {
+          "bits_mean": 244648,
+          "bits_std": 0.0,
+          "val_mse_mean": 0.190768,
+          "val_mse_std": 0.028879,
+          "bit_efficiency_vs_dense": 1.0,
+          "total_overflows": 0,
+          "stage_mean": 5,
+          "stage_std": 0.0,
+          "depth_mean": 5,
+          "depth_std": 0.0,
+          "width_mean": 96,
+          "width_std": 0.0,
+          "neurons_mean": 396,
+          "neurons_std": 0.0
+        }
+      },
+      "W4_NoisyTV_SwitchingMirror": {
+        "OCCAM_PrimalDual_Pressure": {
+          "bits_mean": 64896,
+          "bits_std": 63465.103826,
+          "val_mse_mean": 0.096447,
+          "val_mse_std": 0.027086,
+          "bit_efficiency_vs_dense": 4.303,
+          "total_overflows": 0,
+          "real_bits_mean": 64896,
+          "real_bits_std": 63465.103826,
+          "decoy_bits_mean": 0,
+          "decoy_bits_std": 0.0,
+          "decoy_fraction_mean": 0.0,
+          "decoy_fraction_std": 0.0,
+          "decoy_ripr_fp_total": 0
+        },
+        "OCCAM_NoPressure_FixedW": {
+          "bits_mean": 842.666667,
+          "bits_std": 828.322877,
+          "val_mse_mean": 0.279156,
+          "val_mse_std": 0.089118,
+          "bit_efficiency_vs_dense": 331.377,
+          "total_overflows": 0,
+          "real_bits_mean": 842.666667,
+          "real_bits_std": 828.322877,
+          "decoy_bits_mean": 0,
+          "decoy_bits_std": 0.0,
+          "decoy_fraction_mean": 0.0,
+          "decoy_fraction_std": 0.0,
+          "decoy_ripr_fp_total": 0
+        },
+        "Naive_Pressure_NoRIPr": {
+          "bits_mean": 89461.333333,
+          "bits_std": 65466.669412,
+          "val_mse_mean": 0.096447,
+          "val_mse_std": 0.027086,
+          "bit_efficiency_vs_dense": 3.121,
+          "total_overflows": 0,
+          "real_bits_mean": 64896,
+          "real_bits_std": 63465.103826,
+          "decoy_bits_mean": 24565.333333,
+          "decoy_bits_std": 23626.772447,
+          "decoy_fraction_mean": 0.31068,
+          "decoy_fraction_std": 0.238868,
+          "decoy_ripr_fp_total": 0
+        },
+        "Fixed_Dense_Baseline": {
+          "bits_mean": 279240,
+          "bits_std": 0.0,
+          "val_mse_mean": 0.097261,
+          "val_mse_std": 0.034918,
+          "bit_efficiency_vs_dense": 1.0,
+          "total_overflows": 0,
+          "real_bits_mean": 93080,
+          "real_bits_std": 0.0,
+          "decoy_bits_mean": 186160,
+          "decoy_bits_std": 0.0,
+          "decoy_fraction_mean": 0.666667,
+          "decoy_fraction_std": 0.0,
+          "decoy_ripr_fp_total": 0
+        }
+      }
+    },
+    "tests": {
+      "strict_bits_ladder_W1_lt_W2_lt_W3": true,
+      "strict_depth_ladder_W1_lt_W2_lt_W3": true,
+      "wilcoxon_W2_mse_PrimalDual_lt_NoPressure_p": 0.000244140625,
+      "wilcoxon_W3_mse_PrimalDual_lt_NoPressure_p": 0.000244140625,
+      "wilcoxon_W4_decoy_bits_OCCAM_lt_NoRIPr_p": 0.000244140625,
+      "wilcoxon_W1_lt_W2_bits_p": 0.000244140625,
+      "wilcoxon_W2_lt_W3_bits_p": 0.00341796875,
+      "w4_occam_decoy_bits_max": 0,
+      "w4_occam_decoy_fraction_max": 0.0,
+      "total_pool_overflows_all_arms": 0
+    }
+  },
+  "bench_b1_ordered": {
+    "codex_j3_n748_D": 2241,
+    "codex_j3_n748_state_bits": 22,
+    "codex_j3_n748_state_count": 2507680,
+    "combinadic_bijection_checked": 1453,
+    "n_sequences": 200,
+    "total_bound_checks": 800,
+    "regret_bound_violations": 0,
+    "max_excess_over_bound_bits": -0.332607,
+    "mean_log2_wealth_fixed_share": 46.8712,
+    "mean_log2_wealth_static_bayes": 17.3073,
+    "mean_log2_wealth_naive_reset": 38.1544,
+    "by_switch_count": {
+      "0": {
+        "fixed_share_log2": 57.9172,
+        "static_bayes_log2": 58.9182,
+        "naive_reset_log2": 47.1978,
+        "violations": 0
+      },
+      "1": {
+        "fixed_share_log2": 50.151,
+        "static_bayes_log2": 14.7401,
+        "naive_reset_log2": 41.5771,
+        "violations": 0
+      },
+      "2": {
+        "fixed_share_log2": 44.3028,
+        "static_bayes_log2": 6.6318,
+        "naive_reset_log2": 37.1127,
+        "violations": 0
+      },
+      "4": {
+        "fixed_share_log2": 35.1137,
+        "static_bayes_log2": -11.0609,
+        "naive_reset_log2": 26.73,
+        "violations": 0
+      }
+    },
+    "wilcoxon_fs_gt_static_switching_p": 1.2713542439440005e-26,
+    "wilcoxon_fs_gt_reset_all_p": 2.3141904479078396e-34
+  },
+  "bench_b2_revision": {
+    "brute_force_small_poset_checks": 20,
+    "brute_force_discrepancies": 0,
+    "random_poset_instances": 200,
+    "three_term_identity_discrepancies": 0,
+    "negative_term_violations": 0,
+    "mean_loss_measurement": 2.16,
+    "mean_loss_commitment": 1.34,
+    "mean_loss_extrapolation": 11.19,
+    "ood_total_queries": 7200,
+    "ood_wrong_rate_forced_low": 0.4081,
+    "ood_wrong_rate_forced_high": 0.3319,
+    "ood_wrong_rate_interval_guard": 0.0649,
+    "ood_abstain_rate_interval_guard": 0.6103,
+    "live_antichain_compilation": [
+      {
+        "input_feature_width_W": 16,
+        "n_minimal_clauses": 5,
+        "low_max_states": 10,
+        "low_b_live_bits": 4,
+        "high_max_states": 6,
+        "high_b_live_bits": 3,
+        "compression_ratio_W_over_b_live": 4.0
+      },
+      {
+        "input_feature_width_W": 24,
+        "n_minimal_clauses": 7,
+        "low_max_states": 24,
+        "low_b_live_bits": 5,
+        "high_max_states": 8,
+        "high_b_live_bits": 3,
+        "compression_ratio_W_over_b_live": 4.8
+      },
+      {
+        "input_feature_width_W": 32,
+        "n_minimal_clauses": 10,
+        "low_max_states": 121,
+        "low_b_live_bits": 7,
+        "high_max_states": 13,
+        "high_b_live_bits": 4,
+        "compression_ratio_W_over_b_live": 4.57
+      }
+    ]
+  },
+  "honest_failures_verified": 3
+}

@@ -1,0 +1,48 @@
+{
+  "suite": "V5.8 Flow-Takeover Tree 5-Seed Empirical Falsification",
+  "exp1_tree_dp_hybrid": {
+    "n_seeds": 5,
+    "premature_takeovers": 0,
+    "hybrid_nll_tree_mean": 0.4136,
+    "hybrid_nll_mono_mean": 1.8657,
+    "hybrid_nll_gain_pct": 77.83,
+    "smooth_flop_cut_pct": 50.0,
+    "routes_smooth": [
+      "BRANCH_C_TEMPORAL_RG",
+      "BRANCH_C_TEMPORAL_RG",
+      "BRANCH_C_TEMPORAL_RG",
+      "BRANCH_C_TEMPORAL_RG",
+      "BRANCH_C_TEMPORAL_RG"
+    ],
+    "routes_hybrid": [
+      "BRANCH_B_CONTACT_GATE",
+      "BRANCH_B_CONTACT_GATE",
+      "BRANCH_B_CONTACT_GATE",
+      "BRANCH_B_CONTACT_GATE",
+      "BRANCH_B_CONTACT_GATE"
+    ],
+    "passed_kill_criteria": true
+  },
+  "exp2_water_filling_balance": {
+    "n_seeds": 5,
+    "wf_unctrl_bit_share_pct": 0.0,
+    "ungated_unctrl_bit_share_pct": 100.0,
+    "wf_depth_gap_mean": 0.2,
+    "df_depth_gap_mean": 9.0,
+    "wf_ood_mse": 0.2949,
+    "df_ood_mse": 0.6201,
+    "ungated_ood_mse": 1.6701,
+    "passed_kill_criteria": true
+  },
+  "exp3_hibernate_vs_apoptosis": {
+    "n_seeds": 20,
+    "stationary_false_alarm_rate": 0.0,
+    "hibernate_recovery_ticks_mean": 73.5,
+    "apoptosis_relearn_ticks_mean": 472.5,
+    "recovery_speedup_x": 6.43,
+    "whittle_eviction_exact_rate": 1.0,
+    "passed_kill_criteria": true
+  },
+  "all_passed": true,
+  "elapsed_sec": 0.074
+}

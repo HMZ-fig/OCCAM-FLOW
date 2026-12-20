@@ -1,0 +1,360 @@
+{
+  "track": "g3-meta-maintained-theory-tower-kernel",
+  "runtime_sec": {
+    "total": 3.762,
+    "part_a": 0.397,
+    "part_b": 2.162,
+    "part_c_failures": 1.203
+  },
+  "part_a_invariants": {
+    "kernel_line_count": 318,
+    "unified_pool_invariants": {
+      "init_used_bits": 68,
+      "b_core": 128,
+      "d_out": 48,
+      "meta_policies_resident": [
+        "LEVEL_DISPATCH",
+        "PROMOTE_TAKEOVER",
+        "FREEZE_THAW",
+        "DAMPED_RETIRE",
+        "DPI_AUDIT"
+      ],
+      "deferred_evict_rejected": true,
+      "outlet_overflow_rejected": true,
+      "axiom_referee_immutable": true
+    },
+    "paid_referee_and_handover": {
+      "root_4096_gap_ulp": 2,
+      "exact_martingale_tree_nodes": 511,
+      "max_float_optimism": 0.0,
+      "ville_bound_rate": "1/512",
+      "handover_r_star": "1/2",
+      "handover_c_join": "1/2",
+      "handover_n_modes": 6,
+      "handover_prefix_ok": 3200,
+      "handover_prefix_total": 3200,
+      "naive_reset_prefix_failures": 154,
+      "max_empirical_margin": "1/2",
+      "subcritical_positive_cycle_rejected": true
+    },
+    "dpi_and_endpoint_audit": {
+      "dpi_steps_verified": 32,
+      "max_monotonicity_violation": 1.6653345369377348e-16,
+      "max_chain_err": 5e-12,
+      "decoy_max_delta_b": 0.0,
+      "decoy_max_raw_mi": 0.414761,
+      "true_min_delta_b": 0.617393,
+      "drifted_leaf_blocked_guarded_of_64": 64,
+      "drifted_leaf_blocked_unguarded_of_64": 0,
+      "atomic_peelback_ok_of_64": 64,
+      "dropped_ticks": 0,
+      "pending_lost": 0,
+      "peelback_latency_ticks_mean": 5.0
+    },
+    "meta_self_freezing": {
+      "null_false_freezes_of_64": 0,
+      "true_freezes_of_64": 64,
+      "plastic_to_frozen_bits": "48b -> 8b + 16b R-guard (24b freed)",
+      "stationary_false_revokes": 0,
+      "paid_referee_coverage_violations": 0,
+      "mean_freeze_round": 19.46875,
+      "mean_thaw_latency_ticks": 5.0
+    }
+  },
+  "part_b_64seed_6phase_benchmark": {
+    "n_seeds": 64,
+    "ticks_per_seed": 264,
+    "b_core": 128,
+    "d_out": 48,
+    "causal_ripr_bits": 0.617393,
+    "decoy_ripr_bits": 0.0,
+    "decoy_raw_mi_bits": 0.496962,
+    "architectures": {
+      "Flat_SingleLevel": {
+        "net_payoff": {
+          "mean": 226.280338,
+          "ci95": 5.011692
+        },
+        "service_accuracy": {
+          "mean": 0.708866,
+          "ci95": 0.006877
+        },
+        "sensing_total": {
+          "mean": 1630.46875,
+          "ci95": 4.94008
+        },
+        "sensing_efficiency": {
+          "mean": 0.11483,
+          "ci95": 0.001374
+        },
+        "decoy_admission_total": 0,
+        "overflows_total": 0,
+        "overflow_seeds": 0,
+        "max_peak_bits": 28,
+        "certified_paid_gain": {
+          "mean": 0.0,
+          "ci95": 0.0
+        },
+        "paid_coverage_violations_total": 0,
+        "paid_prefixes_audited": 0,
+        "p5_accuracy": {
+          "mean": 0.582741,
+          "ci95": 0.022977
+        },
+        "p6_accuracy": {
+          "mean": 0.613991,
+          "ci95": 0.025613
+        },
+        "mean_freezes": 0.0,
+        "mean_retires": 0.0,
+        "mean_dormant_wakeups": 0.0
+      },
+      "Static_Handcoded": {
+        "net_payoff": {
+          "mean": 136.5694,
+          "ci95": 2.678634
+        },
+        "service_accuracy": {
+          "mean": 0.809777,
+          "ci95": 0.004777
+        },
+        "sensing_total": {
+          "mean": 2458.09375,
+          "ci95": 9.642767
+        },
+        "sensing_efficiency": {
+          "mean": 0.086974,
+          "ci95": 0.000435
+        },
+        "decoy_admission_total": 0,
+        "overflows_total": 0,
+        "overflow_seeds": 0,
+        "max_peak_bits": 128,
+        "certified_paid_gain": {
+          "mean": 0.0,
+          "ci95": 0.0
+        },
+        "paid_coverage_violations_total": 0,
+        "paid_prefixes_audited": 0,
+        "p5_accuracy": {
+          "mean": 0.704901,
+          "ci95": 0.014931
+        },
+        "p6_accuracy": {
+          "mean": 0.687855,
+          "ci95": 0.015345
+        },
+        "mean_freezes": 0.0,
+        "mean_retires": 1.90625,
+        "mean_dormant_wakeups": 0.046875
+      },
+      "ZeroDamping": {
+        "net_payoff": {
+          "mean": 378.972425,
+          "ci95": 4.16975
+        },
+        "service_accuracy": {
+          "mean": 0.856416,
+          "ci95": 0.00467
+        },
+        "sensing_total": {
+          "mean": 1040.96875,
+          "ci95": 12.060465
+        },
+        "sensing_efficiency": {
+          "mean": 0.2178,
+          "ci95": 0.003402
+        },
+        "decoy_admission_total": 0,
+        "overflows_total": 0,
+        "overflow_seeds": 0,
+        "max_peak_bits": 108,
+        "certified_paid_gain": {
+          "mean": 6.686707,
+          "ci95": 0.716518
+        },
+        "paid_coverage_violations_total": 0,
+        "paid_prefixes_audited": 6483,
+        "p5_accuracy": {
+          "mean": 0.782315,
+          "ci95": 0.013154
+        },
+        "p6_accuracy": {
+          "mean": 0.774503,
+          "ci95": 0.014958
+        },
+        "mean_freezes": 3.5625,
+        "mean_retires": 2.984375,
+        "mean_dormant_wakeups": 0.0
+      },
+      "InfiniteDamping": {
+        "net_payoff": {
+          "mean": 342.482888,
+          "ci95": 6.147726
+        },
+        "service_accuracy": {
+          "mean": 0.834576,
+          "ci95": 0.005962
+        },
+        "sensing_total": {
+          "mean": 1168.671875,
+          "ci95": 20.548914
+        },
+        "sensing_efficiency": {
+          "mean": 0.189899,
+          "ci95": 0.005018
+        },
+        "decoy_admission_total": 0,
+        "overflows_total": 2086,
+        "overflow_seeds": 62,
+        "max_peak_bits": 128,
+        "certified_paid_gain": {
+          "mean": 6.034195,
+          "ci95": 0.565729
+        },
+        "paid_coverage_violations_total": 0,
+        "paid_prefixes_audited": 5500,
+        "p5_accuracy": {
+          "mean": 0.511719,
+          "ci95": 0.023224
+        },
+        "p6_accuracy": {
+          "mean": 0.913707,
+          "ci95": 0.01328
+        },
+        "mean_freezes": 3.375,
+        "mean_retires": 0.0,
+        "mean_dormant_wakeups": 1.015625
+      },
+      "OCCAM_v3_Meta_Maintained_Tower": {
+        "net_payoff": {
+          "mean": 392.101413,
+          "ci95": 4.162362
+        },
+        "service_accuracy": {
+          "mean": 0.875237,
+          "ci95": 0.004402
+        },
+        "sensing_total": {
+          "mean": 1002.921875,
+          "ci95": 12.312089
+        },
+        "sensing_efficiency": {
+          "mean": 0.2311,
+          "ci95": 0.003699
+        },
+        "decoy_admission_total": 0,
+        "overflows_total": 0,
+        "overflow_seeds": 0,
+        "max_peak_bits": 128,
+        "certified_paid_gain": {
+          "mean": 7.709656,
+          "ci95": 0.657006
+        },
+        "paid_coverage_violations_total": 0,
+        "paid_prefixes_audited": 6622,
+        "p5_accuracy": {
+          "mean": 0.800071,
+          "ci95": 0.01328
+        },
+        "p6_accuracy": {
+          "mean": 0.869318,
+          "ci95": 0.00936
+        },
+        "mean_freezes": 4.09375,
+        "mean_retires": 0.96875,
+        "mean_dormant_wakeups": 1.015625
+      }
+    },
+    "paired_sign_tests_occam_v3_vs": {
+      "Flat_SingleLevel": {
+        "net_payoff": {
+          "wins": 64,
+          "losses": 0,
+          "ties": 0,
+          "p_one_sided": 5.421010862427522e-20
+        },
+        "service_accuracy": {
+          "wins": 64,
+          "losses": 0,
+          "ties": 0,
+          "p_one_sided": 5.421010862427522e-20
+        },
+        "sensing_efficiency": {
+          "wins": 64,
+          "losses": 0,
+          "ties": 0,
+          "p_one_sided": 5.421010862427522e-20
+        },
+        "delta_payoff_mean": 165.8211,
+        "delta_acc_pp": 16.637
+      },
+      "Static_Handcoded": {
+        "net_payoff": {
+          "wins": 64,
+          "losses": 0,
+          "ties": 0,
+          "p_one_sided": 5.421010862427522e-20
+        },
+        "service_accuracy": {
+          "wins": 64,
+          "losses": 0,
+          "ties": 0,
+          "p_one_sided": 5.421010862427522e-20
+        },
+        "sensing_efficiency": {
+          "wins": 64,
+          "losses": 0,
+          "ties": 0,
+          "p_one_sided": 5.421010862427522e-20
+        },
+        "delta_payoff_mean": 255.532,
+        "delta_acc_pp": 6.546
+      },
+      "ZeroDamping": {
+        "net_payoff": {
+          "wins": 62,
+          "losses": 2,
+          "ties": 0,
+          "p_one_sided": 1.1281123604711674e-16
+        },
+        "service_accuracy": {
+          "wins": 63,
+          "losses": 0,
+          "ties": 1,
+          "p_one_sided": 1.0842021724855044e-19
+        },
+        "sensing_efficiency": {
+          "wins": 62,
+          "losses": 2,
+          "ties": 0,
+          "p_one_sided": 1.1281123604711674e-16
+        },
+        "delta_payoff_mean": 13.129,
+        "delta_acc_pp": 1.882
+      },
+      "InfiniteDamping": {
+        "net_payoff": {
+          "wins": 62,
+          "losses": 0,
+          "ties": 2,
+          "p_one_sided": 2.168404344971009e-19
+        },
+        "service_accuracy": {
+          "wins": 62,
+          "losses": 0,
+          "ties": 2,
+          "p_one_sided": 2.168404344971009e-19
+        },
+        "sensing_efficiency": {
+          "wins": 62,
+          "losses": 0,
+          "ties": 2,
+          "p_one_sided": 2.168404344971009e-19
+        },
+        "delta_payoff_mean": 49.6185,
+        "delta_acc_pp": 4.066
+      }
+    }
+  }
+}

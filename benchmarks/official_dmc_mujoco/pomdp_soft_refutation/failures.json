@@ -1,0 +1,112 @@
+{
+  "F1_LongBlackout_LyapunovDivergence": {
+    "description": "Sweep K_black in {2,5,10,20,35} macro-steps on cartpole/swingup (period=K_black+7): open-loop latent belief inevitably diverges past chaotic pendulum Lyapunov horizon (K_black >= 20-35), while ContinuationAgeGate discharges and IntervalAbstentionGuard flags unobservable drift.",
+    "n_seeds": 8,
+    "seeds": [
+      4240,
+      4241,
+      4242,
+      4243,
+      4244,
+      4245,
+      4246,
+      4247
+    ],
+    "sweep": {
+      "K_2": {
+        "K_black": 2,
+        "period": 9,
+        "n_seeds": 8,
+        "return_mean": 551.62,
+        "return_std": 211.62,
+        "blackout_mse_mean": 0.04943,
+        "blackout_mse_std": 0.10109,
+        "age_gate_discharge_seed_rate": 0.0,
+        "mean_discharged_steps": 0.0,
+        "mean_blackout_steps": 54.0,
+        "guard_abstain_or_neg_blind_frac": 0.0
+      },
+      "K_5": {
+        "K_black": 5,
+        "period": 12,
+        "n_seeds": 8,
+        "return_mean": 420.35,
+        "return_std": 124.18,
+        "blackout_mse_mean": 0.26045,
+        "blackout_mse_std": 0.18495,
+        "age_gate_discharge_seed_rate": 0.0,
+        "mean_discharged_steps": 0.0,
+        "mean_blackout_steps": 101.0,
+        "guard_abstain_or_neg_blind_frac": 0.0
+      },
+      "K_10": {
+        "K_black": 10,
+        "period": 17,
+        "n_seeds": 8,
+        "return_mean": 287.81,
+        "return_std": 67.28,
+        "blackout_mse_mean": 0.35982,
+        "blackout_mse_std": 0.16284,
+        "age_gate_discharge_seed_rate": 0.0,
+        "mean_discharged_steps": 0.0,
+        "mean_blackout_steps": 143.0,
+        "guard_abstain_or_neg_blind_frac": 0.3916
+      },
+      "K_20": {
+        "K_black": 20,
+        "period": 27,
+        "n_seeds": 8,
+        "return_mean": 200.98,
+        "return_std": 32.99,
+        "blackout_mse_mean": 0.93924,
+        "blackout_mse_std": 0.17524,
+        "age_gate_discharge_seed_rate": 1.0,
+        "mean_discharged_steps": 81.0,
+        "mean_blackout_steps": 180.0,
+        "guard_abstain_or_neg_blind_frac": 0.7
+      },
+      "K_35": {
+        "K_black": 35,
+        "period": 42,
+        "n_seeds": 8,
+        "return_mean": 199.19,
+        "return_std": 38.86,
+        "blackout_mse_mean": 1.35678,
+        "blackout_mse_std": 0.14673,
+        "age_gate_discharge_seed_rate": 1.0,
+        "mean_discharged_steps": 140.0,
+        "mean_blackout_steps": 206.0,
+        "guard_abstain_or_neg_blind_frac": 0.8252
+      }
+    }
+  },
+  "F2_PermanentSensorDeath": {
+    "description": "100% permanent blackout after macro-step 20 on cartpole/swingup (230 consecutive blind steps): proves finite open-loop predictability ceiling with monotone early->mid->late MSE divergence and 0.0% hallucinated certainty after ContinuationAgeGate discharge.",
+    "n_seeds": 8,
+    "seeds": [
+      4240,
+      4241,
+      4242,
+      4243,
+      4244,
+      4245,
+      4246,
+      4247
+    ],
+    "return_mean": 192.62,
+    "return_std": 57.38,
+    "early_mse_steps_20_25": 1.01309,
+    "mid_mse_steps_26_39": 1.3773,
+    "late_mse_steps_40_249": 1.77337,
+    "first_discharge_step_mean": 31.0,
+    "post_discharge_flagged_rate": 1.0,
+    "post_discharge_hallucinated_pos_rate": 0.0
+  },
+  "Uncontrollable_Negative_Control_Recurrent": {
+    "n_seeds": 8,
+    "decoy_admission_rate": 0.0,
+    "false_gru_admission_count": 0,
+    "max_gru_bits": 0,
+    "max_cert_patches": 0
+  }
+}

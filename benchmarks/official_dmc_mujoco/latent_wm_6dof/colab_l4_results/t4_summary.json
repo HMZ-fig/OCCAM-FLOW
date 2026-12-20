@@ -1,0 +1,346 @@
+{
+  "track": "w44b-latent-imagination-wm-highdof",
+  "mode": "colab_l4_4m_fast",
+  "device": "cuda",
+  "b_core": 4000000,
+  "tasks": [
+    "cheetah/run",
+    "walker/walk",
+    "cartpole/swingup",
+    "reacher/hard"
+  ],
+  "seeds": [
+    0,
+    1
+  ],
+  "ast_zero_leak_audit": {
+    "passed": true,
+    "ast_hits": [],
+    "text_hits": []
+  },
+  "cuda_device_audit": {
+    "passed": true,
+    "unplaced_allocs": []
+  },
+  "firewall_4task_audit": {
+    "cheetah/run": {
+      "real_kept": 46,
+      "real_total": 46,
+      "real_keep_rate": 1.0,
+      "decoy_kept": 0,
+      "decoy_total": 18,
+      "decoy_reject_rate": 1.0,
+      "b_lambda_certified": 0.3193,
+      "redlines_verified": true
+    },
+    "walker/walk": {
+      "real_kept": 41,
+      "real_total": 46,
+      "real_keep_rate": 0.8913,
+      "decoy_kept": 0,
+      "decoy_total": 18,
+      "decoy_reject_rate": 1.0,
+      "n_certified_active": 36,
+      "b_lambda_certified": 0.2339,
+      "redlines_verified": true
+    },
+    "cartpole/swingup": {
+      "real_kept": 43,
+      "real_total": 46,
+      "real_keep_rate": 0.9348,
+      "decoy_kept": 0,
+      "decoy_total": 18,
+      "decoy_reject_rate": 1.0,
+      "b_lambda_certified": 0.2927,
+      "redlines_verified": true
+    },
+    "reacher/hard": {
+      "real_kept": 44,
+      "real_total": 46,
+      "real_keep_rate": 0.9565,
+      "decoy_kept": 0,
+      "decoy_total": 18,
+      "decoy_reject_rate": 1.0,
+      "n_certified_active": 1,
+      "b_lambda_certified": 0.2996,
+      "redlines_verified": true
+    }
+  },
+  "aggregates": {
+    "cheetah/run": {
+      "Random_Action": {
+        "n_seeds": 2,
+        "mean_return": 14.77,
+        "std_return": 7.89
+      },
+      "Clean": {
+        "OCCAM_LatentWM": {
+          "n_seeds": 2,
+          "mean_return": 55.27,
+          "std_return": 19.92,
+          "mean_bits": 3447800,
+          "mean_stage": 6.0,
+          "mean_rollout_err": 0.1156,
+          "mean_decoy_reject_rate": 1.0,
+          "mean_real_keep_rate": 0.9922,
+          "total_overflows": 0
+        }
+      },
+      "NoisyTV_SwitchMirror": {
+        "OCCAM_LatentWM": {
+          "n_seeds": 2,
+          "mean_return": 76.11,
+          "std_return": 22.52,
+          "mean_bits": 3447800,
+          "mean_stage": 6.0,
+          "mean_rollout_err": 0.1264,
+          "mean_decoy_reject_rate": 1.0,
+          "mean_real_keep_rate": 0.9891,
+          "total_overflows": 0
+        },
+        "LatentWM_OFF_NoRIPr": {
+          "n_seeds": 2,
+          "mean_return": 89.43,
+          "std_return": 35.74,
+          "mean_bits": 3447800,
+          "mean_stage": 6.0,
+          "mean_rollout_err": 0.122,
+          "mean_decoy_reject_rate": 0.0,
+          "mean_real_keep_rate": 1.0,
+          "total_overflows": 0
+        }
+      }
+    },
+    "walker/walk": {
+      "Random_Action": {
+        "n_seeds": 2,
+        "mean_return": 57.19,
+        "std_return": 10.81
+      },
+      "Clean": {
+        "OCCAM_LatentWM": {
+          "n_seeds": 2,
+          "mean_return": 47.48,
+          "std_return": 10.2,
+          "mean_bits": 3447800,
+          "mean_stage": 6.0,
+          "mean_rollout_err": 0.1196,
+          "mean_decoy_reject_rate": 1.0,
+          "mean_real_keep_rate": 0.9454,
+          "total_overflows": 0
+        }
+      },
+      "NoisyTV_SwitchMirror": {
+        "OCCAM_LatentWM": {
+          "n_seeds": 2,
+          "mean_return": 61.88,
+          "std_return": 5.8,
+          "mean_bits": 3447800,
+          "mean_stage": 6.0,
+          "mean_rollout_err": 0.1285,
+          "mean_decoy_reject_rate": 1.0,
+          "mean_real_keep_rate": 0.9239,
+          "total_overflows": 0
+        },
+        "LatentWM_OFF_NoRIPr": {
+          "n_seeds": 2,
+          "mean_return": 80.11,
+          "std_return": 22.65,
+          "mean_bits": 3447800,
+          "mean_stage": 6.0,
+          "mean_rollout_err": 0.107,
+          "mean_decoy_reject_rate": 0.0,
+          "mean_real_keep_rate": 1.0,
+          "total_overflows": 0
+        }
+      }
+    },
+    "cartpole/swingup": {
+      "Random_Action": {
+        "n_seeds": 2,
+        "mean_return": 33.89,
+        "std_return": 17.21
+      },
+      "Clean": {
+        "OCCAM_LatentWM": {
+          "n_seeds": 2,
+          "mean_return": 189.52,
+          "std_return": 24.94,
+          "mean_bits": 3435760,
+          "mean_stage": 6.0,
+          "mean_rollout_err": 0.1023,
+          "mean_decoy_reject_rate": 1.0,
+          "mean_real_keep_rate": 0.9141,
+          "total_overflows": 0
+        }
+      },
+      "NoisyTV_SwitchMirror": {
+        "OCCAM_LatentWM": {
+          "n_seeds": 2,
+          "mean_return": 47.48,
+          "std_return": 24.44,
+          "mean_bits": 3435760,
+          "mean_stage": 6.0,
+          "mean_rollout_err": 0.1377,
+          "mean_decoy_reject_rate": 1.0,
+          "mean_real_keep_rate": 0.8804,
+          "total_overflows": 0
+        },
+        "LatentWM_OFF_NoRIPr": {
+          "n_seeds": 2,
+          "mean_return": 136.81,
+          "std_return": 4.88,
+          "mean_bits": 2480032,
+          "mean_stage": 5.5,
+          "mean_rollout_err": 0.0908,
+          "mean_decoy_reject_rate": 0.0,
+          "mean_real_keep_rate": 1.0,
+          "total_overflows": 0
+        }
+      }
+    },
+    "reacher/hard": {
+      "Random_Action": {
+        "n_seeds": 2,
+        "mean_return": 16.5,
+        "std_return": 16.5
+      },
+      "Clean": {
+        "OCCAM_LatentWM": {
+          "n_seeds": 2,
+          "mean_return": 4.5,
+          "std_return": 0.5,
+          "mean_bits": 3438168,
+          "mean_stage": 6.0,
+          "mean_rollout_err": 0.0601,
+          "mean_decoy_reject_rate": 1.0,
+          "mean_real_keep_rate": 0.9766,
+          "total_overflows": 0
+        }
+      },
+      "NoisyTV_SwitchMirror": {
+        "OCCAM_LatentWM": {
+          "n_seeds": 2,
+          "mean_return": 6.5,
+          "std_return": 2.5,
+          "mean_bits": 3438168,
+          "mean_stage": 6.0,
+          "mean_rollout_err": 0.0725,
+          "mean_decoy_reject_rate": 1.0,
+          "mean_real_keep_rate": 0.9674,
+          "total_overflows": 0
+        },
+        "LatentWM_OFF_NoRIPr": {
+          "n_seeds": 2,
+          "mean_return": 7.0,
+          "std_return": 6.0,
+          "mean_bits": 222884,
+          "mean_stage": 2.0,
+          "mean_rollout_err": 0.0648,
+          "mean_decoy_reject_rate": 0.0,
+          "mean_real_keep_rate": 1.0,
+          "total_overflows": 0
+        }
+      }
+    }
+  },
+  "cross_shift_transfer": {
+    "task": "cheetah/run",
+    "friction_scale": 0.25,
+    "gravity_scale": 1.4,
+    "freeze_int4_info": {
+      "frozen": true,
+      "reason": "ok",
+      "bits": 3447800,
+      "pool_used_bits": 3447800,
+      "pool_free_bits": 552200
+    },
+    "pre_shift_err_baseline": {
+      "mu": 0.1449629007817081,
+      "sd": 0.0344604382312424
+    },
+    "r_shift_detected": true,
+    "r_detect_step": 60,
+    "r_max_refute_log2": 34.194,
+    "sprout_info": {
+      "sprouted": true,
+      "organ1_bits": 59644,
+      "router_state_bits": 8,
+      "pool_used_bits": 3507444,
+      "pool_capacity_bits": 4000000
+    },
+    "shift_train_info": {
+      "trained": true,
+      "shift_loss": 2.127340078353882
+    },
+    "pre_shift_int4_return": 77.69,
+    "post_shift_frozen_noadapt_return": 35.58,
+    "post_shift_soft_adapt_return": 43.83,
+    "post_shift_scratch_wipe_return": 2.65,
+    "post_shift_err_organ0": 0.182,
+    "post_shift_err_organ1": 0.1384,
+    "router_weights_post_shift": [
+      0.0042,
+      0.9958
+    ],
+    "router_weights_reverted": [
+      0.0546,
+      0.9454
+    ],
+    "pool_used_bits": 3507444,
+    "pool_capacity_bits": 4000000,
+    "overflows": 0,
+    "wall_s": 200.7
+  },
+  "cross_task_transfer": {
+    "source_stage": 6,
+    "target_task": "walker/walk",
+    "frozen_encoder_reused": true,
+    "train_curve": [
+      55.91,
+      72.55,
+      18.31,
+      38.97,
+      32.59,
+      56.1
+    ],
+    "eval_return": 57.02,
+    "pool_used_bits": 3447800,
+    "wall_s": 110.85
+  },
+  "failure_f1_full_noise": {
+    "task": "cheetah/run",
+    "distractor": "FullFrameRandomNoise",
+    "method": "OCCAM_LatentWM",
+    "seed": 0,
+    "env_steps": 320,
+    "eval_return": 2.45,
+    "eval_eps": [
+      2.45
+    ],
+    "train_curve": [
+      76.33,
+      6.36
+    ],
+    "bits_curve": [
+      0,
+      0,
+      0
+    ],
+    "final_stage": 0,
+    "final_neurons": 0,
+    "final_bits": 0,
+    "b_core": 4000000,
+    "overflows": 0,
+    "final_rollout_err": 0.5,
+    "final_w_pressure": 22.428,
+    "b_lambda_certified": 0.0,
+    "decoy_kept": 0,
+    "decoy_reject_rate": 1.0,
+    "real_keep_rate": 0.0,
+    "wall_s": 16.99
+  },
+  "total_pool_overflows": 0,
+  "total_wall_s": 3145.43,
+  "estimated_colab_l4_min": 52.4
+}

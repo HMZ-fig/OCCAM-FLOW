@@ -1,0 +1,2782 @@
+{
+  "delayed/root": {
+    "config": {
+      "core_bits": 1048576,
+      "degree": 2,
+      "delay": 3,
+      "edits": false,
+      "epoch": 128,
+      "geometric_risk": false,
+      "lines": 4,
+      "probe_blocks": 4,
+      "recall": true,
+      "screen_rows": 200000,
+      "steps": 1536
+    },
+    "runs": [
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 779,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "delayed",
+        "seed": 2100,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 776,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "delayed",
+        "seed": 2101,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 770,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "delayed",
+        "seed": 2102,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 747,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "delayed",
+        "seed": 2103,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 769,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "delayed",
+        "seed": 2104,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      }
+    ],
+    "totals": {
+      "active": 0,
+      "active_hits": 0,
+      "bound_runs": 0,
+      "hits": 3841,
+      "steps": 7680,
+      "work": 0
+    }
+  },
+  "delayed/v6": {
+    "config": {
+      "core_bits": 1048576,
+      "degree": 2,
+      "delay": 3,
+      "edits": true,
+      "epoch": 128,
+      "geometric_risk": false,
+      "lines": 4,
+      "probe_blocks": 4,
+      "recall": true,
+      "screen_rows": 200000,
+      "steps": 1536
+    },
+    "runs": [
+      {
+        "active": 1148,
+        "active_hits": 1148,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ]
+        ],
+        "hits": 1344,
+        "modes": {
+          "ACT": 1148,
+          "GROW": 4,
+          "PROBE": 384
+        },
+        "nodes": 2,
+        "scene": "delayed",
+        "seed": 2100,
+        "steps": 1536,
+        "taps": [
+          [
+            2,
+            3
+          ]
+        ],
+        "work": 647168
+      },
+      {
+        "active": 1148,
+        "active_hits": 1148,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ]
+        ],
+        "hits": 1356,
+        "modes": {
+          "ACT": 1148,
+          "GROW": 4,
+          "PROBE": 384
+        },
+        "nodes": 2,
+        "scene": "delayed",
+        "seed": 2101,
+        "steps": 1536,
+        "taps": [
+          [
+            2,
+            3
+          ]
+        ],
+        "work": 647168
+      },
+      {
+        "active": 1148,
+        "active_hits": 1148,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ]
+        ],
+        "hits": 1337,
+        "modes": {
+          "ACT": 1148,
+          "GROW": 4,
+          "PROBE": 384
+        },
+        "nodes": 2,
+        "scene": "delayed",
+        "seed": 2102,
+        "steps": 1536,
+        "taps": [
+          [
+            2,
+            3
+          ]
+        ],
+        "work": 647168
+      },
+      {
+        "active": 1148,
+        "active_hits": 1148,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ]
+        ],
+        "hits": 1348,
+        "modes": {
+          "ACT": 1148,
+          "GROW": 4,
+          "PROBE": 384
+        },
+        "nodes": 2,
+        "scene": "delayed",
+        "seed": 2103,
+        "steps": 1536,
+        "taps": [
+          [
+            2,
+            2
+          ]
+        ],
+        "work": 647168
+      },
+      {
+        "active": 1148,
+        "active_hits": 1148,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ]
+        ],
+        "hits": 1335,
+        "modes": {
+          "ACT": 1148,
+          "GROW": 4,
+          "PROBE": 384
+        },
+        "nodes": 2,
+        "scene": "delayed",
+        "seed": 2104,
+        "steps": 1536,
+        "taps": [
+          [
+            2,
+            1
+          ]
+        ],
+        "work": 647168
+      }
+    ],
+    "totals": {
+      "active": 5740,
+      "active_hits": 5740,
+      "bound_runs": 5,
+      "hits": 6720,
+      "steps": 7680,
+      "work": 3235840
+    }
+  },
+  "echo/root": {
+    "config": {
+      "core_bits": 1048576,
+      "degree": 2,
+      "delay": 3,
+      "edits": false,
+      "epoch": 128,
+      "geometric_risk": false,
+      "lines": 4,
+      "probe_blocks": 4,
+      "recall": true,
+      "screen_rows": 200000,
+      "steps": 1536
+    },
+    "runs": [
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 1400,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "echo",
+        "seed": 2100,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 1419,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "echo",
+        "seed": 2101,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 1408,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "echo",
+        "seed": 2102,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 1400,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "echo",
+        "seed": 2103,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 1404,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "echo",
+        "seed": 2104,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      }
+    ],
+    "totals": {
+      "active": 0,
+      "active_hits": 0,
+      "bound_runs": 0,
+      "hits": 7031,
+      "steps": 7680,
+      "work": 0
+    }
+  },
+  "echo/v6": {
+    "config": {
+      "core_bits": 1048576,
+      "degree": 2,
+      "delay": 3,
+      "edits": true,
+      "epoch": 128,
+      "geometric_risk": false,
+      "lines": 4,
+      "probe_blocks": 4,
+      "recall": true,
+      "screen_rows": 200000,
+      "steps": 1536
+    },
+    "runs": [
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 1400,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "echo",
+        "seed": 2100,
+        "steps": 1536,
+        "taps": [],
+        "work": 728064
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 1419,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "echo",
+        "seed": 2101,
+        "steps": 1536,
+        "taps": [],
+        "work": 728064
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 1408,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "echo",
+        "seed": 2102,
+        "steps": 1536,
+        "taps": [],
+        "work": 728064
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 1400,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "echo",
+        "seed": 2103,
+        "steps": 1536,
+        "taps": [],
+        "work": 728064
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 1404,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "echo",
+        "seed": 2104,
+        "steps": 1536,
+        "taps": [],
+        "work": 728064
+      }
+    ],
+    "totals": {
+      "active": 0,
+      "active_hits": 0,
+      "bound_runs": 0,
+      "hits": 7031,
+      "steps": 7680,
+      "work": 3640320
+    }
+  },
+  "joint/one_tap": {
+    "config": {
+      "core_bits": 1048576,
+      "degree": 1,
+      "delay": 3,
+      "edits": true,
+      "epoch": 128,
+      "geometric_risk": false,
+      "lines": 4,
+      "probe_blocks": 4,
+      "recall": true,
+      "screen_rows": 200000,
+      "steps": 1536
+    },
+    "runs": [
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 773,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "joint",
+        "seed": 2100,
+        "steps": 1536,
+        "taps": [],
+        "work": 119808
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 775,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "joint",
+        "seed": 2101,
+        "steps": 1536,
+        "taps": [],
+        "work": 119808
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 773,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "joint",
+        "seed": 2102,
+        "steps": 1536,
+        "taps": [],
+        "work": 119808
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 775,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "joint",
+        "seed": 2103,
+        "steps": 1536,
+        "taps": [],
+        "work": 119808
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 766,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "joint",
+        "seed": 2104,
+        "steps": 1536,
+        "taps": [],
+        "work": 119808
+      }
+    ],
+    "totals": {
+      "active": 0,
+      "active_hits": 0,
+      "bound_runs": 0,
+      "hits": 3862,
+      "steps": 7680,
+      "work": 599040
+    }
+  },
+  "joint/root": {
+    "config": {
+      "core_bits": 1048576,
+      "degree": 2,
+      "delay": 3,
+      "edits": false,
+      "epoch": 128,
+      "geometric_risk": false,
+      "lines": 4,
+      "probe_blocks": 4,
+      "recall": true,
+      "screen_rows": 200000,
+      "steps": 1536
+    },
+    "runs": [
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 773,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "joint",
+        "seed": 2100,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 775,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "joint",
+        "seed": 2101,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 773,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "joint",
+        "seed": 2102,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 775,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "joint",
+        "seed": 2103,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 766,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "joint",
+        "seed": 2104,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      }
+    ],
+    "totals": {
+      "active": 0,
+      "active_hits": 0,
+      "bound_runs": 0,
+      "hits": 3862,
+      "steps": 7680,
+      "work": 0
+    }
+  },
+  "joint/v6": {
+    "config": {
+      "core_bits": 1048576,
+      "degree": 2,
+      "delay": 3,
+      "edits": true,
+      "epoch": 128,
+      "geometric_risk": false,
+      "lines": 4,
+      "probe_blocks": 4,
+      "recall": true,
+      "screen_rows": 200000,
+      "steps": 1536
+    },
+    "runs": [
+      {
+        "active": 1148,
+        "active_hits": 1148,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ]
+        ],
+        "hits": 1338,
+        "modes": {
+          "ACT": 1148,
+          "GROW": 4,
+          "PROBE": 384
+        },
+        "nodes": 3,
+        "scene": "joint",
+        "seed": 2100,
+        "steps": 1536,
+        "taps": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "work": 647168
+      },
+      {
+        "active": 1148,
+        "active_hits": 1148,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ]
+        ],
+        "hits": 1339,
+        "modes": {
+          "ACT": 1148,
+          "GROW": 4,
+          "PROBE": 384
+        },
+        "nodes": 3,
+        "scene": "joint",
+        "seed": 2101,
+        "steps": 1536,
+        "taps": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "work": 647168
+      },
+      {
+        "active": 1148,
+        "active_hits": 1148,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ]
+        ],
+        "hits": 1348,
+        "modes": {
+          "ACT": 1148,
+          "GROW": 4,
+          "PROBE": 384
+        },
+        "nodes": 3,
+        "scene": "joint",
+        "seed": 2102,
+        "steps": 1536,
+        "taps": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "work": 647168
+      },
+      {
+        "active": 1148,
+        "active_hits": 1148,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ]
+        ],
+        "hits": 1332,
+        "modes": {
+          "ACT": 1148,
+          "GROW": 4,
+          "PROBE": 384
+        },
+        "nodes": 3,
+        "scene": "joint",
+        "seed": 2103,
+        "steps": 1536,
+        "taps": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "work": 647168
+      },
+      {
+        "active": 1148,
+        "active_hits": 1148,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ]
+        ],
+        "hits": 1345,
+        "modes": {
+          "ACT": 1148,
+          "GROW": 4,
+          "PROBE": 384
+        },
+        "nodes": 3,
+        "scene": "joint",
+        "seed": 2104,
+        "steps": 1536,
+        "taps": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "work": 647168
+      }
+    ],
+    "totals": {
+      "active": 5740,
+      "active_hits": 5740,
+      "bound_runs": 5,
+      "hits": 6702,
+      "steps": 7680,
+      "work": 3235840
+    }
+  },
+  "noise/root": {
+    "config": {
+      "core_bits": 1048576,
+      "degree": 2,
+      "delay": 3,
+      "edits": false,
+      "epoch": 128,
+      "geometric_risk": false,
+      "lines": 4,
+      "probe_blocks": 4,
+      "recall": true,
+      "screen_rows": 200000,
+      "steps": 1536
+    },
+    "runs": [
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 785,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "noise",
+        "seed": 2100,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 760,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "noise",
+        "seed": 2101,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 775,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "noise",
+        "seed": 2102,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 774,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "noise",
+        "seed": 2103,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 749,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "noise",
+        "seed": 2104,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      }
+    ],
+    "totals": {
+      "active": 0,
+      "active_hits": 0,
+      "bound_runs": 0,
+      "hits": 3843,
+      "steps": 7680,
+      "work": 0
+    }
+  },
+  "noise/v6": {
+    "config": {
+      "core_bits": 1048576,
+      "degree": 2,
+      "delay": 3,
+      "edits": true,
+      "epoch": 128,
+      "geometric_risk": false,
+      "lines": 4,
+      "probe_blocks": 4,
+      "recall": true,
+      "screen_rows": 200000,
+      "steps": 1536
+    },
+    "runs": [
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 785,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "noise",
+        "seed": 2100,
+        "steps": 1536,
+        "taps": [],
+        "work": 728064
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 760,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "noise",
+        "seed": 2101,
+        "steps": 1536,
+        "taps": [],
+        "work": 728064
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 775,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "noise",
+        "seed": 2102,
+        "steps": 1536,
+        "taps": [],
+        "work": 728064
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 774,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "noise",
+        "seed": 2103,
+        "steps": 1536,
+        "taps": [],
+        "work": 728064
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 749,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "noise",
+        "seed": 2104,
+        "steps": 1536,
+        "taps": [],
+        "work": 728064
+      }
+    ],
+    "totals": {
+      "active": 0,
+      "active_hits": 0,
+      "bound_runs": 0,
+      "hits": 3843,
+      "steps": 7680,
+      "work": 3640320
+    }
+  },
+  "return/geometric": {
+    "config": {
+      "core_bits": 1048576,
+      "degree": 2,
+      "delay": 3,
+      "edits": true,
+      "epoch": 128,
+      "geometric_risk": true,
+      "lines": 4,
+      "probe_blocks": 4,
+      "recall": true,
+      "screen_rows": 200000,
+      "steps": 3072
+    },
+    "runs": [
+      {
+        "active": 1232,
+        "active_hits": 1144,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ],
+          [
+            1059,
+            "withdraw:alarm"
+          ],
+          [
+            1408,
+            "shadow"
+          ],
+          [
+            1536,
+            "handoff"
+          ],
+          [
+            1540,
+            "active"
+          ],
+          [
+            2101,
+            "withdraw:alarm"
+          ],
+          [
+            2304,
+            "rebind"
+          ],
+          [
+            2432,
+            "reject:prediction,tolerance",
+            "rebind"
+          ],
+          [
+            2560,
+            "reject:prediction,tolerance",
+            "rebind"
+          ],
+          [
+            2688,
+            "reject:prediction,tolerance",
+            "rebind"
+          ],
+          [
+            2816,
+            "reject:prediction,tolerance",
+            "rebind"
+          ],
+          [
+            2944,
+            "reject:prediction,tolerance"
+          ]
+        ],
+        "hits": 2089,
+        "modes": {
+          "ACT": 1232,
+          "GROW": 8,
+          "PROBE": 1832
+        },
+        "nodes": 1,
+        "scene": "return",
+        "seed": 2100,
+        "steps": 3072,
+        "taps": [],
+        "work": 1215488
+      },
+      {
+        "active": 1232,
+        "active_hits": 1144,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ],
+          [
+            1059,
+            "withdraw:alarm"
+          ],
+          [
+            1408,
+            "shadow"
+          ],
+          [
+            1536,
+            "handoff"
+          ],
+          [
+            1540,
+            "active"
+          ],
+          [
+            2101,
+            "withdraw:alarm"
+          ],
+          [
+            2304,
+            "rebind"
+          ],
+          [
+            2432,
+            "reject:prediction,tolerance",
+            "rebind"
+          ],
+          [
+            2560,
+            "reject:prediction,tolerance",
+            "rebind"
+          ],
+          [
+            2688,
+            "reject:prediction,tolerance",
+            "rebind"
+          ],
+          [
+            2816,
+            "reject:prediction,tolerance",
+            "rebind"
+          ],
+          [
+            2944,
+            "reject:prediction,tolerance"
+          ]
+        ],
+        "hits": 2052,
+        "modes": {
+          "ACT": 1232,
+          "GROW": 8,
+          "PROBE": 1832
+        },
+        "nodes": 1,
+        "scene": "return",
+        "seed": 2101,
+        "steps": 3072,
+        "taps": [],
+        "work": 1215488
+      },
+      {
+        "active": 1232,
+        "active_hits": 1144,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ],
+          [
+            1059,
+            "withdraw:alarm"
+          ],
+          [
+            1408,
+            "shadow"
+          ],
+          [
+            1536,
+            "handoff"
+          ],
+          [
+            1540,
+            "active"
+          ],
+          [
+            2101,
+            "withdraw:alarm"
+          ],
+          [
+            2304,
+            "rebind"
+          ],
+          [
+            2432,
+            "reject:prediction,tolerance",
+            "rebind"
+          ],
+          [
+            2560,
+            "reject:prediction,tolerance",
+            "rebind"
+          ],
+          [
+            2688,
+            "reject:prediction,tolerance",
+            "rebind"
+          ],
+          [
+            2816,
+            "reject:prediction,tolerance",
+            "rebind"
+          ],
+          [
+            2944,
+            "reject:prediction,tolerance"
+          ]
+        ],
+        "hits": 2069,
+        "modes": {
+          "ACT": 1232,
+          "GROW": 8,
+          "PROBE": 1832
+        },
+        "nodes": 1,
+        "scene": "return",
+        "seed": 2102,
+        "steps": 3072,
+        "taps": [],
+        "work": 1215488
+      },
+      {
+        "active": 1232,
+        "active_hits": 1144,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ],
+          [
+            1059,
+            "withdraw:alarm"
+          ],
+          [
+            1408,
+            "shadow"
+          ],
+          [
+            1536,
+            "handoff"
+          ],
+          [
+            1540,
+            "active"
+          ],
+          [
+            2101,
+            "withdraw:alarm"
+          ],
+          [
+            2304,
+            "rebind"
+          ],
+          [
+            2432,
+            "reject:prediction,tolerance",
+            "rebind"
+          ],
+          [
+            2560,
+            "reject:prediction,tolerance",
+            "rebind"
+          ],
+          [
+            2688,
+            "reject:prediction,tolerance",
+            "rebind"
+          ],
+          [
+            2816,
+            "reject:prediction,tolerance",
+            "rebind"
+          ],
+          [
+            2944,
+            "reject:prediction,tolerance"
+          ]
+        ],
+        "hits": 2037,
+        "modes": {
+          "ACT": 1232,
+          "GROW": 8,
+          "PROBE": 1832
+        },
+        "nodes": 1,
+        "scene": "return",
+        "seed": 2103,
+        "steps": 3072,
+        "taps": [],
+        "work": 1215488
+      },
+      {
+        "active": 1232,
+        "active_hits": 1144,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ],
+          [
+            1059,
+            "withdraw:alarm"
+          ],
+          [
+            1408,
+            "shadow"
+          ],
+          [
+            1536,
+            "handoff"
+          ],
+          [
+            1540,
+            "active"
+          ],
+          [
+            2101,
+            "withdraw:alarm"
+          ],
+          [
+            2304,
+            "rebind"
+          ],
+          [
+            2432,
+            "reject:prediction,tolerance",
+            "rebind"
+          ],
+          [
+            2560,
+            "reject:prediction,tolerance",
+            "rebind"
+          ],
+          [
+            2688,
+            "reject:prediction,tolerance",
+            "rebind"
+          ],
+          [
+            2816,
+            "reject:prediction,tolerance",
+            "rebind"
+          ],
+          [
+            2944,
+            "reject:prediction,tolerance"
+          ]
+        ],
+        "hits": 2040,
+        "modes": {
+          "ACT": 1232,
+          "GROW": 8,
+          "PROBE": 1832
+        },
+        "nodes": 1,
+        "scene": "return",
+        "seed": 2104,
+        "steps": 3072,
+        "taps": [],
+        "work": 1215488
+      }
+    ],
+    "totals": {
+      "active": 6160,
+      "active_hits": 5720,
+      "bound_runs": 5,
+      "hits": 10287,
+      "steps": 15360,
+      "work": 6077440
+    }
+  },
+  "return/no_recall": {
+    "config": {
+      "core_bits": 1048576,
+      "degree": 2,
+      "delay": 3,
+      "edits": true,
+      "epoch": 128,
+      "geometric_risk": false,
+      "lines": 4,
+      "probe_blocks": 4,
+      "recall": false,
+      "screen_rows": 200000,
+      "steps": 3072
+    },
+    "runs": [
+      {
+        "active": 1716,
+        "active_hits": 1652,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ],
+          [
+            1054,
+            "withdraw:alarm"
+          ],
+          [
+            1408,
+            "shadow"
+          ],
+          [
+            1536,
+            "handoff"
+          ],
+          [
+            1540,
+            "active"
+          ],
+          [
+            2082,
+            "withdraw:alarm"
+          ],
+          [
+            2432,
+            "shadow"
+          ],
+          [
+            2560,
+            "handoff"
+          ],
+          [
+            2564,
+            "active"
+          ]
+        ],
+        "hits": 2330,
+        "modes": {
+          "ACT": 1716,
+          "GROW": 12,
+          "PROBE": 1344
+        },
+        "nodes": 2,
+        "scene": "return",
+        "seed": 2100,
+        "steps": 3072,
+        "taps": [
+          [
+            2,
+            2
+          ]
+        ],
+        "work": 1132544
+      },
+      {
+        "active": 1716,
+        "active_hits": 1652,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ],
+          [
+            1054,
+            "withdraw:alarm"
+          ],
+          [
+            1408,
+            "shadow"
+          ],
+          [
+            1536,
+            "handoff"
+          ],
+          [
+            1540,
+            "active"
+          ],
+          [
+            2082,
+            "withdraw:alarm"
+          ],
+          [
+            2432,
+            "shadow"
+          ],
+          [
+            2560,
+            "handoff"
+          ],
+          [
+            2564,
+            "active"
+          ]
+        ],
+        "hits": 2357,
+        "modes": {
+          "ACT": 1716,
+          "GROW": 12,
+          "PROBE": 1344
+        },
+        "nodes": 2,
+        "scene": "return",
+        "seed": 2101,
+        "steps": 3072,
+        "taps": [
+          [
+            2,
+            3
+          ]
+        ],
+        "work": 1132544
+      },
+      {
+        "active": 1716,
+        "active_hits": 1652,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ],
+          [
+            1054,
+            "withdraw:alarm"
+          ],
+          [
+            1408,
+            "shadow"
+          ],
+          [
+            1536,
+            "handoff"
+          ],
+          [
+            1540,
+            "active"
+          ],
+          [
+            2082,
+            "withdraw:alarm"
+          ],
+          [
+            2432,
+            "shadow"
+          ],
+          [
+            2560,
+            "handoff"
+          ],
+          [
+            2564,
+            "active"
+          ]
+        ],
+        "hits": 2325,
+        "modes": {
+          "ACT": 1716,
+          "GROW": 12,
+          "PROBE": 1344
+        },
+        "nodes": 2,
+        "scene": "return",
+        "seed": 2102,
+        "steps": 3072,
+        "taps": [
+          [
+            2,
+            2
+          ]
+        ],
+        "work": 1132544
+      },
+      {
+        "active": 1716,
+        "active_hits": 1652,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ],
+          [
+            1054,
+            "withdraw:alarm"
+          ],
+          [
+            1408,
+            "shadow"
+          ],
+          [
+            1536,
+            "handoff"
+          ],
+          [
+            1540,
+            "active"
+          ],
+          [
+            2082,
+            "withdraw:alarm"
+          ],
+          [
+            2432,
+            "shadow"
+          ],
+          [
+            2560,
+            "handoff"
+          ],
+          [
+            2564,
+            "active"
+          ]
+        ],
+        "hits": 2331,
+        "modes": {
+          "ACT": 1716,
+          "GROW": 12,
+          "PROBE": 1344
+        },
+        "nodes": 2,
+        "scene": "return",
+        "seed": 2103,
+        "steps": 3072,
+        "taps": [
+          [
+            2,
+            1
+          ]
+        ],
+        "work": 1132544
+      },
+      {
+        "active": 1716,
+        "active_hits": 1652,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ],
+          [
+            1054,
+            "withdraw:alarm"
+          ],
+          [
+            1408,
+            "shadow"
+          ],
+          [
+            1536,
+            "handoff"
+          ],
+          [
+            1540,
+            "active"
+          ],
+          [
+            2082,
+            "withdraw:alarm"
+          ],
+          [
+            2432,
+            "shadow"
+          ],
+          [
+            2560,
+            "handoff"
+          ],
+          [
+            2564,
+            "active"
+          ]
+        ],
+        "hits": 2355,
+        "modes": {
+          "ACT": 1716,
+          "GROW": 12,
+          "PROBE": 1344
+        },
+        "nodes": 2,
+        "scene": "return",
+        "seed": 2104,
+        "steps": 3072,
+        "taps": [
+          [
+            2,
+            3
+          ]
+        ],
+        "work": 1132544
+      }
+    ],
+    "totals": {
+      "active": 8580,
+      "active_hits": 8260,
+      "bound_runs": 5,
+      "hits": 11698,
+      "steps": 15360,
+      "work": 5662720
+    }
+  },
+  "return/root": {
+    "config": {
+      "core_bits": 1048576,
+      "degree": 2,
+      "delay": 3,
+      "edits": false,
+      "epoch": 128,
+      "geometric_risk": false,
+      "lines": 4,
+      "probe_blocks": 4,
+      "recall": true,
+      "screen_rows": 200000,
+      "steps": 3072
+    },
+    "runs": [
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 1485,
+        "modes": {
+          "PROBE": 2560,
+          "SLEEP": 512
+        },
+        "nodes": 1,
+        "scene": "return",
+        "seed": 2100,
+        "steps": 3072,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 1505,
+        "modes": {
+          "PROBE": 2560,
+          "SLEEP": 512
+        },
+        "nodes": 1,
+        "scene": "return",
+        "seed": 2101,
+        "steps": 3072,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 1533,
+        "modes": {
+          "PROBE": 2560,
+          "SLEEP": 512
+        },
+        "nodes": 1,
+        "scene": "return",
+        "seed": 2102,
+        "steps": 3072,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 1524,
+        "modes": {
+          "PROBE": 2560,
+          "SLEEP": 512
+        },
+        "nodes": 1,
+        "scene": "return",
+        "seed": 2103,
+        "steps": 3072,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 1556,
+        "modes": {
+          "PROBE": 2560,
+          "SLEEP": 512
+        },
+        "nodes": 1,
+        "scene": "return",
+        "seed": 2104,
+        "steps": 3072,
+        "taps": [],
+        "work": 0
+      }
+    ],
+    "totals": {
+      "active": 0,
+      "active_hits": 0,
+      "bound_runs": 0,
+      "hits": 7603,
+      "steps": 15360,
+      "work": 0
+    }
+  },
+  "return/v6": {
+    "config": {
+      "core_bits": 1048576,
+      "degree": 2,
+      "delay": 3,
+      "edits": true,
+      "epoch": 128,
+      "geometric_risk": false,
+      "lines": 4,
+      "probe_blocks": 4,
+      "recall": true,
+      "screen_rows": 200000,
+      "steps": 3072
+    },
+    "runs": [
+      {
+        "active": 1844,
+        "active_hits": 1780,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ],
+          [
+            1054,
+            "withdraw:alarm"
+          ],
+          [
+            1408,
+            "shadow"
+          ],
+          [
+            1536,
+            "handoff"
+          ],
+          [
+            1540,
+            "active"
+          ],
+          [
+            2082,
+            "withdraw:alarm"
+          ],
+          [
+            2304,
+            "rebind"
+          ],
+          [
+            2432,
+            "handoff"
+          ],
+          [
+            2436,
+            "active"
+          ]
+        ],
+        "hits": 2392,
+        "modes": {
+          "ACT": 1844,
+          "GROW": 12,
+          "PROBE": 1216
+        },
+        "nodes": 2,
+        "scene": "return",
+        "seed": 2100,
+        "steps": 3072,
+        "taps": [
+          [
+            2,
+            2
+          ]
+        ],
+        "work": 1134336
+      },
+      {
+        "active": 1844,
+        "active_hits": 1780,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ],
+          [
+            1054,
+            "withdraw:alarm"
+          ],
+          [
+            1408,
+            "shadow"
+          ],
+          [
+            1536,
+            "handoff"
+          ],
+          [
+            1540,
+            "active"
+          ],
+          [
+            2082,
+            "withdraw:alarm"
+          ],
+          [
+            2304,
+            "rebind"
+          ],
+          [
+            2432,
+            "handoff"
+          ],
+          [
+            2436,
+            "active"
+          ]
+        ],
+        "hits": 2418,
+        "modes": {
+          "ACT": 1844,
+          "GROW": 12,
+          "PROBE": 1216
+        },
+        "nodes": 2,
+        "scene": "return",
+        "seed": 2101,
+        "steps": 3072,
+        "taps": [
+          [
+            2,
+            3
+          ]
+        ],
+        "work": 1134336
+      },
+      {
+        "active": 1844,
+        "active_hits": 1780,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ],
+          [
+            1054,
+            "withdraw:alarm"
+          ],
+          [
+            1408,
+            "shadow"
+          ],
+          [
+            1536,
+            "handoff"
+          ],
+          [
+            1540,
+            "active"
+          ],
+          [
+            2082,
+            "withdraw:alarm"
+          ],
+          [
+            2304,
+            "rebind"
+          ],
+          [
+            2432,
+            "handoff"
+          ],
+          [
+            2436,
+            "active"
+          ]
+        ],
+        "hits": 2392,
+        "modes": {
+          "ACT": 1844,
+          "GROW": 12,
+          "PROBE": 1216
+        },
+        "nodes": 2,
+        "scene": "return",
+        "seed": 2102,
+        "steps": 3072,
+        "taps": [
+          [
+            2,
+            2
+          ]
+        ],
+        "work": 1134336
+      },
+      {
+        "active": 1844,
+        "active_hits": 1780,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ],
+          [
+            1054,
+            "withdraw:alarm"
+          ],
+          [
+            1408,
+            "shadow"
+          ],
+          [
+            1536,
+            "handoff"
+          ],
+          [
+            1540,
+            "active"
+          ],
+          [
+            2082,
+            "withdraw:alarm"
+          ],
+          [
+            2304,
+            "rebind"
+          ],
+          [
+            2432,
+            "handoff"
+          ],
+          [
+            2436,
+            "active"
+          ]
+        ],
+        "hits": 2399,
+        "modes": {
+          "ACT": 1844,
+          "GROW": 12,
+          "PROBE": 1216
+        },
+        "nodes": 2,
+        "scene": "return",
+        "seed": 2103,
+        "steps": 3072,
+        "taps": [
+          [
+            2,
+            1
+          ]
+        ],
+        "work": 1134336
+      },
+      {
+        "active": 1844,
+        "active_hits": 1780,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ],
+          [
+            1054,
+            "withdraw:alarm"
+          ],
+          [
+            1408,
+            "shadow"
+          ],
+          [
+            1536,
+            "handoff"
+          ],
+          [
+            1540,
+            "active"
+          ],
+          [
+            2082,
+            "withdraw:alarm"
+          ],
+          [
+            2304,
+            "rebind"
+          ],
+          [
+            2432,
+            "handoff"
+          ],
+          [
+            2436,
+            "active"
+          ]
+        ],
+        "hits": 2417,
+        "modes": {
+          "ACT": 1844,
+          "GROW": 12,
+          "PROBE": 1216
+        },
+        "nodes": 2,
+        "scene": "return",
+        "seed": 2104,
+        "steps": 3072,
+        "taps": [
+          [
+            2,
+            3
+          ]
+        ],
+        "work": 1134336
+      }
+    ],
+    "totals": {
+      "active": 9220,
+      "active_hits": 8900,
+      "bound_runs": 5,
+      "hits": 12018,
+      "steps": 15360,
+      "work": 5671680
+    }
+  },
+  "shift/root": {
+    "config": {
+      "core_bits": 1048576,
+      "degree": 2,
+      "delay": 3,
+      "edits": false,
+      "epoch": 128,
+      "geometric_risk": false,
+      "lines": 4,
+      "probe_blocks": 4,
+      "recall": true,
+      "screen_rows": 200000,
+      "steps": 1536
+    },
+    "runs": [
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 761,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "shift",
+        "seed": 2100,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 772,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "shift",
+        "seed": 2101,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 758,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "shift",
+        "seed": 2102,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 747,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "shift",
+        "seed": 2103,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      },
+      {
+        "active": 0,
+        "active_hits": 0,
+        "events": [],
+        "hits": 739,
+        "modes": {
+          "PROBE": 1280,
+          "SLEEP": 256
+        },
+        "nodes": 1,
+        "scene": "shift",
+        "seed": 2104,
+        "steps": 1536,
+        "taps": [],
+        "work": 0
+      }
+    ],
+    "totals": {
+      "active": 0,
+      "active_hits": 0,
+      "bound_runs": 0,
+      "hits": 3777,
+      "steps": 7680,
+      "work": 0
+    }
+  },
+  "shift/v6": {
+    "config": {
+      "core_bits": 1048576,
+      "degree": 2,
+      "delay": 3,
+      "edits": true,
+      "epoch": 128,
+      "geometric_risk": false,
+      "lines": 4,
+      "probe_blocks": 4,
+      "recall": true,
+      "screen_rows": 200000,
+      "steps": 1536
+    },
+    "runs": [
+      {
+        "active": 660,
+        "active_hits": 632,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ],
+          [
+            796,
+            "withdraw:alarm"
+          ],
+          [
+            1152,
+            "shadow"
+          ],
+          [
+            1280,
+            "handoff"
+          ],
+          [
+            1284,
+            "active"
+          ]
+        ],
+        "hits": 1072,
+        "modes": {
+          "ACT": 660,
+          "GROW": 8,
+          "PROBE": 868
+        },
+        "nodes": 2,
+        "scene": "shift",
+        "seed": 2100,
+        "steps": 1536,
+        "taps": [
+          [
+            2,
+            3
+          ]
+        ],
+        "work": 404736
+      },
+      {
+        "active": 660,
+        "active_hits": 632,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ],
+          [
+            796,
+            "withdraw:alarm"
+          ],
+          [
+            1152,
+            "shadow"
+          ],
+          [
+            1280,
+            "handoff"
+          ],
+          [
+            1284,
+            "active"
+          ]
+        ],
+        "hits": 1087,
+        "modes": {
+          "ACT": 660,
+          "GROW": 8,
+          "PROBE": 868
+        },
+        "nodes": 2,
+        "scene": "shift",
+        "seed": 2101,
+        "steps": 1536,
+        "taps": [
+          [
+            2,
+            3
+          ]
+        ],
+        "work": 404736
+      },
+      {
+        "active": 660,
+        "active_hits": 632,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ],
+          [
+            796,
+            "withdraw:alarm"
+          ],
+          [
+            1152,
+            "shadow"
+          ],
+          [
+            1280,
+            "handoff"
+          ],
+          [
+            1284,
+            "active"
+          ]
+        ],
+        "hits": 1078,
+        "modes": {
+          "ACT": 660,
+          "GROW": 8,
+          "PROBE": 868
+        },
+        "nodes": 2,
+        "scene": "shift",
+        "seed": 2102,
+        "steps": 1536,
+        "taps": [
+          [
+            2,
+            3
+          ]
+        ],
+        "work": 404736
+      },
+      {
+        "active": 660,
+        "active_hits": 632,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ],
+          [
+            796,
+            "withdraw:alarm"
+          ],
+          [
+            1152,
+            "shadow"
+          ],
+          [
+            1280,
+            "handoff"
+          ],
+          [
+            1284,
+            "active"
+          ]
+        ],
+        "hits": 1072,
+        "modes": {
+          "ACT": 660,
+          "GROW": 8,
+          "PROBE": 868
+        },
+        "nodes": 2,
+        "scene": "shift",
+        "seed": 2103,
+        "steps": 1536,
+        "taps": [
+          [
+            2,
+            2
+          ]
+        ],
+        "work": 404736
+      },
+      {
+        "active": 660,
+        "active_hits": 632,
+        "events": [
+          [
+            256,
+            "shadow"
+          ],
+          [
+            384,
+            "handoff"
+          ],
+          [
+            388,
+            "active"
+          ],
+          [
+            796,
+            "withdraw:alarm"
+          ],
+          [
+            1152,
+            "shadow"
+          ],
+          [
+            1280,
+            "handoff"
+          ],
+          [
+            1284,
+            "active"
+          ]
+        ],
+        "hits": 1066,
+        "modes": {
+          "ACT": 660,
+          "GROW": 8,
+          "PROBE": 868
+        },
+        "nodes": 2,
+        "scene": "shift",
+        "seed": 2104,
+        "steps": 1536,
+        "taps": [
+          [
+            2,
+            1
+          ]
+        ],
+        "work": 404736
+      }
+    ],
+    "totals": {
+      "active": 3300,
+      "active_hits": 3160,
+      "bound_runs": 5,
+      "hits": 5375,
+      "steps": 7680,
+      "work": 2023680
+    }
+  }
+}

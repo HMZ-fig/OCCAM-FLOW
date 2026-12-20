@@ -31,7 +31,7 @@ import numpy as np
 from scipy.stats import binomtest, wilcoxon
 
 HERE = Path(__file__).resolve().parent
-W40 = HERE.parents[1]
+W40 = HERE.parents[1] / "wave40-modular-occam-v3"
 if str(HERE) not in sys.path:
     sys.path.insert(0, str(HERE))
 

@@ -27,13 +27,13 @@ HERE = Path(__file__).resolve().parent
 REPO_ROOT = HERE.parents[1]
 sys.path.insert(0, str(REPO_ROOT))
 
-from occam_v3.codex_gems_firewall import (  # noqa: E402
+from occam_flow.layer2a_firewall.codex_gems_firewall import (  # noqa: E402
     CutMemoryAndChannelMergeGate,
     LawPersistenceAndResidualFloorGuard,
     SharedTrajectoryPartitionPricer,
     SinglePathSelfEditFirewall,
 )
-from occam_v3.codex_gems_probers import (  # noqa: E402
+from occam_flow.layer2b_induction.codex_gems_probers import (  # noqa: E402
     AdaptiveHistoryRankAndFusionCertifier,
     ConvexHullPhantomSynthesizer,
 )

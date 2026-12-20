@@ -49,9 +49,9 @@ _bootstrap_stdlib_occam_namespace()
 
 
 def test_1_pure_stdlib_ast_audit() -> dict:
-    from occam_v5.immutable_kernel import ImmutableKernel
+    from occam_flow.v5.immutable_kernel import ImmutableKernel
 
-    target = REPO_ROOT / "occam_v5" / "bootstrap_apoptosis.py"
+    target = REPO_ROOT / "occam_flow" / "v5" / "bootstrap_apoptosis.py"
     self_path = Path(__file__).resolve()
     std_names = set(sys.stdlib_module_names) | {"occam_flow", "occam_v3", "occam_v5"}
 
@@ -88,7 +88,7 @@ def test_1_pure_stdlib_ast_audit() -> dict:
 
 
 def test_2_compact_pool_index_conservation_roundtrip_and_speed() -> dict:
-    from occam_v5.bootstrap_apoptosis import (
+    from occam_flow.v5.bootstrap_apoptosis import (
         CompactPoolIndex,
         FLAG_FROZEN,
         FLAG_TOPOLOGY,
@@ -243,9 +243,9 @@ def test_2_compact_pool_index_conservation_roundtrip_and_speed() -> dict:
 
 
 def test_3_bootstrap_grow_automatic_apoptosis_lifecycle() -> dict:
-    from occam_v5.bootstrap_apoptosis import BootstrapApoptosisManager
-    from occam_v5.immutable_kernel import ImmutableKernel
-    from occam_v5.lyapunov_ledger import (
+    from occam_flow.v5.bootstrap_apoptosis import BootstrapApoptosisManager
+    from occam_flow.v5.immutable_kernel import ImmutableKernel
+    from occam_flow.v5.lyapunov_ledger import (
         DAGOrganNode,
         LedgerPrices,
         OrganDAGLedger,
@@ -424,8 +424,8 @@ def test_3_bootstrap_grow_automatic_apoptosis_lifecycle() -> dict:
 
 
 def test_4_c29_anti_wireheading_guard() -> dict:
-    from occam_v5.bootstrap_apoptosis import BootstrapApoptosisManager
-    from occam_v5.immutable_kernel import ImmutableKernel
+    from occam_flow.v5.bootstrap_apoptosis import BootstrapApoptosisManager
+    from occam_flow.v5.immutable_kernel import ImmutableKernel
 
     kernel = ImmutableKernel(capacity_bits=8_192, outlet_bits=1_024, seed=99)
     mgr = BootstrapApoptosisManager(kernel=kernel)

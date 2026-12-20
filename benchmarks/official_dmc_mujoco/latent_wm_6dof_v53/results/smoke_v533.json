@@ -1,0 +1,99 @@
+{
+  "variant": "v533",
+  "device": "cpu",
+  "elapsed_sec": 4.67,
+  "all_pass": true,
+  "gates": {
+    "a_zero_gt_audit": {
+      "pass": true,
+      "common": {
+        "module": "v53_common.py",
+        "passed": true,
+        "ast_hits": [],
+        "text_hits": []
+      },
+      "variant": {
+        "module": "occam_v533_drq_jepa_hybrid.py",
+        "passed": true,
+        "ast_hits": [],
+        "text_hits": []
+      }
+    },
+    "b_f1_refusal": {
+      "pass": true,
+      "n_kept": 0,
+      "stage": 0,
+      "bits": 0
+    },
+    "c_noisytv_decoy": {
+      "pass": true,
+      "decoy_rej": 1.0,
+      "n_kept": 36
+    },
+    "d_net2wider_int4": {
+      "pass": true,
+      "diff_1_to_2": 2.9802322387695312e-08,
+      "diff_2_to_3": 0.0,
+      "fp32_mean": 6.818930212614184,
+      "int4_mean": 6.711819156204713,
+      "budget": {
+        "variant": "v533",
+        "stage": 3,
+        "used_bits": 7057168,
+        "capacity_bits": 16000000,
+        "utilization": 0.441073,
+        "overflow_events": 0,
+        "n_records": 8,
+        "has_frozen_source": false
+      },
+      "last_losses": [
+        {
+          "total": 8.866629600524902,
+          "q": 4.59682035446167,
+          "jepa": 0.0018397419480606914,
+          "rew": 4.2514119148254395,
+          "pi": 0.5403725504875183
+        },
+        {
+          "total": 7.609584808349609,
+          "q": 4.047282695770264,
+          "jepa": 0.0018209852278232574,
+          "rew": 3.5440919399261475,
+          "pi": 0.39635515213012695
+        },
+        {
+          "total": 6.60474967956543,
+          "q": 3.695866584777832,
+          "jepa": 0.002060777274891734,
+          "rew": 2.888275146484375,
+          "pi": 0.339257150888443
+        }
+      ],
+      "clean_kept": 58
+    },
+    "e_continual_transfer": {
+      "pass": true,
+      "frozen_drift": 0.0,
+      "budget": {
+        "variant": "v533",
+        "stage": 1,
+        "used_bits": 5905824,
+        "capacity_bits": 16000000,
+        "utilization": 0.369114,
+        "overflow_events": 0,
+        "n_records": 9,
+        "has_frozen_source": true
+      }
+    },
+    "f_shift_d_res": {
+      "pass": true,
+      "base_drift": 0.0,
+      "shift_info": {
+        "steps": 4,
+        "loss_start": 0.0025623554829508066,
+        "loss_end": 0.00251726689748466,
+        "base_drift": 0.0
+      }
+    }
+  }
+}

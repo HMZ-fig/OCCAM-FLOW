@@ -1,0 +1,100 @@
+{
+  "run_name": "G3_F1_random_noise_v57",
+  "task": "cartpole/swingup",
+  "status": "REFUSED_ZERO_CAUSAL",
+  "stage": 0,
+  "model_bits": 0,
+  "firewall": {
+    "grid_size": 8,
+    "n_certified_active": 0,
+    "n_static_landmark": 0,
+    "n_kept_total": 0,
+    "n_quarantined": 64,
+    "b_lambda_certified": 0.0,
+    "redlines_verified": true,
+    "mask_8x8": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "adaptive_bursts": 18,
+    "adaptive_transitions": 603
+  }
+}

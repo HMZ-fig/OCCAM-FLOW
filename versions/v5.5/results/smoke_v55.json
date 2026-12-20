@@ -1,0 +1,26 @@
+{
+  "all_pass": true,
+  "elapsed_sec": 8.01,
+  "zero_gt": true,
+  "f1_refused": true,
+  "drej": 1.0,
+  "gamma": 0.9801,
+  "vmax_q": 5.891,
+  "vmax_rew": 1.759,
+  "d12": 0.0,
+  "d23": 0.0,
+  "z_std": 0.07451,
+  "a_std": 0.5447,
+  "rew_kl": 4.4238,
+  "jepa_n": 4.1941,
+  "inv_n": 1.1296,
+  "reclaimed_inv_dyn_bits": 277056,
+  "used_bits_after_apop": 8925856,
+  "frozen_drift": 0.0,
+  "base_drift": 0.0,
+  "shift": {
+    "steps": 4,
+    "loss_start": 0.042123,
+    "loss_end": 0.04131
+  }
+}
