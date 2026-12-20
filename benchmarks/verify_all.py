@@ -2,7 +2,7 @@
 
 Modes:
   --fast (default, ~40s):
-    1. Pure-stdlib AST + Codex theory-link Registry audit (`registry/operator_registry.py --check`)
+    1. Pure-stdlib AST + Codex theory-link Registry audit (`operator_registry.py --check`)
     2. Layer 2A Codex CARRIAGE + DEFERRAL exact rational/TV/expiry suite
     3. Layer 1-3 isolation, small-scene awakening & Codex guards (`test_modular_and_small_scene.py`)
     4. 318-line pure-stdlib Meta-Tower 64-seed suite (`check_meta_tower.py`)
@@ -41,8 +41,15 @@ def main(argv: list[str] | None = None) -> int:
     py = sys.executable
 
     t_all = time.perf_counter()
-    _run("Registry AST & Codex Theory-Link Audit", [py, "-I", "-B", str(REPO_ROOT / "registry" / "operator_registry.py"), "--check"])
-    _run("Grand Theory Closure Audit (C01-C47)", [py, "-I", "-B", str(REPO_ROOT / "research" / "jepa" / "checks" / "grand_closure_audit.py")])
+    _run("Registry AST & Codex Theory-Link Audit", [py, "-I", "-B", str(REPO_ROOT / "operator_registry.py"), "--check"])
+    _run("Integer execution of axioms I-III", [py, "-I", "-B", str(REPO_ROOT / "versions" / "checks" / "check_axioms.py")])
+    _run("OCCAM-FLOW v6.0", [py, "-B", str(REPO_ROOT / "versions" / "v6.0" / "test_v60.py")])
+    _run("Frozen DMC ledger", [py, "-X", "utf8", "-B", str(REPO_ROOT / "benchmarks" / "v6_dmc" / "summarize.py")])
+    closure = REPO_ROOT / "research" / "jepa" / "checks" / "grand_closure_audit.py"
+    if closure.is_file():
+        _run("Grand Theory Closure Audit (C01-C47)", [py, "-I", "-B", str(closure)])
+    else:
+        print("[OUT OF SCOPE] Historical C01-C47 and JEPA research scripts are absent from this public checkout.")
     _run("OCCAM-FLOW v5 Pure-Stdlib 6-Module Gate", [py, "-I", "-B", str(REPO_ROOT / "benchmarks" / "occam_v5_core" / "test_v5_architecture.py"), "--stdlib-only"])
     _run("OCCAM-FLOW v5 CompactPoolIndex & L3 Apoptosis", [py, "-I", "-B", str(REPO_ROOT / "benchmarks" / "occam_v5_core" / "test_bootstrap_apoptosis.py")])
     _run("Layer 2A CARRIAGE+DEFERRAL Exact Gates", [py, "-I", "-B", str(REPO_ROOT / "benchmarks" / "developmental_induction" / "test_carriage_deferral_gates.py")])
@@ -67,7 +74,7 @@ def main(argv: list[str] | None = None) -> int:
         _run("Official Gym-PushT Single-Variable A/B", [py, "-B", str(REPO_ROOT / "benchmarks" / "official_gym_pusht" / "eval_official_gym_pusht.py")])
         _run("Official DM-Control Closed-Loop A/B", [py, "-B", str(REPO_ROOT / "benchmarks" / "official_dmc_mujoco" / "eval_official_dmc.py")])
 
-    print(f"VERIFY_ALL=PASS mode={'full' if args.full else 'fast'} wall={time.perf_counter() - t_all:.2f}s")
+    print(f"PUBLIC_SUITE=PASS mode={'full' if args.full else 'fast'} wall={time.perf_counter() - t_all:.2f}s")
     return 0
 
 

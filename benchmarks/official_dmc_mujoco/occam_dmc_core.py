@@ -11,7 +11,7 @@ import math, sys
 from pathlib import Path
 import numpy as np
 
-_W40_ROOT = str(Path(__file__).resolve().parents[2] / "wave40-modular-occam-v3")
+_W40_ROOT = str(Path(__file__).resolve().parents[2])
 if _W40_ROOT not in sys.path:
     sys.path.insert(0, _W40_ROOT)
 

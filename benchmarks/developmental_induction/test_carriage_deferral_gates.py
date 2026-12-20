@@ -11,7 +11,7 @@ HERE = Path(__file__).resolve().parent
 REPO_ROOT = HERE.parents[1]
 sys.path.insert(0, str(REPO_ROOT))
 
-from occam_flow.layer2a_firewall.carriage_deferral import (  # noqa: E402
+from occam_v3.carriage_deferral_gates import (  # noqa: E402
     ExpiredCalibrationTicket,
     MemoryValueRegretGate,
     TwoDeadlineDeferralGate,
@@ -20,7 +20,7 @@ from occam_flow.layer2a_firewall.carriage_deferral import (  # noqa: E402
 
 def test_stdlib_only() -> None:
     allowed = {"__future__", "dataclasses", "fractions", "itertools", "typing", "math"}
-    tree = ast.parse((REPO_ROOT / "occam_flow" / "layer2a_firewall" / "carriage_deferral.py").read_text(encoding="utf-8"))
+    tree = ast.parse((REPO_ROOT / "occam_v3" / "carriage_deferral_gates.py").read_text(encoding="utf-8"))
     mods = set()
     for node in ast.walk(tree):
         if isinstance(node, ast.Import):

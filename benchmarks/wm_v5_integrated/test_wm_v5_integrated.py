@@ -37,15 +37,15 @@ for _p in (str(REPO_ROOT), str(HERE)):
     if _p not in sys.path:
         sys.path.insert(0, _p)
 
-import occam_flow.layer1_axiom.axiom_core as _live_l1  # noqa: E402
-import occam_flow.layer2a_firewall.frontier_guards as _live_l2a  # noqa: E402
-import occam_flow.layer2b_induction.frontier_probers as _live_l2b  # noqa: E402
+import occam_v3.axiom_core as _live_l1  # noqa: E402
+import occam_v3.frontier_guards as _live_l2a  # noqa: E402
+import occam_v3.frontier_probers as _live_l2b  # noqa: E402
 from occam_wm_v5_integrated import OccamWorldModelV5, WMV5Config  # noqa: E402
 
 
 def verify_live_occam_flow_imports() -> dict[str, object]:
     """Assert that every frontier operator is imported LIVE from `occam_flow/`."""
-    occam_root = (REPO_ROOT / "occam_flow").resolve()
+    occam_root = (REPO_ROOT / "occam_v3").resolve()
     checked = {}
     for name, obj in (
         ("FlatBitPool", _live_l1.FlatBitPool),

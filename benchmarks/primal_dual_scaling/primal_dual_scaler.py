@@ -19,7 +19,7 @@ import sys
 sys.dont_write_bytecode = True
 
 _WAVE40_ROOT = str(
-    Path(__file__).resolve().parent.parent / "wave40-modular-occam-v3"
+    Path(__file__).resolve().parents[2]
 )
 if _WAVE40_ROOT not in sys.path:
     sys.path.insert(0, _WAVE40_ROOT)

@@ -30,14 +30,14 @@ HERE = Path(__file__).resolve().parent
 REPO_ROOT = HERE.parents[1]
 sys.path.insert(0, str(REPO_ROOT))
 
-from occam_flow.layer2a_firewall.frontier_guards import (  # noqa: E402
+from occam_v3.frontier_guards import (  # noqa: E402
     AdversarialProtocolGuard,
     ComputeAwarePriceLedger,
     ImaginationHorizonGuard,
     IrreversibilityBarrierGate,
     MinimalKernelInvariantChecker,
 )
-from occam_flow.layer2b_induction.frontier_probers import (  # noqa: E402
+from occam_v3.frontier_probers import (  # noqa: E402
     ActiveCarrierBinder,
     MixtureBitGainMeter,
     SparseGroupInteractionProber,

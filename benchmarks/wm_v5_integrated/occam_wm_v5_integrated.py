@@ -42,17 +42,17 @@ for _p in (str(_REPO_ROOT), str(_HERE)):
     if _p not in sys.path:
         sys.path.insert(0, _p)
 
-from occam_flow.layer1_axiom.axiom_core import (  # noqa: E402
+from occam_v3.axiom_core import (  # noqa: E402
     FlatBitPool,
     FlowRecord,
     LedgerJ,
     int4_packed_bits,
 )
-from occam_flow.layer2a_firewall.frontier_guards import (  # noqa: E402
+from occam_v3.frontier_guards import (  # noqa: E402
     ImaginationHorizonGuard,
     IrreversibilityBarrierGate,
 )
-from occam_flow.layer2b_induction.frontier_probers import (  # noqa: E402
+from occam_v3.frontier_probers import (  # noqa: E402
     ActiveCarrierBinder,
     MixtureBitGainMeter,
 )

@@ -29,11 +29,11 @@ HERE = Path(__file__).resolve().parent
 REPO_ROOT = HERE.parents[1]
 sys.path.insert(0, str(REPO_ROOT))
 
-from occam_flow.layer2a_firewall.carriage_deferral import (  # noqa: E402
+from occam_v3.carriage_deferral_gates import (  # noqa: E402
     ClosedLoopTelescopingGuard,
     ThreeConditionCutAuditor,
 )
-from occam_flow.layer2b_induction.developmental_induction import (  # noqa: E402
+from occam_v3.developmental_induction import (  # noqa: E402
     CausalRateDistortionSelector,
     _certify_antipodal_channel_ripr,
 )

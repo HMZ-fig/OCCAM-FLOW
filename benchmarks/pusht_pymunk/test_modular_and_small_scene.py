@@ -205,8 +205,8 @@ def _audit_ast_imports(py_path):
 
 
 def run_test_a_isolation_and_immutability():
-    l1_file = REPO_ROOT / "occam_flow" / "layer1_axiom" / "axiom_core.py"
-    l2_file = REPO_ROOT / "occam_flow" / "layer2a_firewall" / "referee_probe.py"
+    l1_file = REPO_ROOT / "occam_v3" / "axiom_core.py"
+    l2_file = REPO_ROOT / "occam_v3" / "referee_probe.py"
     # 1. AST audit of Layer 1 axiom_core.py: pure stdlib ONLY, ZERO Layer 2/3 or numpy
     l1_mods, l1_rel = _audit_ast_imports(l1_file)
     non_stdlib_l1 = [m for m in l1_mods if m not in sys.stdlib_module_names]

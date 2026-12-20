@@ -1,4 +1,24 @@
-# OCCAM-FLOW v5.0
+# OCCAM-FLOW
+
+[Theory tree](theory_tree/README.md) · [Three-layer contract](versions/README.md) · [Integer algorithm](versions/REFERENCE_ALGORITHM.md) · [v6.0](versions/v6.0/README.md) · [Pixel benchmark](benchmarks/v6_dmc/README.md) · [Run ledger](benchmarks/v6_dmc/RESULTS.md)
+
+OCCAM-FLOW studies how a finite agent can learn which parts of its observations matter for the effects of its actions. The [v6.0 reference implementation](versions/v6.0/) learns delayed binary responses and audits a proposed update on fresh trials. It uses integer arithmetic and the Python standard library.
+
+Run the reference checks from the repository root with Python 3.10 or later.
+
+```sh
+python -I -B versions/checks/check_axioms.py
+python -B versions/v6.0/test_v60.py
+python -B versions/v6.0/run_v60.py --scene joint --seeds 42
+```
+
+The separate [Cartpole swing-up experiment](benchmarks/v6_dmc/README.md) uses the v6.0 evidence arithmetic with a task-specific visual reader and a local feedback controller. Training uses environment rewards. The [results](benchmarks/v6_dmc/RESULTS.md) include failed trials, paired reruns, fresh seeds and replayable policies. The experiment tests one task and does not establish a cross-task ranking.
+
+The public benchmark runner covers checks available in this checkout. Historical research-only checks and local archives are outside this release. The earlier v5 overview and reproduction instructions follow below.
+
+---
+
+## OCCAM-FLOW v5.0
 
 **A Strictly Layered, Self-Refuting World Model Architecture from Zero Neurons and Zero Priors — Grand Theory Closure (`C01`–`C47`) & 5-Primitive Vectorized `v5` Architecture**
 

@@ -23,7 +23,7 @@ HERE = Path(__file__).resolve().parent
 REPO_ROOT = HERE.parents[1]
 sys.path.insert(0, str(REPO_ROOT))
 
-from occam_flow.layer2a_firewall.wave3_temporal_modal_guards import (  # noqa: E402
+from occam_v3.wave3_temporal_modal_guards import (  # noqa: E402
     CrossModalGroundingArbiter,
     DelayedCreditSwitchbackAuditor,
     EpisodicSemanticConsolidator,

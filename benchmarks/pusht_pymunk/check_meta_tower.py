@@ -21,7 +21,7 @@ import time
 
 OUT_DIR = Path(__file__).resolve().parent
 REPO_ROOT = OUT_DIR.parents[1]
-sys.path.insert(0, str(REPO_ROOT / "occam_flow" / "layer3_organs"))
+sys.path.insert(0, str(REPO_ROOT / "versions" / "occam_flow" / "layer3_organs"))
 sys.path.insert(0, str(OUT_DIR))
 import meta_tower as mt
 
